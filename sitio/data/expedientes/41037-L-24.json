@@ -1,0 +1,131 @@
+{
+ "numero": "41037/L/24",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, declarando de utilidad pública y sujetos a expropiación los inmuebles que resulten necesarios para la ejecución de la obra Pavimentación Ruta Provincial S-372, tramo Santa Rosa de Calamuchita - Soconcho, Dpto. Calamuchita.",
+ "tema": "Declarando de utilidad pública y sujetos a expropiación los inmuebles que resulten necesarios para la ejecución de la obra Pavimentación Ruta Provincial S-372, tramo Santa Rosa de Calamuchita - Soconcho, Dpto. Calamuchita.",
+ "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles que resulten necesarios para la…",
+ "autores": [],
+ "comisiones": [
+  "Economia y Presupuesto",
+  "Infraestructura y Servicios Públicos"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2024-11-13",
+  "ultimo_movimiento": {
+   "fecha": "2024-12-18",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2024-12-18"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2024-11-13",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 18 del Período 146"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-11-13",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 18 del Período 146"
+  },
+  {
+   "fecha": "2024-11-13",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 18 del Período 146"
+  },
+  {
+   "fecha": "2024-12-18",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 22 del Período 146"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 18 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-11-13"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 18 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-11-13"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 18 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-11-13"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 22 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-12-18"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Anexos",
+   "nombre": "d3b2c81a-1ddb-44f4-8f52-62a1f18ff417 · L-11024-ANEXO_firmado.pdf · 12/19/2024 5:51:58 PM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=d3b2c81a-1ddb-44f4-8f52-62a1f18ff417&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Infraestructura y Servicios Públicos · 16",
+   "url": null
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Economia y Presupuesto · 9",
+   "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (12/18/2024)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11024",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=b0X40XxY3SY="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=41037%2FL%2F24",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

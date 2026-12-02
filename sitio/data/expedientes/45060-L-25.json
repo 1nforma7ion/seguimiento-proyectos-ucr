@@ -1,0 +1,81 @@
+{
+ "numero": "45060/L/25",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, ratificando el informe de la Secretaría de Transporte de la provincia de Córdoba, prorrogando por término de dos años la vigencia de la Ley Nº 10957, que declara la Emergencia del Sistema de Transporte Público Interurbano de Pasajeros y Movilidad Urbana, a partir del vencimiento del plazo previsto en la Ley Nº 11032.",
+ "tema": "Ratificando el informe de la Secretaría de Transporte de la provincia de Córdoba, prorrogando por término de dos años la vigencia de la Ley Nº 10957, que declara la Emergencia del Sistema de Transporte Público Interurbano de Pasajeros y Movilidad Urbana, a partir del vencimiento del plazo previsto en la Ley Nº 11032.",
+ "titulo": "Ratificación del informe de la Secretaría de Transporte de la provincia de Córdoba",
+ "autores": [],
+ "comisiones": [
+  "Transporte y Comunicaciones",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 2,
+  "etapa_nombre": "En estudio en comisión",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2025-12-17",
+  "ultimo_movimiento": {
+   "fecha": "2025-12-17",
+   "texto": "Pasó a estudio en comisión"
+  },
+  "caduca_el": "2026-12-17",
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2025-12-17",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 23 del Período 147"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2025-12-17",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 23 del Período 147"
+  },
+  {
+   "fecha": "2025-12-17",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 23 del Período 147"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 23 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-17"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 23 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-17"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 23 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-17"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=45060%2FL%2F25",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

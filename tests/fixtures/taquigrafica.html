@@ -1,0 +1,716 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head><meta charset="UTF-8" /><meta name="description" content="Medio de ingreso para los proyectos, notas, comunicaciones oficiales y pliegos a la Mesa de Entrada de Secretaría Legislativa de la Unicameral" /><meta name="keyword" content="Gestión,Legislativa,Digital,Legislatura,Provincia,Córdoba" /><meta name="author" content="Legislatura de la Provincia de Córdoba" /><meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><title>
+	Gestión Legislativa Digital
+</title><link rel="shortcut icon" href="../Images/favicon.ico" type="image/x-icon" />
+
+    
+    
+    <link rel="stylesheet" href="../Vendors/Bootstrap/bootstrap.min.css?1.37.1" />
+    
+    <link rel="stylesheet" href="../Vendors/Icons/font-awesome.min.css?1.37.1" />
+    
+    <link rel="stylesheet" href="../Vendors/Pace/pace.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/SweetAlert2/sweetalert2.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/ChecksRadios/checks-radios.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/Select2/select2.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/DatePicker/datepicker.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/TimePicker/timepicker.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/DataTables/datatables.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/Switchery/switchery.min.css?1.37.1" />
+    
+    <link rel="stylesheet" href="../Content/Public.css?1.37.1">
+    
+    <style>
+    </style>
+
+    
+    
+    <script src="../Vendors/Pace/pace.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/jQuery/jquery.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Bootstrap/bootstrap.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/SweetAlert2/sweetalert2.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/AutoNumeric/autonumeric.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Select2/select2.min.js?1.37.1"></script>
+    <script src="../Vendors/Select2/es.js?1.37.1"></script>
+    
+    <script src="../Vendors/DatePicker/datepicker.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/TimePicker/timepicker.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/DataTables/datatables.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/buttons.html5.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/buttons.print.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/datatables.buttons.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/jszip.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Switchery/switchery.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Mask/mask.min.js?1.37.1"></script>
+    
+    <script src="../Scripts/App.js?1.37.1"></script>
+    
+    <script>
+
+        var regionalSettings = {
+            DateFormat: "dd/MM/yyyy",
+            FirstWeekDay: 0,
+            MoneyDecimalDigits: 2,
+            MoneyDecimalSymbol: ",",
+            MoneyFillDecimalsWithZeros: true,
+            MoneyGroupSeparator: ".",
+            MoneyLeadZeros: false,
+            MoneySymbol: "AR$",
+            MoneySymbolPosition: "p",
+            NumericDecimalDigits: 2,
+            NumericDecimalSymbol: ",",
+            NumericFillDecimalsWithZeros: true,
+            NumericGroupSeparator: ".",
+            NumericLeadZeros: false,
+            ServerOffSet: 0,
+            TimeFormat: 24,
+            TimeZoneOffSet: -180
+        };
+
+        $(document).ready(function () {
+
+            // Evento de actualizacion de un UpdatePanel
+            var prm = Sys.WebForms.PageRequestManager.getInstance();
+            prm.add_endRequest(function () {
+
+                SetRegionalSettings(regionalSettings);
+
+            });
+
+            SetRegionalSettings(regionalSettings);
+        });
+    </script>
+
+    
+
+    <style>
+        .btn-link {
+            font-size: initial;
+        }
+
+        .btn-link {
+            text-decoration: none !important;
+        }
+
+        .card-header {
+            padding: 3px;
+        }
+
+        #divPreview h2 {
+            font-weight: bold;
+        }
+    </style>
+
+    <script>
+
+        $(document).ready(function () {
+
+            $(".btn-link").click(function () {
+                $(".btn-link").children(0).removeClass('fa-folder-open-o').addClass('fa-folder-o');
+                $(this).children(0).removeClass('fa-folder-o').addClass('fa-folder-open-o');
+            });
+        });
+
+        function CopyLink(element) {
+            var dataLink = $(element).data("link");
+            console.log(dataLink);
+            navigator.clipboard.writeText(dataLink);
+
+            Swal.fire({
+                title: 'Enlace copiado',
+                type: 'success',
+                confirmButtonText: 'Aceptar',
+                timer: 1000
+            });
+        }
+    </script>
+</head>
+<body>
+
+    
+    <img id="img-logo-legislatura" class="d-none d-sm-block" src="../Images/Landing/logo-legislatura.svg" alt="Legislatura de la Provincia de Córdoba">
+    
+
+    <nav id="nav-bar" class="navbar sticky-top">
+
+        <a id="HL_Tiron" class="btn btn-info mr-4" href="http://datos.legiscba.gob.ar/biblioteca-virtual/">
+            Datos anteriores a
+            <b>
+            2021
+            </b>
+        </a>
+
+        <a class="btn btn-outline-dark" href="../Landing.aspx"><span>Inicio</span></a>
+    </nav>
+
+    <div class="container">
+        <form name="aspnetForm" method="post" action="./Taquigrafica.aspx" id="ctl02" autocomplete="off">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="/ScriptResource.axd?d=D9drwtSJ4hBA6O8UhT6CQo-vpnT46NPvTyiKFJYw1yVtwTEVKOnt14LRtCU1sVU9_L0YWRSNIreQCiX1J8LfqYqRiA7b33DQOPoIP8ZDY9s_RVtY1wDV-tyX6EIT2y-f6hfsEIyASZijZOMTgH3AEvu511EjTOL9Lslr9Nt93GE1&amp;t=ffffffffe6d5a9ac" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="66F307F0" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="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" />
+            
+
+            <header>
+                
+
+    <h5>
+        <span>Versión taquigráfica</span>
+    </h5>
+
+    <div id="Body_P_Filtros">
+	
+        <div class="row">
+            
+            <div id="Body_P_Camara" class="col-xl-2 col-lg-3 col-md-3 col-sm-12 form-group">
+		
+                <span id="Body_L_Camara">Cámara</span>
+                <select name="ctl00$Body$DDL_Camara" id="Body_DDL_Camara" class="form-control select-single">
+			<option value="nNFzMzcYLBg=">Diputados</option>
+			<option value="SxihSaMsjBQ=">Senadores</option>
+			<option selected="selected" value="Zc2H83wA9Rw=">Poder Legislativo Unicameral</option>
+
+		</select>
+            
+	</div>
+
+            
+            <div id="Body_P_Periodo" class="col-xl-2 col-lg-4 col-md-4 col-sm-12 form-group">
+		
+                <span id="Body_L_Periodo">Período</span>
+                <select name="ctl00$Body$DDL_Periodo" id="Body_DDL_Periodo" class="form-control select-single">
+			<option selected="selected" value="zXbeKwXB5-s=">148 - A&#241;o: 2026</option>
+			<option value="QHBmzgtMdl0=">147 - A&#241;o: 2025</option>
+			<option value="gf38IAaP-1E=">146 - A&#241;o: 2024</option>
+			<option value="Jy6PKZOznAM=">145 - A&#241;o: 2023</option>
+			<option value="rhxtfSFoqEg=">144 - A&#241;o: 2022</option>
+			<option value="Kq-bM0mFHXo=">143 - A&#241;o: 2021</option>
+			<option value="SXXbCrdlN08=">142 - A&#241;o: 2020</option>
+			<option value="9y-vjYQWpDU=">141 - A&#241;o: 2019</option>
+			<option value="SN6UE-b_4-o=">140 - A&#241;o: 2018</option>
+			<option value="btHlXBmleY4=">139 - A&#241;o: 2017</option>
+			<option value="priE3DYWIek=">138 - A&#241;o: 2016</option>
+			<option value="o7wE1jQPimA=">137 - A&#241;o: 2015</option>
+			<option value="IISzCSxObi4=">136 - A&#241;o: 2014</option>
+			<option value="HyzvFJfkjgw=">135 - A&#241;o: 2013</option>
+			<option value="fATJVaLhlog=">134 - A&#241;o: 2012</option>
+			<option value="IzenJcKNxLY=">133 - A&#241;o: 2011</option>
+			<option value="57UrG-Xee54=">132 - A&#241;o: 2010</option>
+			<option value="KXHRUP9vva8=">131 - A&#241;o: 2009</option>
+			<option value="qizG_qnJH0w=">130 - A&#241;o: 2008</option>
+			<option value="ORzvofJ6yF4=">129 - A&#241;o: 2007</option>
+			<option value="5aTpKdkZ7Vc=">128 - A&#241;o: 2006</option>
+			<option value="6pHcN_GfMzI=">127 - A&#241;o: 2005</option>
+			<option value="4RVXc8Iwp_w=">126 - A&#241;o: 2004</option>
+			<option value="0ZRIEIuurWE=">125 - A&#241;o: 2003</option>
+			<option value="nZpmE4Fr-CY=">124 - A&#241;o: 2002</option>
+			<option value="3D54FEXKeEk=">123 - A&#241;o: 2001</option>
+
+		</select>
+            
+	</div>
+
+            
+            <div id="Body_P_Sesion" class="col-xl-4 col-lg-4 col-md-4 col-sm-12 form-group">
+		
+                <span id="Body_L_Sesion">Sesión</span>
+                <div id="Body_ctl02">
+			
+                        <select name="ctl00$Body$DDL_Sesion" id="Body_DDL_Sesion" class="form-control select-single">
+				<option selected="selected" value="">Seleccione la sesi&#243;n legislativa</option>
+				<option value="lD7dGVZ95I8=">25 - 29/12/2026 - Ordinaria</option>
+				<option value="xHAvIh1EDtQ=">24 - 24/12/2026 - Ordinaria</option>
+				<option value="cdnZvIDznl8=">23 - 23/12/2026 - Ordinaria</option>
+				<option value="gW-Us6BtpHU=">22 - 22/12/2026 - Ordinaria</option>
+				<option value="ggBCWCv4Io4=">21 - 09/12/2026 - Ordinaria</option>
+				<option value="GIdO1imClOg=">20 - 18/11/2026 - Ordinaria</option>
+				<option value="hKRPwJSRuNg=">19 - 04/11/2026 - Ordinaria</option>
+				<option value="dT2aAtkUvDU=">18 - 29/10/2026 - Ordinaria</option>
+				<option value="fLowkEu2HiM=">17 - 07/10/2026 - Ordinaria</option>
+				<option value="tz1E7KQn_Ys=">16 - 22/09/2026 - Ordinaria</option>
+				<option value="3y5E9ZLWk-0=">3 - 22/09/2026 - Especial</option>
+				<option value="IIE6dHRMoHE=">15 - 02/09/2026 - Ordinaria</option>
+				<option value="rJL3s8JnklE=">14 - 26/08/2026 - Ordinaria</option>
+				<option value="KRIoyrsRvRs=">13 - 12/08/2026 - Ordinaria</option>
+				<option value="qTgrpFB9LYo=">12 - 05/08/2026 - Ordinaria</option>
+				<option value="f7dcJJfWLoU=">11 - 08/07/2026 - Ordinaria</option>
+				<option value="Y0o7t1gaF28=">10 - 25/06/2026 - Ordinaria</option>
+				<option value="djAg5renvTQ=">9 - 10/06/2026 - Ordinaria</option>
+				<option value="K_Q5yvfdUi4=">8 - 28/05/2026 - Ordinaria</option>
+				<option value="JBD3qNFEjhY=">2 - 28/05/2026 - Especial</option>
+				<option value="kzMf7WHVdWM=">7 - 05/05/2026 - Ordinaria</option>
+				<option value="1QCuYviDpBY=">6 - 20/04/2026 - Ordinaria</option>
+				<option value="i891eCgQ-qI=">5 - 08/04/2026 - Ordinaria</option>
+				<option value="SgBuqkLB9RY=">1 - 26/03/2026 - Especial</option>
+				<option value="Wlb_pdVTAQc=">4 - 18/03/2026 - Ordinaria</option>
+				<option value="cECv_Pwoqvs=">3 - 05/03/2026 - Ordinaria</option>
+				<option value="CvM26LwPlas=">2 - 19/02/2026 - Ordinaria</option>
+				<option value="HvpRx34v-r8=">1 - 04/02/2026 - Ordinaria</option>
+				<option value="9Y_BJHSfp3w=">1 - 01/02/2026 - Apertura de Periodo Legislativo</option>
+				<option value="xzOKks49R6Y=">2 - 17/12/2025 - Preparatoria</option>
+
+			</select>
+                    
+		</div>
+            
+	</div>
+
+            
+            <div id="Body_P_Buscar" class="col-xl-2 col-lg-2 col-md-2 col-sm-12 form-group">
+		
+                <br />
+                <input type="submit" name="ctl00$Body$B_Buscar" value="Buscar" id="Body_B_Buscar" class="btn btn-primary w-100" />
+            
+	</div>
+
+            <div id="Body_P_Limpiar" class="col-xl-2 col-lg-2 col-md-2 col-sm-12 form-group">
+		
+                <br />
+                <input type="submit" name="ctl00$Body$B_Limpiar" value="Reestablecer Filtros" id="Body_B_Limpiar" class="btn btn-primary w-100" />
+            
+	</div>
+        </div>
+    
+</div>
+
+    <div id="Body_P_Resultados" class="mt-3">
+	
+
+        <div id="Body_UP_Resultados">
+		
+
+                <div>
+			<table class="data-table show-buttons" cellspacing="0" rules="all" data-Order="7-desc" Border="0" border="1" id="Body_GV_Resultados" width="100%">
+				<tr>
+					<th scope="col">&nbsp;</th><th class="crypto-id-column" scope="col">#</th><th scope="col">Camara</th><th scope="col">Periodo</th><th scope="col">Reuni&#243;n</th><th scope="col">Numero De Sesion</th><th scope="col">Tipo De Sesion</th><th scope="col">Fecha</th><th class="text-center" scope="col">Enlace</th>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">O5L4wJNECQM=</td><td>Unicameral</td><td>148</td><td>23</td><td>18</td><td>Ordinaria</td><td class="date-only">29/10/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_0" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl02$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_0" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=O5L4wJNECQM=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl02$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_0" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=O5L4wJNECQM=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">gG3nenNi3xk=</td><td>Unicameral</td><td>148</td><td>21</td><td>16</td><td>Ordinaria</td><td class="date-only">22/09/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_1" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl03$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_1" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=gG3nenNi3xk=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl03$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_1" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=gG3nenNi3xk=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">eKJ7eHVuMJY=</td><td>Unicameral</td><td>148</td><td>20</td><td>3</td><td>Especial</td><td class="date-only">22/09/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_2" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl04$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_2" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=eKJ7eHVuMJY=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl04$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_2" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=eKJ7eHVuMJY=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">tsB3ASszE9k=</td><td>Unicameral</td><td>148</td><td>19</td><td>15</td><td>Ordinaria</td><td class="date-only">02/09/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_3" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl05$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_3" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=tsB3ASszE9k=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl05$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_3" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=tsB3ASszE9k=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">5p8FCUg7kkg=</td><td>Unicameral</td><td>148</td><td>18</td><td>14</td><td>Ordinaria</td><td class="date-only">26/08/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_4" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl06$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_4" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=5p8FCUg7kkg=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl06$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_4" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=5p8FCUg7kkg=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">DrmlA-Mo2LE=</td><td>Unicameral</td><td>148</td><td>17</td><td>13</td><td>Ordinaria</td><td class="date-only">12/08/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_5" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl07$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_5" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=DrmlA-Mo2LE=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl07$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_5" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=DrmlA-Mo2LE=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">GzIiiCERONA=</td><td>Unicameral</td><td>148</td><td>16</td><td>12</td><td>Ordinaria</td><td class="date-only">05/08/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_6" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl08$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_6" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=GzIiiCERONA=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl08$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_6" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=GzIiiCERONA=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">_29iKgBYjC0=</td><td>Unicameral</td><td>148</td><td>15</td><td>11</td><td>Ordinaria</td><td class="date-only">08/07/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_7" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl09$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_7" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=_29iKgBYjC0=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl09$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_7" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=_29iKgBYjC0=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">7-uRFWd9QpM=</td><td>Unicameral</td><td>148</td><td>14</td><td>10</td><td>Ordinaria</td><td class="date-only">25/06/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_8" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl10$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_8" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=7-uRFWd9QpM=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl10$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_8" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=7-uRFWd9QpM=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">cc9szcOj_JE=</td><td>Unicameral</td><td>148</td><td>13</td><td>9</td><td>Ordinaria</td><td class="date-only">10/06/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_9" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl11$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_9" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=cc9szcOj_JE=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl11$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_9" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=cc9szcOj_JE=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">DBRMjFNTYVM=</td><td>Unicameral</td><td>148</td><td>12</td><td>8</td><td>Ordinaria</td><td class="date-only">28/05/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_10" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl12$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_10" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=DBRMjFNTYVM=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl12$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_10" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=DBRMjFNTYVM=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">nR3A22bg5CE=</td><td>Unicameral</td><td>148</td><td>11</td><td>2</td><td>Especial</td><td class="date-only">28/05/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_11" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl13$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_11" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=nR3A22bg5CE=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl13$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_11" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=nR3A22bg5CE=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">dZgjJnSCphM=</td><td>Unicameral</td><td>148</td><td>10</td><td>7</td><td>Ordinaria</td><td class="date-only">05/05/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_12" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl14$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_12" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=dZgjJnSCphM=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl14$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_12" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=dZgjJnSCphM=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">BSemQr5O5sY=</td><td>Unicameral</td><td>148</td><td>9</td><td>6</td><td>Ordinaria</td><td class="date-only">20/04/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_13" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl15$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_13" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=BSemQr5O5sY=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl15$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_13" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=BSemQr5O5sY=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">QIh63SF7jdQ=</td><td>Unicameral</td><td>148</td><td>8</td><td>5</td><td>Ordinaria</td><td class="date-only">08/04/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_14" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl16$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_14" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=QIh63SF7jdQ=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl16$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_14" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=QIh63SF7jdQ=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">yT_WVilKDYs=</td><td>Unicameral</td><td>148</td><td>7</td><td>1</td><td>Especial</td><td class="date-only">26/03/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_15" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl17$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_15" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=yT_WVilKDYs=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl17$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_15" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=yT_WVilKDYs=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">NQmFXwLvieo=</td><td>Unicameral</td><td>148</td><td>6</td><td>4</td><td>Ordinaria</td><td class="date-only">18/03/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_16" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl18$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_16" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=NQmFXwLvieo=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl18$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_16" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=NQmFXwLvieo=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">tj7g9WcQBQo=</td><td>Unicameral</td><td>148</td><td>5</td><td>3</td><td>Ordinaria</td><td class="date-only">05/03/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_17" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl19$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_17" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=tj7g9WcQBQo=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl19$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_17" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=tj7g9WcQBQo=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">FjXVxXke3WI=</td><td>Unicameral</td><td>148</td><td>4</td><td>2</td><td>Ordinaria</td><td class="date-only">19/02/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_18" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl20$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_18" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=FjXVxXke3WI=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl20$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_18" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=FjXVxXke3WI=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">4ivj3PGMxsk=</td><td>Unicameral</td><td>148</td><td>3</td><td>1</td><td>Ordinaria</td><td class="date-only">04/02/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_19" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl21$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_19" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=4ivj3PGMxsk=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl21$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_19" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=4ivj3PGMxsk=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">CXwjzS1uVhA=</td><td>Unicameral</td><td>148</td><td>2</td><td>1</td><td>Apertura de Periodo Legislativo</td><td class="date-only">01/02/2026</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_20" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl22$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_20" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=CXwjzS1uVhA=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl22$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_20" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=CXwjzS1uVhA=</span>
+
+                            </td>
+				</tr><tr>
+					<td></td><td class="crypto-id-column">Ppv73NdBOCI=</td><td>Unicameral</td><td>148</td><td>1</td><td>2</td><td>Preparatoria</td><td class="date-only">17/12/2025</td><td class="text-center">
+
+                                <a id="Body_GV_Resultados_LB_VerVersionTaquigrafica_21" title="Ver Versión Taquigráfica" class="btn btn-primary btn-sm" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl23$LB_VerVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-eye" aria-hidden="true"></i>
+                                </a>
+
+                                <a onclick="CopyLink(this); return false;" id="Body_GV_Resultados_LB_LinkVersionTaquigrafica_21" title="Copiar enlace" class="btn btn-primary btn-sm" data-link="https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=Ppv73NdBOCI=" href="javascript:__doPostBack(&#39;ctl00$Body$GV_Resultados$ctl23$LB_LinkVersionTaquigrafica&#39;,&#39;&#39;)">
+                                    <i class="fa fa-link" aria-hidden="true"></i>
+                                </a>
+
+                                <span id="Body_GV_Resultados_L_LinkVersionTaquigrafica_21" class="d-none">https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=Ppv73NdBOCI=</span>
+
+                            </td>
+				</tr>
+			</table>
+		</div>
+            
+	</div>
+    
+</div>
+
+    
+    <div class="row mt-3">
+        <div class="col-12 text-center text-secondary mb-3">
+            <small>
+                <span id="Body_L_Version">Versión 1.37.1</span>
+            </small>
+        </div>
+    </div>
+
+    
+    <div id="Body_UP_Dummy">
+
+</div>
+
+    
+    <div id="mdlVerDocumento" class="modal fade">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_L_VerDocumento">Vista del documento</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div id="Body_UP_Ver">
+	
+                            <hr />
+                            <div id="divPreview" class="card-body">
+                                
+                            </div>
+                        
+</div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+
+                    <a onclick="setTimeout(function(){$(&#39;#working&#39;).hide();}, 3000);" id="Body_LB_SaveDOCX" class="btn btn-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveDOCX&#39;,&#39;&#39;)">
+                        <i class="fa fa-file-word-o" aria-hidden="true"></i>
+                        <span class="ml-1">Descargar .DOCX</span></a>
+
+                    <a onclick="setTimeout(function(){$(&#39;#working&#39;).hide();}, 3000);" id="Body_LB_SavePDF" class="btn btn-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SavePDF&#39;,&#39;&#39;)">
+                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+                        <span class="ml-1">Descargar .PDF</span></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+            </header>
+        
+
+<script type="text/javascript">
+//<![CDATA[
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+$('#Body_LB_SavePDF').hide()
+//]]>
+</script>
+</form>
+    </div>
+</body>
+</html>

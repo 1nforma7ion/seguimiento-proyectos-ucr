@@ -1,0 +1,99 @@
+{
+ "numero": "38434/L/23",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, aceptando la renuncia al cargo de Rector Normalizador de la Universidad Provincial de Córdoba al Mgter. Jorge Omar Abel Jaimez, designando en dicho cargo a la Especialista Lic. María Julia Oliva Cuneo, con los alcances establecidos en el artículo 14 de la Ley Nº 9375 y su modificatoria.",
+ "tema": "Aceptando la renuncia al cargo de Rector Normalizador de la Universidad Provincial de Córdoba al Mgter. Jorge Omar Abel Jaimez, designando en dicho cargo a la Especialista Lic. María Julia Oliva Cuneo, con los alcances establecidos en el artículo 14 de la Ley Nº 9375 y su modificatoria.",
+ "titulo": "Aceptación de la renuncia al cargo de Rector Normalizador de la Universidad Provincial de Córdoba al Mgter…",
+ "autores": [],
+ "comisiones": [
+  "Educación, Cultura, Ciencia, Tecnología e Informática",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2023-12-20",
+  "ultimo_movimiento": {
+   "fecha": "2023-12-20",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2023-12-20"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": null,
+   "texto": "Se presentó el proyecto",
+   "detalle": null
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2023-12-20",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 40 del Período 145"
+  },
+  {
+   "fecha": "2023-12-20",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 40 del Período 145"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho de la Cámara en comisión",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 40 del Período 145",
+   "periodo": 145,
+   "fecha": "2023-12-20"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 40 del Período 145",
+   "periodo": 145,
+   "fecha": "2023-12-20"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas Con Despacho Cámara En Comisión",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 10953",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=pCmbGONxVRg="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=38434%2FL%2F23",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

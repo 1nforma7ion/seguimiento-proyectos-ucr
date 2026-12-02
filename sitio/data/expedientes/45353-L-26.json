@@ -1,0 +1,121 @@
+{
+ "numero": "45353/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, ratificando los Decretos Nros. 274/25 y 6/26, modificatorios del Decreto Nº 2206/23, -ratificado por Ley Nº 10956-, que establece la Estructura Orgánica del Poder Ejecutivo, modificado por su similar Nº 239/25, -ratificado por Ley Nº11094- y, en consecuencia, convalidando todo lo actuado en su mérito, hasta la fecha de entrada en vigencia del presente instrumento legal.",
+ "tema": "Ratificando los Decretos Nros. 274/25 y 6/26, modificatorios del Decreto Nº 2206/23, -ratificado por Ley Nº 10956-, que establece la Estructura Orgánica del Poder Ejecutivo, modificado por su similar Nº 239/25, -ratificado por Ley Nº11094- y, en consecuencia, convalidando todo lo actuado en su mérito, hasta la fecha de entrada en vigencia del presente instrumento legal.",
+ "titulo": "Ratificación de los Decretos Nros. 274/25 y 6/26, modificatorios del Decreto Nº 2206/23",
+ "autores": [],
+ "comisiones": [
+  "Legislación General",
+  "Asuntos Constitucionales, Justicia y Acuerdos"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2026-02-19",
+  "ultimo_movimiento": {
+   "fecha": "2026-03-18",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-03-18"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-02-19",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 2 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-02-19",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 2 del Período 148"
+  },
+  {
+   "fecha": "2026-02-19",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 2 del Período 148"
+  },
+  {
+   "fecha": "2026-03-18",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 4 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas: se votó el mismo día, sin pasar por comisión",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 2 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-02-19"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 2 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-02-19"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 2 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-02-19"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 4 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-03-18"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho Compatibilizado (3/18/2026)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11110",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=yAwhmsAHgL0="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11110",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=4vxOfOG-FPA="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=45353%2FL%2F26",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

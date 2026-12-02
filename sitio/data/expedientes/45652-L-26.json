@@ -1,0 +1,126 @@
+{
+ "numero": "45652/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la realización de un programa de Loteos, facultando al Sr. Ministro de Cooperativas y Mutuales a efectuar la individualización de dichos bienes, modificando la Ley Nº 8555, de la Dirección de Vialidad.",
+ "tema": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la realización de un programa de Loteos, facultando al Sr. Ministro de Cooperativas y Mutuales a efectuar la individualización de dichos bienes, modificando la Ley Nº 8555, de la Dirección de Vialidad.",
+ "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la realización de…",
+ "autores": [],
+ "comisiones": [
+  "Economía Social, Cooperativas y Mutuales",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2026-03-05",
+  "ultimo_movimiento": {
+   "fecha": "2026-03-18",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-03-18"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-03-05",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 3 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-03-05",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 3 del Período 148"
+  },
+  {
+   "fecha": "2026-03-05",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 3 del Período 148"
+  },
+  {
+   "fecha": "2026-03-18",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 4 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho de la Cámara en comisión",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 3 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-03-05"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 3 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-03-05"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 3 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-03-05"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 4 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-03-18"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas Con Despacho Cámara En Comisión",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión en Mayoría (3/18/2026)",
+   "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión en Minoría (3/18/2026)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11111",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=6S4GaR9m8LQ="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11111",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=Nk0a7SrCxSY="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=45652%2FL%2F26",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

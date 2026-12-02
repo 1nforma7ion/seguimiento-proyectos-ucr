@@ -1,0 +1,311 @@
+{
+ "numero": "44317/L/25",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, modificando el radio comunal de la localidad de Los Mistoles, Departamento Totoral.",
+ "tema": "Modificando el radio comunal de la localidad de Los Mistoles, Departamento Totoral.",
+ "titulo": "Modificación del radio comunal de la localidad de Los Mistoles",
+ "autores": [],
+ "comisiones": [
+  "Asuntos Municipales y Comunales",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2025-10-29",
+  "ultimo_movimiento": {
+   "fecha": "2026-03-05",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-03-05"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2025-10-29",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 18 del Período 147"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2025-10-29",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 18 del Período 147"
+  },
+  {
+   "fecha": "2025-10-29",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 18 del Período 147"
+  },
+  {
+   "fecha": "2026-03-05",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 3 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 18 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-10-29"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 18 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-10-29"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 18 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-10-29"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 3 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-03-05"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Anexos",
+   "nombre": "fbccff96-168f-4470-828a-88c6c22e7086 · 1 - CBA_SECCOTE01_2023_00000042.pdf · 10/9/2025 10:26:37 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=fbccff96-168f-4470-828a-88c6c22e7086&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "dca933fe-1bcf-4d8b-9207-c16ee6b8232b · 2 - CBA_SECCOTE01_2023_00000043.pdf · 10/9/2025 10:26:46 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=dca933fe-1bcf-4d8b-9207-c16ee6b8232b&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "addef3bf-1ff0-430a-bda4-5c3347793e3e · 3 - CBA_SECCOTE01_2023_00000046.pdf · 10/9/2025 10:26:51 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=addef3bf-1ff0-430a-bda4-5c3347793e3e&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "f706de49-93b2-44d4-9051-35aa9fcc72e3 · 4 - CBA_DOPDMC01_2023_00000097.pdf · 10/9/2025 10:27:02 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=f706de49-93b2-44d4-9051-35aa9fcc72e3&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "946f3c38-4022-4d74-8b96-38fd50221e5b · 6 - CBA_DCDC02_2023_00000070.pdf · 10/9/2025 10:27:17 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=946f3c38-4022-4d74-8b96-38fd50221e5b&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "4254d43f-21d9-4c57-a705-ea0e45086005 · 7 - CBA_DOPDMC01_2024_00000003.pdf · 10/9/2025 10:27:23 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=4254d43f-21d9-4c57-a705-ea0e45086005&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "63d0525e-9d78-414b-bd3c-55ceae5a880c · 8 - CBA_DOPDMC01_2024_00000002.pdf · 10/9/2025 10:28:29 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=63d0525e-9d78-414b-bd3c-55ceae5a880c&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "ef7a85fa-b717-4006-884b-57203df7cbdb · 9 - CBA_DCDC02_2024_00000007.pdf · 10/9/2025 10:28:59 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=ef7a85fa-b717-4006-884b-57203df7cbdb&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "c0cc2629-14c7-4fde-8588-f4af05e2f291 · 10 - CBA_DOPDMC01_2024_00000017.pdf · 10/9/2025 10:29:07 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=c0cc2629-14c7-4fde-8588-f4af05e2f291&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "a4f7f0ff-4c3f-406a-ab98-5c942ab2a9a5 · 11 - CBA_DOPDMC01_2024_00000015.pdf · 10/9/2025 10:29:14 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=a4f7f0ff-4c3f-406a-ab98-5c942ab2a9a5&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "271572b1-b019-4d6a-ba93-2f3c440531aa · 12 - CBA_DOPDMC01_2024_00000018.pdf · 10/9/2025 10:29:22 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=271572b1-b019-4d6a-ba93-2f3c440531aa&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "a1e9087f-3d15-40ca-8aee-fc41053f2091 · 13 - CBA_DOPDMC01_2024_00000019.pdf · 10/9/2025 10:29:28 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=a1e9087f-3d15-40ca-8aee-fc41053f2091&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "5ec87544-7307-401e-a5e9-6515b5fe24fa · 14 - CBA_DOPDMC01_2024_00000020.pdf · 10/9/2025 10:29:38 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=5ec87544-7307-401e-a5e9-6515b5fe24fa&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "9432e86d-35b2-4000-b4ea-120d3c36e1d2 · 15 - CBA_DCDC02_2024_00000011.pdf · 10/9/2025 10:29:45 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=9432e86d-35b2-4000-b4ea-120d3c36e1d2&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "6fd23d30-ccc4-4c90-930d-ad912f64250c · 16 - CBA_DOPDMC01_2024_00000023.pdf · 10/9/2025 10:29:53 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=6fd23d30-ccc4-4c90-930d-ad912f64250c&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "65404f29-7063-47f4-b274-4ed019ffd83d · 17 - CBA_DOPDMC01_2024_00000024.pdf · 10/9/2025 10:30:39 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=65404f29-7063-47f4-b274-4ed019ffd83d&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "7eaececa-d495-4cc2-8a9c-788f9e56b7ff · 18 - CBA_DCDC02_2024_00000017.pdf · 10/9/2025 10:30:48 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=7eaececa-d495-4cc2-8a9c-788f9e56b7ff&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "48074530-9579-47f0-89e5-8e5d327b2620 · 19 - CBA_DCDC02_2024_00000018.pdf · 10/9/2025 10:31:38 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=48074530-9579-47f0-89e5-8e5d327b2620&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "8746a7b7-96ea-4ee6-88ef-28b203ad4876 · 20 - CBA_DOPDMC01_2024_00000031.pdf · 10/9/2025 10:31:45 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=8746a7b7-96ea-4ee6-88ef-28b203ad4876&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "fd4f8116-a476-418f-8014-aafcf71e2bd8 · 21 - CBA_DOPDMC01_2024_00000032.pdf · 10/9/2025 10:31:52 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=fd4f8116-a476-418f-8014-aafcf71e2bd8&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "5dae99a7-f1ac-4dfa-a9c9-fbc20a24dfc5 · 22 - CBA_DOPDMC01_2024_00000033.pdf · 10/9/2025 10:31:59 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=5dae99a7-f1ac-4dfa-a9c9-fbc20a24dfc5&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "b913fabf-ae46-4369-adf4-d0531a7c394b · 23 - CBA_DOPDMC01_2024_00000034.pdf · 10/9/2025 10:32:07 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=b913fabf-ae46-4369-adf4-d0531a7c394b&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "9c99b4f3-bcab-42c4-b45f-a9cc167a4894 · 24 - CBA_DOPDMC01_2024_00000035.pdf · 10/9/2025 10:32:15 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=9c99b4f3-bcab-42c4-b45f-a9cc167a4894&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "510657e5-3299-4c5c-846a-0ec275920c76 · 25 - CBA_DOPDMC01_2024_00000036.pdf · 10/9/2025 10:32:25 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=510657e5-3299-4c5c-846a-0ec275920c76&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "2b12dbea-35e1-471f-a3d7-15043c68acf6 · 31 - CBA_DOPDMC01_2024_00000056.pdf · 10/9/2025 10:32:40 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=2b12dbea-35e1-471f-a3d7-15043c68acf6&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "87ea2910-6a3f-44de-b3e8-7d968040bd3b · 32 - CBA_DOPDMC01_2024_00000057.pdf · 10/9/2025 10:32:47 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=87ea2910-6a3f-44de-b3e8-7d968040bd3b&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "33851ca4-89ca-4afb-8a7f-efe0011811d4 · 33 - CBA_DOPDMC01_2024_00000060.pdf · 10/9/2025 10:32:55 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=33851ca4-89ca-4afb-8a7f-efe0011811d4&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "cd676cfb-1bd7-4c4c-9967-77231788228b · 34 - CBA_DOPDMC01_2024_00000071.pdf · 10/9/2025 10:33:04 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=cd676cfb-1bd7-4c4c-9967-77231788228b&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "67d0051c-263b-49c7-ad46-d5bded4a6df2 · 35 - CBA_DOPDMC01_2024_00000072.pdf · 10/9/2025 10:33:12 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=67d0051c-263b-49c7-ad46-d5bded4a6df2&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "b942ea9a-95ff-4dd0-a6aa-f3f7bd8a89be · 36 - CBA_DOPDMC01_2024_00000073.pdf · 10/9/2025 10:33:20 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=b942ea9a-95ff-4dd0-a6aa-f3f7bd8a89be&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "ac51e921-fa3d-4ce9-be98-a05767b59182 · 37 - CBA_DOPDMC01_2024_00000075.pdf · 10/9/2025 10:33:27 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=ac51e921-fa3d-4ce9-be98-a05767b59182&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "4b89b0a2-0b73-4251-a681-ddc81f8d127d · 38 - CBA_DGAMA01_2024_00000059.pdf · 10/9/2025 10:33:35 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=4b89b0a2-0b73-4251-a681-ddc81f8d127d&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "d250e4c2-ecb9-4094-aa3b-f6bd30757352 · 39 - CBA_DOPDMC01_2025_00000020.pdf · 10/9/2025 10:33:44 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=d250e4c2-ecb9-4094-aa3b-f6bd30757352&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "eaf570db-9902-4c75-a181-50490d23a7b8 · 40 - CBA_DGLEGA02_2025_00000815.pdf · 10/9/2025 10:33:52 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=eaf570db-9902-4c75-a181-50490d23a7b8&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "016d724d-6628-436b-9ef8-2fe92bdc2d99 · 41 - CBA_P909_2025_DDLMG-00000119.pdf · 10/9/2025 10:34:02 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=016d724d-6628-436b-9ef8-2fe92bdc2d99&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "60f195f9-defe-43b7-9c0b-92d9475b71e8 · 42 - CBA_DGLEGA02_2025_00000855.pdf · 10/9/2025 10:34:10 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=60f195f9-defe-43b7-9c0b-92d9475b71e8&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "2e9b8841-a593-4623-87c6-75f347b2f98f · 43 - CBA_DGLEGA02_2025_00000856.pdf · 10/9/2025 10:34:18 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=2e9b8841-a593-4623-87c6-75f347b2f98f&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Anexos",
+   "nombre": "9dcb8ed7-e685-48d1-b19b-fefdf1286bce · 44 - CBA_DGLEGA02_2025_00000857.pdf · 10/9/2025 10:34:25 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=9dcb8ed7-e685-48d1-b19b-fefdf1286bce&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (3/5/2026)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11104",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=0loTjPzj3b8="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11104",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=uv5wCYR-59Y="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=44317%2FL%2F25",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

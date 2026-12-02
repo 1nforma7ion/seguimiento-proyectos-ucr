@@ -60,6 +60,40 @@ Si pasa **un día entero** sin ninguna actualización completa, la automatizaci�
 | **Carga inicial en curso: faltan N legisladores** | Normal en los primeros días: cada corrida avanza. El sitio muestra el aviso de datos desactualizados hasta que termina. |
 | **No se pudo leer el expediente …** | Ese expediente se salteó hoy y se reintenta mañana. Si se repite siempre con el mismo, revisalo en el portal. |
 
+## Otros proyectos: leyes del Ejecutivo y destacados
+
+La sección **Otros proyectos** del sitio muestra proyectos que el bloque no firmó pero sigue:
+
+- **Leyes del Ejecutivo:** se cargan solas. Son todos los proyectos de ley que envía el Gobernador (presupuesto, impositiva, endeudamiento, reformas).
+- **Destacados:** los elige el bloque. Se agregan a mano en el archivo `config/destacados.json`.
+
+### Agregar un proyecto destacado
+
+1. En GitHub, abrí `config/destacados.json` y tocá el lápiz (**Edit this file**).
+2. Agregá un bloque con el número del proyecto y, si querés, la posición del bloque. Ejemplo con dos proyectos:
+
+   ```json
+   [
+     {
+       "numero": "44749/L/25",
+       "posicion": "Primera lectura (3/12/2025): el bloque acompañó en general y no acompañó los artículos de deuda y agencias."
+     },
+     {
+       "numero": "45065/L/25"
+     }
+   ]
+   ```
+
+   Entre un proyecto y otro va una coma. La posición es opcional.
+3. Tocá **Commit changes**. En la próxima actualización el proyecto aparece en el sitio, con su recorrido completo.
+
+### Cómo votó el bloque
+
+La Legislatura no publica cómo votó cada legislador: casi todo se vota a mano alzada y el registro oficial dice solamente "se vota y aprueba". La postura de cada bloque queda en lo que se dice en la sesión. Por eso:
+
+- En la ficha de cada proyecto, cada paso que ocurrió en una sesión tiene un enlace **Ver la sesión**. Abre la Versión Taquigráfica de ese día o, si es más vieja, el Diario de Sesiones en PDF. Ahí está lo que se votó y lo que dijo cada bloque. Los Diarios de Sesiones se publican con algunos meses de atraso.
+- Para tenerlo resumido, se escribe la **posición del bloque** en `config/destacados.json`, como en el ejemplo de arriba. Aparece destacada en la ficha del proyecto.
+
 ## Títulos de los proyectos
 
 El portal no publica un nombre para cada proyecto, solo la descripción oficial (el extracto). El sitio arma un

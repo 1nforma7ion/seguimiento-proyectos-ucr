@@ -1,0 +1,135 @@
+{
+ "numero": "40142/L/24",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, por el que se propicia liberar el pago del Impuesto sobre los Ingresos Brutos a quienes adhieran al Régimen de Regularización de Activos, instituido en el Título II de la Ley Nacional Nº 27743.",
+ "tema": "Proyecto de Ley, iniciado por el Poder Ejecutivo, por el que se propicia liberar el pago del Impuesto sobre los Ingresos Brutos a quienes adhieran al Régimen de Regularización de Activos, instituido en el Título II de la Ley Nacional Nº 27743.",
+ "titulo": "Proyecto de Ley, iniciado por el Poder Ejecutivo",
+ "autores": [],
+ "comisiones": [
+  "Economia y Presupuesto",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2024-08-21",
+  "ultimo_movimiento": {
+   "fecha": "2024-09-06",
+   "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2024-08-21"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": null,
+   "texto": "Se presentó el proyecto",
+   "detalle": null
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-08-21",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 12 del Período 146"
+  },
+  {
+   "fecha": "2024-08-21",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 12 del Período 146"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho de la Cámara en comisión",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-09-06",
+   "texto": "Se comunicó al Poder Ejecutivo",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-09-06",
+   "texto": "La ley se promulgó y se publicó en el Boletín Oficial",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-09-06",
+   "texto": "La ley se promulgó y se publicó en el Boletín Oficial",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 12 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-08-21"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 12 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-08-21"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas Con Despacho Cámara En Comisión",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Notificado Al Poder Ejecutivo",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2024-09-06"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Ley Sancionada, Promulgada Y Publicada En B.O",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2024-09-06"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Ley Sancionada, Promulgada Y Publicada En B.O",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2024-09-06"
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 10980",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=YmeM3AOf2mI="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=40142%2FL%2F24",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

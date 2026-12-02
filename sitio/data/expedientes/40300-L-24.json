@@ -1,0 +1,131 @@
+{
+ "numero": "40300/L/24",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, modificando el radio comunal de la localidad de Bañado de Soto, Dpto. Cruz del Eje.",
+ "tema": "Modificando el radio comunal de la localidad de Bañado de Soto, Dpto. Cruz del Eje.",
+ "titulo": "Modificación del radio comunal de la localidad de Bañado de Soto",
+ "autores": [],
+ "comisiones": [
+  "Asuntos Municipales y Comunales",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2024-09-18",
+  "ultimo_movimiento": {
+   "fecha": "2025-09-10",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2025-09-10"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": null,
+   "texto": "Se presentó el proyecto",
+   "detalle": null
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-09-18",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 14 del Período 146"
+  },
+  {
+   "fecha": "2024-09-18",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 14 del Período 146"
+  },
+  {
+   "fecha": "2025-09-10",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Especial 4 del Período 147"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 14 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-09-18"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 14 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-09-18"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Especial 4 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-09-10"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Anexos",
+   "nombre": "02e985f7-99a9-4b0a-a685-3689fc75ff15 · Plano Bañado de Soto.pdf · 9/26/2024 10:18:02 AM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=02e985f7-99a9-4b0a-a685-3689fc75ff15&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Asuntos Municipales y Comunales · 18",
+   "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (9/10/2025)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11061",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=VddYNWaAZCo="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11061",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=PThZ_V3PVv8="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=40300%2FL%2F24",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

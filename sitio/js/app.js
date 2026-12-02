@@ -5,7 +5,7 @@ import {
 import * as V from "./vistas.js";
 
 const app = document.getElementById("app");
-const datos = { indice: null, novedades: [], estado: null, glosario: {} };
+const datos = { indice: null, novedades: [], estado: null, glosario: {}, sesiones: {} };
 const vista = { pestania: "fondo", tarjeta: null, texto: "", orden: "recientes", comision: "", legislador: "", limite: 30, soloIniciados: false };
 let ultimaLista = "#/elegir";
 let ultimaListaNombre = "Legisladores";
@@ -64,7 +64,7 @@ function cabecera(seccion) {
 function sinEventos() { app.onclick = app.oninput = app.onchange = app.onsubmit = null; }
 
 // --- pantallas con lista -------------------------------------------------------
-function pantallaLista({ arriba, numeros, propio = null, conSelectores = false }) {
+function pantallaLista({ arriba, numeros, propio = null, conSelectores = false, titulo = null }) {
   const hoy = hoyAR();
   const aj = datos.indice.ajustes;
   const legs = legsPorSlug();
@@ -103,7 +103,7 @@ function pantallaLista({ arriba, numeros, propio = null, conSelectores = false }
 
   app.innerHTML = `<div class="banda"><div class="cont">${arriba}${propio ? '<div id="alcance"></div>' : ""}<div id="indicadores"></div></div></div>
     <div class="cont"><div id="atender"></div>${conSelectores ? '<div id="tabla-bloque" class="seccion"></div>' : ""}
-      <section class="seccion" aria-labelledby="t-todos"><div class="titulo-sec"><h2 id="t-todos">${propio ? "Proyectos" : "Proyectos del bloque"}</h2></div>
+      <section class="seccion" aria-labelledby="t-todos"><div class="titulo-sec"><h2 id="t-todos">${titulo ?? (propio ? "Proyectos" : "Proyectos del bloque")}</h2></div>
         ${selectores}<div id="zona-lista"></div></section></div>`;
   if (conSelectores) {
     document.getElementById("tabla-bloque").innerHTML = `<div class="titulo-sec"><h2>Por legislador</h2><span class="aux">Tocá un nombre para ver su panel</span></div>`
@@ -160,11 +160,22 @@ function pantallaLegislador(slug) {
 }
 
 function pantallaBloque() {
-  const todos = Object.keys(datos.indice.expedientes);
+  // Solo los firmados por el bloque: las leyes del Ejecutivo y los destacados están en "Otros proyectos".
+  const todos = Object.keys(datos.indice.expedientes).filter((n) => datos.indice.expedientes[n].autores_bloque.length);
   ultimaListaNombre = "Todo el bloque";
   pantallaLista({
     arriba: `<h1>Todo el bloque</h1><p class="bajada">${todos.length.toLocaleString("es-AR")} proyectos firmados por al menos un integrante del bloque UCR en este mandato.</p>`,
     numeros: todos, conSelectores: true,
+  });
+}
+
+function pantallaOtros(cual) {
+  const destacados = cual === "destacados";
+  const numeros = destacados ? (datos.indice.destacados || []) : (datos.indice.ejecutivo || []);
+  ultimaListaNombre = destacados ? "Destacados" : "Leyes del Ejecutivo";
+  pantallaLista({
+    arriba: V.bandaOtros(destacados, (datos.indice.ejecutivo || []).length, (datos.indice.destacados || []).length),
+    numeros, titulo: "Proyectos",
   });
 }
 
@@ -225,6 +236,7 @@ async function pantallaExpediente(id) {
     app.innerHTML = V.ficha(d, {
       hoy: hoyAR(), aj: datos.indice.ajustes, glosario: datos.glosario, legsLista: datos.indice.legisladores,
       legs: legsPorSlug(), volver: ultimaLista, volverNombre: ultimaListaNombre,
+      sesiones: datos.sesiones, enIndice: datos.indice.expedientes[d.numero],
     });
     document.title = `${d.numero} · Seguimiento legislativo`;
   } catch {
@@ -247,7 +259,9 @@ async function rutear() {
   if (seccion !== "exp" && hash !== ultimaLista) reiniciarVista();
   if (seccion === "leg" && arg) { ultimaLista = hash; cabecera("mios"); pantallaLegislador(decodeURIComponent(arg)); cabecera("mios"); }
   else if (seccion === "bloque") { ultimaLista = hash; cabecera("bloque"); pantallaBloque(); }
-  else if (seccion === "exp" && arg) { cabecera(ultimaLista.startsWith("#/bloque") ? "bloque" : ultimaLista.startsWith("#/buscar") ? "buscar" : "mios"); await pantallaExpediente(decodeURIComponent(arg)); }
+  else if (seccion === "otros") { ultimaLista = hash; cabecera("otros"); pantallaOtros(arg); }
+  else if (seccion === "exp" && arg) { cabecera(ultimaLista.startsWith("#/bloque") ? "bloque" : ultimaLista.startsWith("#/buscar") ? "buscar"
+    : ultimaLista.startsWith("#/otros") ? "otros" : "mios"); await pantallaExpediente(decodeURIComponent(arg)); }
   else if (seccion === "buscar") {
     ultimaLista = hash; cabecera("buscar"); pantallaBuscar(arg ? decodeURIComponent(hash.split("/").slice(2).join("/")) : "");
     window.scrollTo(0, 0);
@@ -267,9 +281,10 @@ async function rutear() {
 
 async function iniciar() {
   try {
-    [datos.indice, datos.novedades, datos.estado, datos.glosario] = await Promise.all([
+    [datos.indice, datos.novedades, datos.estado, datos.glosario, datos.sesiones] = await Promise.all([
       cargarJSON("data/indice.json"), cargarJSON("data/novedades.json", []),
       cargarJSON("data/estado.json", null), cargarJSON("data/glosario.json", {}),
+      cargarJSON("data/sesiones.json", {}),
     ]);
   } catch {
     app.innerHTML = '<div class="cont"><p class="vacio">Todavía no hay datos publicados. La primera actualización puede tardar unas horas.</p></div>';

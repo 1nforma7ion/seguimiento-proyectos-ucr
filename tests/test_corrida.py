@@ -113,6 +113,8 @@ def falso(monkeypatch):
     reg.caidas_detalle = 0   # cuántas consultas de detalle más fallan (portal caído por un rato)
     reg.caidas_listado = 0   # ídem para el listado
     reg.esperas = []         # pausas que hizo la corrida esperando al portal
+    reg.ejecutivo = {}       # {numero: extracto} de proyectos de ley del Poder Ejecutivo
+    reg.sesiones = {}
 
     def listar(portal, id_portal, desde, hasta):
         reg.llamadas.append((id_portal, desde, hasta))
@@ -132,10 +134,12 @@ def falso(monkeypatch):
             raise PortalError("fuera de servicio")
         if numero in reg.fallan or "*" in reg.fallan:
             raise reg.excepcion(f"no se encontró {numero}")
-        return (f"Extracto {numero}", reg.autores.get(numero, ["Ferrero, Alejandra"]) if con_autores else None,
+        return (getattr(reg, "extractos", {}).get(numero, f"Extracto {numero}"), reg.autores.get(numero, ["Ferrero, Alejandra"]) if con_autores else None,
                 reg.rutas.get(numero, ruta_en_comision()), ["Legislación General"] if con_comisiones else None)
 
     monkeypatch.setattr(corrida, "listar_autor", listar)
+    monkeypatch.setattr(corrida, "listar_ejecutivo", lambda portal, desde, hasta: (dict(reg.ejecutivo), []))
+    monkeypatch.setattr(corrida, "sesiones_en_linea", lambda portal: dict(reg.sesiones))
     monkeypatch.setattr(corrida, "detalle", detalle)
     monkeypatch.setattr(corrida, "verificar_bloque_en_linea", lambda portal, legs: [])
     return reg
@@ -364,3 +368,41 @@ def test_correr_actualiza_datos_viejos_sin_consultarlos(raiz, falso):
     correr(raiz, solo="ferrero", hoy=MARTES + timedelta(days=1))
     assert falso.detalles == []  # aprobado: no se consulta el portal
     assert leer(raiz, "indice.json")["expedientes"]["1/D/26"]["estado"]["fecha_resultado"] == "2026-10-29"
+
+
+PRESUPUESTO = "Proyecto de Ley, iniciado por el Poder Ejecutivo, estableciendo el Presupuesto General para el año 2026."
+
+
+def test_sigue_las_leyes_del_poder_ejecutivo(raiz, falso):
+    falso.ejecutivo = {"44749/L/25": PRESUPUESTO, "44750/N/25": "Nota del Ministerio…"}
+    falso.autores["44749/L/25"] = []
+    falso.extractos = {"44749/L/25": PRESUPUESTO}
+    falso.rutas["44749/L/25"] = ruta_en_comision(date(2025, 11, 19))
+    assert correr(raiz) == 0
+    idx = leer(raiz, "indice.json")
+    assert idx["ejecutivo"] == ["44749/L/25"]                 # solo proyectos de ley, no notas
+    assert idx["expedientes"]["44749/L/25"]["origen"] == "ejecutivo"
+    assert "_ejecutivo" in progreso(raiz)["listado_completo"]
+
+
+def test_trae_los_destacados_aunque_no_los_firme_el_bloque(raiz, falso):
+    (raiz / "config" / "destacados.json").write_text(
+        '[{"numero": "9/L/25", "posicion": "En contra."}]', encoding="utf-8")
+    falso.autores["9/L/25"] = ["Juez, Daniel"]
+    assert correr(raiz) == 0
+    e = leer(raiz, "indice.json")["expedientes"]["9/L/25"]
+    assert e["destacado"] is True and e["posicion"] == "En contra." and e["origen"] == "otro"
+
+
+def test_guarda_los_enlaces_a_las_sesiones(raiz, falso):
+    falso.sesiones = {"147-21-ordinaria": {"fecha": "2025-12-03", "url": "https://x", "fuente": "diario"}}
+    correr(raiz)
+    assert leer(raiz, "sesiones.json")["147-21-ordinaria"]["url"] == "https://x"
+
+
+def test_si_fallan_las_sesiones_la_corrida_sigue_bien(raiz, falso, monkeypatch):
+    def falla(portal):
+        raise corrida.PortalError("caído")
+    monkeypatch.setattr(corrida, "sesiones_en_linea", falla)
+    assert correr(raiz) == 0
+    assert any("sesiones" in a for a in leer(raiz, "estado.json")["advertencias"])

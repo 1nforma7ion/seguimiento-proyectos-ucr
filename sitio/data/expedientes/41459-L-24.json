@@ -1,0 +1,116 @@
+{
+ "numero": "41459/L/24",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, aprobando el Convenio suscripto entre la Provincia y FCA Automóbiles Argentina SA, FCA Fiat Chrysler Automóveis Brasil Ltda. y Suramericana de Plásticos Soplados S.A.U. que, bajo el Nº 020/2024, tiene por finalidad generar nuevas fuentes de trabajo, mediante la producción de pick ups, autos, componentes, autopartes y repuestos, estableciendo incentivos fiscales.",
+ "tema": "Aprobando el Convenio suscripto entre la Provincia y FCA Automóbiles Argentina SA, FCA Fiat Chrysler Automóveis Brasil Ltda. y Suramericana de Plásticos Soplados S.A.U. que, bajo el Nº 020/2024, tiene por finalidad generar nuevas fuentes de trabajo, mediante la producción de pick ups, autos, componentes, autopartes y repuestos, estableciendo incentivos fiscales.",
+ "titulo": "Aprobación del Convenio suscripto entre la Provincia y FCA Automóbiles Argentina SA",
+ "autores": [],
+ "comisiones": [
+  "Industria y Minería",
+  "Economia y Presupuesto"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2024-12-12",
+  "ultimo_movimiento": {
+   "fecha": "2024-12-12",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2024-12-12"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2024-12-12",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 21 del Período 146"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-12-12",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 21 del Período 146"
+  },
+  {
+   "fecha": "2024-12-12",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 21 del Período 146"
+  },
+  {
+   "fecha": "2024-12-12",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 21 del Período 146"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho de la Cámara en comisión",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 21 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-12-12"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 21 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-12-12"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 21 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-12-12"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 21 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-12-12"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas Con Despacho Cámara En Comisión",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Anexos",
+   "nombre": "6109e6ef-3aed-40ef-aedb-0e6e7a957e12 · Anexo Ley 11013 Convenio 20-24_firmado.pdf · 12/17/2024 6:16:33 PM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=6109e6ef-3aed-40ef-aedb-0e6e7a957e12&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11013",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=Fn4YsMj3SdI="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=41459%2FL%2F24",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

@@ -10,6 +10,7 @@ from .bloque import URL_LEGISLADORES, verificar_bloque
 from .config import cargar_config
 from .parse import parse_autores, parse_comisiones, parse_resultados, parse_ruta, parse_total
 from .portal import TARGET_AUTORES, TARGET_COMISIONES, TARGET_RUTA, PortalError
+from .sesiones import sesiones_en_linea
 
 POR_PAGINA = 10
 MAX_PASADAS = 8
@@ -18,21 +19,31 @@ MAX_PASADAS = 8
 # --- descubrimiento ---------------------------------------------------------
 
 def listar_autor(portal, id_portal: int, desde: date, hasta: date) -> tuple[dict[str, str], list[date]]:
-    """Todos los expedientes del autor con estado parlamentario en [desde, hasta).
+    """Todos los expedientes del autor con estado parlamentario en [desde, hasta)."""
+    return _listar(portal, lambda d, h: portal.consultar_autor(id_portal, d, h), desde, hasta)
+
+
+def listar_ejecutivo(portal, desde: date, hasta: date) -> tuple[dict[str, str], list[date]]:
+    """Todos los proyectos de ley del Poder Ejecutivo con estado parlamentario en [desde, hasta)."""
+    return _listar(portal, portal.consultar_ejecutivo, desde, hasta)
+
+
+def _listar(portal, consultar, desde: date, hasta: date) -> tuple[dict[str, str], list[date]]:
+    """Recorre una búsqueda avanzada completa.
 
     El portal ordena al azar, así que se parte el rango hasta que cada consulta
     entre en una sola página. Un día con más de 10 se recorre varias veces.
     Devuelve {numero: extracto} y los días que no se pudieron completar.
     """
-    html = portal.consultar_autor(id_portal, desde, hasta)
+    html = consultar(desde, hasta)
     total = parse_total(html)
     encontrados = _resultados(html, total)
     if total <= POR_PAGINA:
         return encontrados, []
     if (hasta - desde).days > 1:
         medio = desde + (hasta - desde) // 2
-        a, pend_a = listar_autor(portal, id_portal, desde, medio)
-        b, pend_b = listar_autor(portal, id_portal, medio, hasta)
+        a, pend_a = _listar(portal, consultar, desde, medio)
+        b, pend_b = _listar(portal, consultar, medio, hasta)
         return {**a, **b}, pend_a + pend_b
     paginas = math.ceil(total / POR_PAGINA)
     for _ in range(MAX_PASADAS):
@@ -83,6 +94,7 @@ def _guardar(dir_datos, cfg, hoy, numero, extracto, autores, ruta, comisiones, a
 
 
 MAX_FALLAS_SEGUIDAS = 3
+CLAVE_EJECUTIVO = "_ejecutivo"   # en progreso.json, junto a los legisladores
 # Si el portal se cae, la corrida espera y reintenta antes de rendirse (en segundos: 5, 10 y 20 minutos).
 # El portal suele tener caídas de unos minutos; abortar a la primera dejaba días sin actualizar.
 PAUSAS_PORTAL_CAIDO = (300, 600, 1200)
@@ -145,9 +157,11 @@ def correr(raiz: Path, portal, hoy: date, ahora: datetime, solo: str | None = No
                     return False
                 esperar_al_portal(e)
 
-    def listar(id_portal, desde_, hasta_):
+    def listar(id_portal, desde_, hasta_, funcion=None):
         while True:
             try:
+                if funcion is not None:
+                    return funcion(portal, desde_, hasta_)
                 return listar_autor(portal, id_portal, desde_, hasta_)
             except PortalError as e:
                 if "devolvió 0 resultados" in str(e) or "haya cambiado" in str(e):
@@ -201,6 +215,29 @@ def correr(raiz: Path, portal, hoy: date, ahora: datetime, solo: str | None = No
                 completos[leg.slug] = hoy.isoformat()
             almacen.guardar_progreso(dir_datos, progreso)
 
+        if not solo:
+            # Proyectos de ley del Poder Ejecutivo (presupuesto, impositiva, endeudamiento…): el bloque
+            # no los firma, pero los debate y vota. Mismo esquema que un legislador: carga completa una
+            # vez, después solo la ventana de los últimos días.
+            a_tiempo()
+            carga_completa = completo or CLAVE_EJECUTIVO not in completos
+            desde = desde_fecha if carga_completa else ventana
+            encontrados, sin_completar = listar(None, desde, hasta, funcion=listar_ejecutivo)
+            encontrados = {n: x for n, x in encontrados.items() if "/L/" in n}
+            incompleto = bool(sin_completar)
+            for numero in sorted(set(encontrados) - set(conocidos) - nuevos):
+                a_tiempo()
+                if not intentar(numero, lambda: guardar_nuevo(numero, encontrados[numero])):
+                    incompleto = True
+            if carga_completa and not incompleto:
+                completos[CLAVE_EJECUTIVO] = hoy.isoformat()
+            almacen.guardar_progreso(dir_datos, progreso)
+
+            # Proyectos destacados por el bloque (config/destacados.json), aunque no los haya firmado.
+            for numero in sorted({x["numero"] for x in cfg.destacados} - set(conocidos) - nuevos):
+                a_tiempo()
+                intentar(numero, lambda: guardar_nuevo(numero, ""))
+
         es_lunes = hoy.weekday() == 0
         for numero, d in sorted(conocidos.items()):
             if numero in nuevos:
@@ -225,6 +262,16 @@ def correr(raiz: Path, portal, hoy: date, ahora: datetime, solo: str | None = No
         ok = False
         advertencias.append(f"La corrida falló por un error inesperado ({type(e).__name__}: {e})")
 
+    if not solo:
+        # Enlaces a la Versión Taquigráfica / Diario de Sesiones de cada sesión. Si falla, no es grave:
+        # quedan los enlaces de la vez anterior.
+        try:
+            sesiones = sesiones_en_linea(portal)
+            if sesiones:
+                almacen._escribir(dir_datos / "sesiones.json", sesiones)
+        except Exception as e:  # noqa: BLE001
+            advertencias.append(f"No se pudo actualizar la lista de sesiones ({e})")
+
     almacen.guardar_progreso(dir_datos, progreso)
     faltan = [l.nombre_mostrar for l in cfg.legisladores if l.slug not in completos]
     if faltan:
@@ -233,7 +280,7 @@ def correr(raiz: Path, portal, hoy: date, ahora: datetime, solo: str | None = No
     advertencias += [f"{slug}: el {date.fromisoformat(d):%d/%m/%Y} no se pudieron leer todos los expedientes; "
                      "se reintenta en la próxima corrida" for slug, dias in sorted(pendientes.items()) for d in dias]
     advertencias += [f"Estado desconocido en el portal: {v}" for v in sorted(desconocidos)]
-    almacen.construir_indice(dir_datos, cfg.legisladores, cfg.ajustes, ahora)
+    almacen.construir_indice(dir_datos, cfg.legisladores, cfg.ajustes, ahora, destacados=cfg.destacados)
     almacen.construir_novedades(dir_datos, hoy, cfg.ajustes["dias_novedades"], cfg.etapas)
     # Los datos cuentan como "al día" solo si la corrida terminó bien y ya están todos los legisladores.
     almacen.escribir_estado(dir_datos, ok, advertencias, ahora, al_dia=ok and not faltan)

@@ -156,3 +156,16 @@ def test_portal_fuera_de_servicio_da_un_mensaje_claro():
     p, _ = portal_con([ERROR_PORTAL] * 4, pausa=0)
     with pytest.raises(PortalError, match="fuera de servicio"):
         p.buscar("Ferrero")
+
+
+AVANZADA = fx_bytes("avanzada.html")
+
+
+def test_consultar_ejecutivo_filtra_por_origen_y_tipo_con_los_valores_del_formulario():
+    p, _ = portal_con([Resp(PAGINA), Resp(AVANZADA), Resp(PAGINA)])
+    p.consultar_ejecutivo(date(2025, 11, 1), date(2025, 12, 1))
+    enviar = p.sesion.llamadas[-1][2]
+    assert enviar["ctl00$Body$LB_Origen"] == "nNFzMzcYLBg="          # Poder Ejecutivo Provincia de Córdoba
+    assert enviar["ctl00$Body$LB_TipoExpediente"] == "nNFzMzcYLBg="  # Proyecto de Ley
+    assert enviar["ctl00$Body$TB_FechaEstadoParlamentarioDesde"] == "01/11/2025"
+    assert not enviar.get("ctl00$Body$HF_IdAutores")  # sin filtro de autor

@@ -1,6 +1,6 @@
 // Arma el HTML de cada pantalla. Todo texto que viene de los datos pasa por esc().
 import {
-  agruparNovedades, agruparPorAnio, conteos, diasHasta, esAutorDelBloque, fechaRelativa, resumenCoautores,
+  agruparNovedades, agruparPorAnio, claveSesion, conteos, diasHasta, esAutorDelBloque, fechaRelativa, resumenCoautores,
 } from "./logica.js";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -281,9 +281,19 @@ export function ficha(d, ctx) {
   if (d.estado.caduca_el && !r) {
     pasos.push({ fecha: d.estado.caduca_el, texto: "Vence el plazo de 12 meses", detalle: "Si no se trata antes, caduca. Puede pedirse su rehabilitación.", futuro: true });
   }
+  // El primer paso de cada sesión enlaza lo que se dijo y votó ese día (una vez por sesión).
+  const sesionesVistas = new Set();
+  const sesion = (p) => {
+    const clave = claveSesion(p.detalle);
+    const s = (ctx.sesiones || {})[clave];
+    if (!s || !s.url.startsWith("https://") || sesionesVistas.has(clave)) return "";
+    sesionesVistas.add(clave);
+    const documento = s.fuente === "taquigrafica" ? "Versión taquigráfica" : "Diario de Sesiones";
+    return ` <a class="ver-sesion" href="${esc(s.url)}" target="_blank" rel="noopener" title="${documento} de esa sesión: lo que se dijo y se votó">Ver la sesión ↗</a>`;
+  };
   const tiempo = agruparPorAnio(pasos).map((g) => `<div class="anio">${esc(g.anio)}</div><ol class="tiempo">${g.pasos.map((p) =>
     `<li class="paso ${p.futuro ? "futuro" : "hecho"}"><span class="f">${p.fecha ? esc(fecha(p.fecha, { day: "numeric", month: "long" })) : ""}</span><span class="p"><i></i></span>
-      <span class="x"><b>${esc(p.texto)}</b>${p.detalle ? `<small>${esc(p.detalle)}</small>` : ""}</span></li>`).join("")}</ol>`).join("");
+      <span class="x"><b>${esc(p.texto)}</b>${p.detalle ? `<small>${esc(p.detalle)}${sesion(p)}</small>` : ""}</span></li>`).join("")}</ol>`).join("");
 
   let estadoLateral = "";
   if (d.estado.caduca_el && !r) {
@@ -299,6 +309,10 @@ export function ficha(d, ctx) {
       ${d.estado.fecha_resultado ? `<p class="mm">El ${esc(fecha(d.estado.fecha_resultado))}</p>` : ""}</div>`;
   }
 
+  const enIndice = ctx.enIndice || {};
+  const posicion = enIndice.posicion
+    ? `<div class="bloque-l posicion"><h3>Posición del bloque</h3><p>${esc(enIndice.posicion)}</p></div>` : "";
+  const ejecutivo = enIndice.origen === "ejecutivo";
   const persona = (s) => `<a class="persona" href="#/leg/${esc(s)}">${avatar(legs[s], "m")}${esc(legs[s].nombre)}</a>`;
   const comisiones = d.comisiones.length
     ? d.comisiones.map((c, i) => `<div class="com"><span>${esc(c)}</span>${i === 0 && d.comisiones.length > 1 ? "<small>PRINCIPAL</small>" : ""}</div>`).join("")
@@ -325,10 +339,13 @@ export function ficha(d, ctx) {
         <section aria-labelledby="t-doc" style="margin-top:28px"><div class="titulo-sec"><h2 id="t-doc">Documentos</h2>${que(glosario, "despacho")}</div>${docs}</section>
       </div>
       <aside class="lateral" aria-label="Datos del proyecto">
+        ${posicion}
         ${estadoLateral}
         <div class="bloque-l"><h3>Comisiones ${que(glosario, "comision")}</h3>${comisiones}</div>
-        <div class="bloque-l"><h3>Autores del bloque (${deBloque.length})</h3>
-          ${deBloque.slice(0, 6).map(persona).join("") || '<p class="otros">Ninguno.</p>'}
+        <div class="bloque-l">${ejecutivo && !deBloque.length && !otros.length
+          ? '<h3>Autor</h3><p class="otros">Lo envió el Poder Ejecutivo provincial.</p>'
+          : `<h3>Autores del bloque (${deBloque.length})</h3>
+          ${deBloque.slice(0, 6).map(persona).join("") || '<p class="otros">Ninguno.</p>'}`}
           ${deBloque.length > 6 ? `<details class="mas-personas"><summary>Ver ${deBloque.length - 6} más</summary>${deBloque.slice(6).map(persona).join("")}</details>` : ""}
           ${otros.length ? `<h3 style="margin-top:14px">Otros autores (${otros.length})</h3><p class="otros">${otros.map(esc).join(" · ")}</p>` : ""}
         </div>
@@ -359,6 +376,19 @@ export function comoFunciona(glosario, aj) {
       </div>
       <section style="margin-top:44px" aria-labelledby="t-glos"><div class="titulo-sec"><h2 id="t-glos">Palabras que vas a ver</h2></div><dl class="gloss">${def}</dl></section>
     </div>`;
+}
+
+// --- otros proyectos que sigue el bloque ----------------------------------------------
+
+export function bandaOtros(destacados, nEjecutivo, nDestacados) {
+  const op = (href, texto, n, activo) => `<a href="${href}" aria-current="${activo ? "page" : "false"}">${texto}<span class="c">${n}</span></a>`;
+  return `<h1>Otros proyectos que sigue el bloque</h1>
+    <p class="bajada">${destacados
+      ? "Proyectos que el bloque eligió seguir aunque no los haya firmado. Cuando corresponde, se indica la posición del bloque."
+      : "Proyectos de ley que envió el Gobernador: presupuesto, impuestos, endeudamiento, reformas. El bloque no los firma, pero los debate y los vota."}</p>
+    <nav class="alcance alcance-enlaces" aria-label="Qué proyectos mostrar">
+      ${op("#/otros", "Leyes del Ejecutivo", nEjecutivo, !destacados)}${op("#/otros/destacados", "Destacados", nDestacados, destacados)}
+    </nav>`;
 }
 
 // --- buscador global ------------------------------------------------------------

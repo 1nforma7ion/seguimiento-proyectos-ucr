@@ -33,3 +33,13 @@ def test_ajustes_y_etapas_cargados():
     cfg = cargar_config(RAIZ)
     assert cfg.ajustes["dias_por_caducar"] == 60
     assert cfg.etapas["estados"]["Caducado"]["resultado"] == "caduco"
+
+
+def test_destacados_es_opcional(tmp_path):
+    import shutil
+    shutil.copytree(RAIZ / "config", tmp_path / "config")
+    (tmp_path / "config" / "destacados.json").unlink(missing_ok=True)
+    assert cargar_config(tmp_path).destacados == []
+    (tmp_path / "config" / "destacados.json").write_text(
+        '[{"numero": "44749/L/25", "posicion": "A favor en general."}]', encoding="utf-8")
+    assert cargar_config(tmp_path).destacados == [{"numero": "44749/L/25", "posicion": "A favor en general."}]

@@ -1,0 +1,81 @@
+{
+ "numero": "48686/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, facultando al Gobierno Provincial a suscribir con el Estado Nacional el acuerdo de compensación de deudas y créditos recíprocos en el marco del Régimen de Extinción de Obligaciones Recíprocas creado por Decreto del Poder Ejecutivo Nacional Nº 969/2024 y su modificatorio Decreto Nº 171/2026.",
+ "tema": "Facultando al Gobierno Provincial a suscribir con el Estado Nacional el acuerdo de compensación de deudas y créditos recíprocos en el marco del Régimen de Extinción de Obligaciones Recíprocas creado por Decreto del Poder Ejecutivo Nacional Nº 969/2024 y su modificatorio Decreto Nº 171/2026.",
+ "titulo": "Autorización al Gobierno Provincial a suscribir con el Estado Nacional el acuerdo de compensación de deudas y…",
+ "autores": [],
+ "comisiones": [
+  "Economia y Presupuesto",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 2,
+  "etapa_nombre": "En estudio en comisión",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2026-11-18",
+  "ultimo_movimiento": {
+   "fecha": "2026-11-18",
+   "texto": "Pasó a estudio en comisión"
+  },
+  "caduca_el": "2027-11-18",
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-11-18",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-11-18",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  },
+  {
+   "fecha": "2026-11-18",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48686%2FL%2F26",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

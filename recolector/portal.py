@@ -53,6 +53,7 @@ class Portal:
         self._campos: dict[str, str] | None = None
         self._avanzada = False
         self._filtros: dict[str, str] = {}
+        self._opciones: dict[str, dict[str, str]] = {}
 
     # --- transporte -------------------------------------------------------
     def _esperar_turno(self):
@@ -122,7 +123,30 @@ class Portal:
         self._recordar(URL_BUSCAR, self.get(URL_BUSCAR))
         html = self.postback("", {"ctl00$Body$B_Avanzada": "Avanzada"})
         self._avanzada = True
+        # Las listas del formulario (origen, tipo…) usan valores codificados: se leen del propio formulario.
+        soup = BeautifulSoup(html, "html.parser")
+        self._opciones = {sel.get("name"): {o.get_text(strip=True): o.get("value") for o in sel.find_all("option")}
+                          for sel in soup.find_all("select") if sel.get("name")}
         return html
+
+    def _opcion(self, campo: str, texto: str) -> str:
+        try:
+            return self._opciones[campo][texto]
+        except KeyError:
+            raise PortalError(f"El formulario del portal ya no tiene la opción «{texto}»: puede que haya cambiado") from None
+
+    def consultar_ejecutivo(self, desde: date, hasta: date) -> str:
+        """Búsqueda avanzada de proyectos de ley enviados por el Poder Ejecutivo, por fecha de estado
+        parlamentario en [desde, hasta). Devuelve la página 1 de resultados."""
+        if not self._avanzada:
+            self.abrir_avanzada()
+        self._filtros = {
+            "ctl00$Body$LB_Origen": self._opcion("ctl00$Body$LB_Origen", "Poder Ejecutivo Provincia de Córdoba"),
+            "ctl00$Body$LB_TipoExpediente": self._opcion("ctl00$Body$LB_TipoExpediente", "Proyecto de Ley"),
+            "ctl00$Body$TB_FechaEstadoParlamentarioDesde": desde.strftime("%d/%m/%Y"),
+            "ctl00$Body$TB_FechaEstadoParlamentarioHasta": hasta.strftime("%d/%m/%Y"),
+        }
+        return self.postback("", {**self._filtros, "ctl00$Body$B_BusquedaAvanzada": "Buscar"})
 
     def consultar_autor(self, id_portal: int, desde: date, hasta: date) -> str:
         """Búsqueda avanzada por autor y fecha de estado parlamentario en [desde, hasta).

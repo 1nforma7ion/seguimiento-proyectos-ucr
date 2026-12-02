@@ -1,0 +1,1525 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head><meta charset="UTF-8" /><meta name="description" content="Medio de ingreso para los proyectos, notas, comunicaciones oficiales y pliegos a la Mesa de Entrada de Secretaría Legislativa de la Unicameral" /><meta name="keyword" content="Gestión,Legislativa,Digital,Legislatura,Provincia,Córdoba" /><meta name="author" content="Legislatura de la Provincia de Córdoba" /><meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><title>
+	Gestión Legislativa Digital
+</title><link rel="shortcut icon" href="../Images/favicon.ico" type="image/x-icon" />
+
+    
+    
+    <link rel="stylesheet" href="../Vendors/Bootstrap/bootstrap.min.css?1.37.1" />
+    
+    <link rel="stylesheet" href="../Vendors/Icons/font-awesome.min.css?1.37.1" />
+    
+    <link rel="stylesheet" href="../Vendors/Pace/pace.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/SweetAlert2/sweetalert2.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/ChecksRadios/checks-radios.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/Select2/select2.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/DatePicker/datepicker.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/TimePicker/timepicker.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/DataTables/datatables.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/Switchery/switchery.min.css?1.37.1" />
+    
+    <link rel="stylesheet" href="../Content/Public.css?1.37.1">
+    
+    <style>
+    </style>
+
+    
+    
+    <script src="../Vendors/Pace/pace.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/jQuery/jquery.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Bootstrap/bootstrap.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/SweetAlert2/sweetalert2.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/AutoNumeric/autonumeric.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Select2/select2.min.js?1.37.1"></script>
+    <script src="../Vendors/Select2/es.js?1.37.1"></script>
+    
+    <script src="../Vendors/DatePicker/datepicker.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/TimePicker/timepicker.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/DataTables/datatables.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/buttons.html5.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/buttons.print.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/datatables.buttons.min.js?1.37.1"></script>
+    <script src="../Vendors/DataTables/plugins/jszip.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Switchery/switchery.min.js?1.37.1"></script>
+    
+    <script src="../Vendors/Mask/mask.min.js?1.37.1"></script>
+    
+    <script src="../Scripts/App.js?1.37.1"></script>
+    
+    <script>
+
+        var regionalSettings = {
+            DateFormat: "dd/MM/yyyy",
+            FirstWeekDay: 0,
+            MoneyDecimalDigits: 2,
+            MoneyDecimalSymbol: ",",
+            MoneyFillDecimalsWithZeros: true,
+            MoneyGroupSeparator: ".",
+            MoneyLeadZeros: false,
+            MoneySymbol: "AR$",
+            MoneySymbolPosition: "p",
+            NumericDecimalDigits: 2,
+            NumericDecimalSymbol: ",",
+            NumericFillDecimalsWithZeros: true,
+            NumericGroupSeparator: ".",
+            NumericLeadZeros: false,
+            ServerOffSet: 0,
+            TimeFormat: 24,
+            TimeZoneOffSet: -180
+        };
+
+        $(document).ready(function () {
+
+            // Evento de actualizacion de un UpdatePanel
+            var prm = Sys.WebForms.PageRequestManager.getInstance();
+            prm.add_endRequest(function () {
+
+                SetRegionalSettings(regionalSettings);
+
+            });
+
+            SetRegionalSettings(regionalSettings);
+        });
+    </script>
+
+    
+
+    
+    
+    <link rel="stylesheet" href="../Vendors/jQCloud/jqcloud.min.css?1.37.1">
+    
+    <link rel="stylesheet" href="../Vendors/Timeline/timeline.css?1.37.1">
+    
+    <style>
+        a {
+            color: #54778c;
+        }
+
+            a:hover {
+                color: #000;
+                text-decoration: none;
+            }
+
+        .result-number {
+            font-size: 20px;
+            line-height: 1.3;
+        }
+
+        .modal-lg {
+            max-width: 90% !important;
+        }
+
+        #mdlNubePalabras > div > div > div.modal-body {
+            margin: 0 auto;
+        }
+
+        .bullet {
+            background-color: white;
+            font-size: 14px;
+            font-weight: bold;
+            color: black;
+            border-radius: 20px;
+            width: 30px;
+            height: 30px;
+            margin: 5px;
+            line-height: 30px;
+            opacity: 0.9;
+        }
+
+        th, td {
+            border: none !important;
+        }
+
+        .input-group-append {
+            height: 38px;
+        }
+
+        .input-group-text {
+            border-radius: 0px;
+            background-color: white;
+        }
+
+        #mdlWordCloud > div > div > div.modal-body {
+            margin: 0 auto;
+        }
+
+        #Body_TB_FechaEstadoParlamentarioDesde {
+            border-left: none;
+        }
+
+        #Body_UP_FechaEstadoParlamentario > div > span {
+            width: 100px !important;
+        }
+
+        #Body_TB_FechaAprobacionDesde {
+            border-left: none;
+        }
+
+        #Body_UP_FechaAprobacion > div > span {
+            width: 100px !important;
+        }
+
+        #Body_P_Texto > div > div > div > span {
+            margin-top: 7px;
+        }
+
+        div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 75px) !important;
+        }
+
+        /* Checks All - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
+        #Body_P_Camara > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_CamaraCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_Origen > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_OrigenCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_TipoExpediente > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_TipoExpedienteCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_ClaseExpediente > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_ClaseExpedienteCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_Bloque > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_BloqueCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_Comision > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_ComisionCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_Estado > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_EstadoCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_UP_Situacion > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_SituacionCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_Ruta > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_RutaCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_P_TipoAprobacion > div.input-group > span.select2.select2-container.select2-container {
+            width: calc(100% - 41px) !important;
+        }
+
+        #Body_LB_TipoAprobacionCheckAll {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+        /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Checks All */
+
+        #Body_LB_EliminaEstado {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+
+        #Body_LB_EliminaFechaAprob {
+            border-left: none;
+            border: 1px solid #ced4da;
+        }
+    </style>
+
+    
+    
+    <script src="../Vendors/jQCloud/jqcloud.min.js?1.37.1"></script>
+    
+    <script src="../Scripts/WordCloud.js"></script>
+    
+    <script>
+
+        var wc = "";
+        $(document).ready(function () {
+
+            // Evento mdlNubePalabras Shown
+            $('#mdlNubePalabras').on('shown.bs.modal', function (e) {
+                WordCloud(wc);
+            });
+
+            $('.modal').on('hidden.bs.modal', function () {
+                if ($(".modal:visible").length > 0) {
+                    setTimeout(function () {
+                        $('body').addClass('modal-open');
+                    }, 200)
+                }
+            });
+
+            // Comportamiento del Enter
+            $(document).on('keypress', function (e) {
+                if (e.which == 13) {
+                    if ($("#Body_B_BusquedaSimple").is(":visible")) {
+                        $("#Body_B_BusquedaSimple").trigger("click");
+                    } else {
+                        $("#Body_B_BusquedaAvanzada").trigger("click");
+                    }
+                }
+            });
+        });
+        
+
+        function pageLoad() {
+
+            $("#Body_TB_FechaEstadoParlamentarioDesde, #Body_TB_FechaEstadoParlamentarioHasta, #Body_TB_FechaAprobacionDesde, #Body_TB_FechaAprobacionHasta").on('click', function () {
+                setTimeout(function () {
+                    var top = $(".datepicker").css("top").replace("px", "");
+                    top = Number(top) + 90;
+                    $(".datepicker").css("top", top + "px");
+                }, 10);
+            });
+        }
+
+        function ShowExpediente(numero) {
+            $("#Body_L_ExpedienteNumero").html(numero);
+            $("#mdlExpediente").modal("show");
+        }
+
+        function ShowAutores(numero, texto) {
+            $("#Body_L_AutoresNumero").html(numero);
+            $("#mdlAutores").modal("show");
+        }
+
+        function ShowComisiones(numero, texto) {
+            $("#Body_L_ComisionesNumero").html(numero);
+            $("#mdlComisiones").modal("show");
+        }
+
+        function ShowNubePalabras(numero, texto) {
+            wc = texto;
+            $("#Body_L_NubePalabrasNumero").html(numero);
+            $("#mdlNubePalabras").modal("show");
+        }
+
+        function ShowRuta(numero) {
+            $("#Body_L_RutaNumero").html(numero);
+            $("#mdlRuta").modal("show");
+        }
+
+        function ShowDespacho(numero) {
+            $("#Body_L_DespachoNumero").html(numero);
+            $("#mdlDespacho").modal("show");
+        }
+    </script>
+</head>
+<body>
+
+    
+    <img id="img-logo-legislatura" class="d-none d-sm-block" src="../Images/Landing/logo-legislatura.svg" alt="Legislatura de la Provincia de Córdoba">
+    
+
+    <nav id="nav-bar" class="navbar sticky-top">
+
+        <a id="HL_Tiron" class="btn btn-info mr-4" href="http://datos.legiscba.gob.ar/gestion-legislativa/">
+            Datos anteriores a
+            <b>
+            2021
+            </b>
+        </a>
+
+        <a class="btn btn-outline-dark" href="../Landing.aspx"><span>Inicio</span></a>
+    </nav>
+
+    <div class="container">
+        <form name="aspnetForm" method="post" action="./Buscar.aspx" id="ctl02" autocomplete="off">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="/ScriptResource.axd?d=D9drwtSJ4hBA6O8UhT6CQo-vpnT46NPvTyiKFJYw1yVtwTEVKOnt14LRtCU1sVU9_L0YWRSNIreQCiX1J8LfqYqRiA7b33DQOPoIP8ZDY9s_RVtY1wDV-tyX6EIT2y-f6hfsEIyASZijZOMTgH3AEvu511EjTOL9Lslr9Nt93GE1&amp;t=ffffffffe6d5a9ac" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="283C23DE" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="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" />
+            
+
+            <header>
+                
+
+    <div id="Body_P_Form" class="form">
+	
+
+        <div id="Body_P_Form_Header" class="form-header">
+		
+            <div class="row">
+                <div class="col-12">
+                    <strong>
+                        <span id="Body_L_Title"></span>
+                    </strong>
+                </div>
+            </div>
+        
+	</div>
+
+        <div id="Body_P_Form_Body" class="form-body">
+		
+
+            
+            <div id="Body_P_Filters">
+			
+
+                <div id="Body_UP_Filters">
+				
+
+                        
+
+                        <div id="Body_P_BusquedaAvanzada">
+					
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_Texto" class="col-xl-12 col-lg-12 col-md-12 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Texto">Texto en el expediente</span>
+                                    <div class="input-group mb-2">
+                                        <input name="ctl00$Body$TB_Texto" type="text" id="Body_TB_Texto" class="form-control" placeholder="Texto en el expediente" />
+                                        <div class="input-group-append">
+                                            <div class="input-group-text">
+                                                <span class="check-box-horizontal"><input id="Body_CB_Literal" type="checkbox" name="ctl00$Body$CB_Literal" /><label for="Body_CB_Literal">Coincidencia exacta</label></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_Numero" class="col-xl-2 col-lg-2 col-md-2 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Numero">Nº de expediente</span>
+                                    <input name="ctl00$Body$TB_Numero" type="text" id="Body_TB_Numero" class="form-control mask-expediente text-upper" placeholder="00000/A/00" />
+                                
+					</div>
+
+                                
+                                <div id="Body_P_Camara" class="col-xl-4 col-lg-4 col-md-4 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Camara">Cámara</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_Camara" multiple="multiple" id="Body_LB_Camara" class="form-control select-multiple">
+							<option value="Zc2H83wA9Rw=">Poder Legislativo Unicameral</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_CamaraCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_CamaraCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+
+                                
+                                <div id="Body_P_Origen" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Origen">Origen</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_Origen" multiple="multiple" id="Body_LB_Origen" class="form-control select-multiple">
+							<option value="nNFzMzcYLBg=">Poder Ejecutivo Provincia de C&#243;rdoba</option>
+							<option value="SxihSaMsjBQ=">Poder Legislativo Provincia de C&#243;rdoba</option>
+							<option value="Zc2H83wA9Rw=">Iniciativa Popular</option>
+							<option value="sAokTPvY_d4=">Tribunal de Cuentas Provincia de C&#243;rdoba</option>
+							<option value="X1s6OV8KKbw=">Otros Poderes Legislativos</option>
+							<option value="Hd7Y2HKXXaI=">Poder Judicial Provincia de C&#243;rdoba</option>
+							<option value="UAJlxLqE3yY=">Municipios, Comunas y Centros Vecinales</option>
+							<option value="SXXbCrdlN08=">Ciudadano</option>
+							<option value="Kq-bM0mFHXo=">Poder Legislativo-En uso de Licencia</option>
+							<option value="9y-vjYQWpDU=">Otros-Informes de Organismos Oficiales</option>
+							<option value="SN6UE-b_4-o=">Otros Or&#237;genes</option>
+							<option value="btHlXBmleY4=">Entidades Educativas</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_OrigenCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_OrigenCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_TipoExpediente" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <span id="Body_L_TipoExpediente">Tipo de expediente</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_TipoExpediente" multiple="multiple" id="Body_LB_TipoExpediente" class="form-control select-multiple">
+							<option value="nNFzMzcYLBg=">Proyecto de Ley</option>
+							<option value="SxihSaMsjBQ=">Proyecto de Resoluci&#243;n</option>
+							<option value="Zc2H83wA9Rw=">Proyecto de Declaraci&#243;n</option>
+							<option value="sAokTPvY_d4=">Pliego</option>
+							<option value="SXXbCrdlN08=">Comunicaci&#243;n/Nota Oficial</option>
+							<option value="9y-vjYQWpDU=">Nota Oficial-Veto</option>
+							<option value="SN6UE-b_4-o=">Cuesti&#243;n de Privilegio</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_TipoExpedienteCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_TipoExpedienteCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+
+                                
+                                <div id="Body_P_ClaseExpediente" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <span id="Body_L_ClaseExpediente">Clase de expediente</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_ClaseExpediente" multiple="multiple" id="Body_LB_ClaseExpediente" class="form-control select-multiple">
+							<option value="9y-vjYQWpDU=">Proyecto de Ley - Legislativo</option>
+							<option value="priE3DYWIek=">Pedidos de Informe (Art 102 C.P.)</option>
+							<option value="o7wE1jQPimA=">Citaci&#243;n a Ministros (Art 101 C.P.)</option>
+							<option value="IISzCSxObi4=">Modificaci&#243;n de Art. del Reglamento Interno</option>
+							<option value="HyzvFJfkjgw=">Instrucci&#243;n a Senadores (Art.104 Inc.5 C.P) </option>
+							<option value="fATJVaLhlog=">Ratificaci&#243;n o Suscripci&#243;n De Convenios</option>
+							<option value="IzenJcKNxLY=">Incorporaci&#243;n y Modificaci&#243;n de Art al R.I</option>
+							<option value="57UrG-Xee54=">Benepl&#225;citos</option>
+							<option value="KXHRUP9vva8=">Adhesi&#243;n</option>
+							<option value="qizG_qnJH0w=">Reconocimientos</option>
+							<option value="ORzvofJ6yF4=">Inter&#233;s Legislativo</option>
+							<option value="5aTpKdkZ7Vc=">Desagrado, Preocupaci&#243;n, Rechazo o Repudio</option>
+							<option value="6pHcN_GfMzI=">Sugerencias y Solicitudes a Otros Poderes o terc. </option>
+							<option value="4RVXc8Iwp_w=">Declaraci&#243;n de visitante ilustre o similar</option>
+							<option value="nZpmE4Fr-CY=">Nota Para Solicitud de Licencias</option>
+							<option value="3D54FEXKeEk=">Comunicaci&#243;n Ley 9086 </option>
+							<option value="rhxtfSFoqEg=">Informes Obligatorios por Ley</option>
+							<option value="MxHm0Fyll8c=">Ejecuci&#243;n Presupuestaria </option>
+							<option value="Jy6PKZOznAM=">Cuenta de Inversi&#243;n </option>
+							<option value="gf38IAaP-1E=">Informe Cuenta de Inversi&#243;n</option>
+							<option value="YS5Hk2iIbUw=">Informe Anual del Defensor del Pueblo</option>
+							<option value="QHBmzgtMdl0=">Respuesta a Pedidos de Informe</option>
+							<option value="zXbeKwXB5-s=">Veto Total a Ley Sancionada</option>
+							<option value="ZGI1f9LVcbw=">Pliego</option>
+							<option value="M-GO4riw1Ig=">Adhesi&#243;n y Benepl&#225;cito</option>
+							<option value="bAL4ci-46Ds=">Pesar por fallecimiento</option>
+							<option value="zkTdPDQ4sac=">Cuesti&#243;n de privilegio por nota</option>
+							<option value="zewMGhUKxyM=">Cuesti&#243;n de privilegio iniciada en el recinto</option>
+							<option value="F8GQ9bIKoDk=">Incorporaci&#243;n de Art al R.I</option>
+							<option value="rm1Kd1pi3I0=">Nota de Renuncia</option>
+							<option value="WstocYgW4ao=">Otras Clases No Contempladas-R</option>
+							<option value="bWA8IRCqhfU=">Rehabilitaci&#243;n de proyectos</option>
+							<option value="XCZYIU5xg-s=">Otras Clases No Contempladas-D</option>
+							<option value="apidZIVzDd4=">Otras Clases No Contempladas-C/N</option>
+							<option value="283_Li1d8Sc=">Migraci&#243;n_Declaraci&#243;n_*</option>
+							<option value="VDkpyQobIrc=">Migraci&#243;n_Resoluci&#243;n_*</option>
+							<option value="yCAgq-cindo=">Migraci&#243;n_Ley_*</option>
+							<option value="h1at5mCX-YI=">Migraci&#243;n_Comunicaci&#243;n/Nota Oficial_*</option>
+							<option value="LkvP2ayX5fY=">Migraci&#243;n_Cuesti&#243;n de Privilegio_*</option>
+							<option value="ucQHjYrRsEA=">Veto Parcial a Ley Sancionada</option>
+							<option value="1sI1d-Xo0TE=">Proyecto de Ley - Ejecutivo</option>
+							<option value="5MKpOmHuOV8=">Sugerencias, comunic., ped.a otros Poderes o terc.</option>
+							<option value="tl4CvXDQuWA=">Migraci&#243;n_Ley_Legislativo*</option>
+							<option value="pVwhKDlCzQ8=">Proyecto de Ley-TSJ</option>
+							<option value="waoITHmxHTg=">Migraci&#243;n_Pliegos_*</option>
+							<option value="5TyD928e9g0=">Adhesi&#243;n a Ley - Ejecutivo</option>
+							<option value="MlojQ7y89cY=">Expropiaci&#243;n- Ejecutivo</option>
+							<option value="imgwDfsyw1w=">Modificaci&#243;n radio - Ejecutivo</option>
+							<option value="UQ6HEuuKFc8=">Migraci&#243;n_Veto Parcial a Ley Sancionada _*</option>
+							<option value="IraGCNjnjrA=">Migraci&#243;n_Veto Total a Ley Sancionada _*</option>
+							<option value="Rjy_yq3iBcY=">Sugerencias de modif. de normas-(Art. 15-Ley 7741)</option>
+							<option value="DyukL9KCKOU=">C&#243;digo Tributario</option>
+							<option value="PbfUWTwq3FI=">Ley impositiva</option>
+							<option value="OGqfME3idG4=">Presupuesto</option>
+							<option value="ZGlc3ZVej5M=">Nota de Renuncia.</option>
+							<option value="dTEncuLgz1Y=">Informe de la Defensor&#237;a de las ni&#241;as, ni&#241;os y ado</option>
+							<option value="Bu9XMDWgVRE=">Migraci&#243;n_Comunicaci&#243;n Ley 9086</option>
+							<option value="B0wXJeW9U8I=">Comunicaciones particulares</option>
+							<option value="sDs2CiZeX_s=">Informes de Organismos Oficiales-Otros</option>
+							<option value="8fLmH67fXhE=">Cese de licencia</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_ClaseExpedienteCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_ClaseExpedienteCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_Bloque" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Bloque">Bloque Político</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_Bloque" multiple="multiple" id="Body_LB_Bloque" class="form-control select-multiple">
+							<option value="nNFzMzcYLBg=">ENCUENTRO VECINAL C&#211;RDOBA</option>
+							<option value="SxihSaMsjBQ=">HACEMOS POR C&#211;RDOBA</option>
+							<option value="Zc2H83wA9Rw=">FRENTE DE IZQUIERDA Y DE LOS TRABAJADORES</option>
+							<option value="sAokTPvY_d4=">COALICI&#211;N C&#205;VICA ARI VIEJO</option>
+							<option value="X1s6OV8KKbw=">JUNTOS POR EL CAMBIO</option>
+							<option value="Hd7Y2HKXXaI=">MST-NUEVA IZQUIERDA</option>
+							<option value="UAJlxLqE3yY=">UNI&#211;N C&#205;VICA RADICAL</option>
+							<option value="SXXbCrdlN08=">UNION POR CORDOBA - 30/04/2009 al 09/12/2019</option>
+							<option value="9y-vjYQWpDU=">JUNTOS UCR</option>
+							<option value="priE3DYWIek=">C&#211;RDOBA PODEMOS</option>
+							<option value="o7wE1jQPimA=">IDENTIDAD PERONISTA</option>
+							<option value="HyzvFJfkjgw=">----Bloque Migraci&#243;n</option>
+							<option value="fATJVaLhlog=">IZQUIERDA SOCIALISTA - FIT UNIDAD</option>
+							<option value="IzenJcKNxLY=">JUNTOS POR C&#211;RDOBA</option>
+							<option value="57UrG-Xee54=">FRENTE C&#205;VICO</option>
+							<option value="KXHRUP9vva8=">PRO - PROPUESTA REPUBLICANA</option>
+							<option value="qizG_qnJH0w=">PTS - FRENTE DE IZQUIERDA</option>
+							<option value="ORzvofJ6yF4=">UNIPERSONAL LEGISLADORA MONTERO</option>
+							<option value="5aTpKdkZ7Vc=">CONSENSO C&#211;RDOBA</option>
+							<option value="6pHcN_GfMzI=">FRENTE PARA LA VICTORIA - 26/9/2013 al  9/12/2015</option>
+							<option value="4RVXc8Iwp_w=">FRENTE PARA LA VICTORIA - 30/4/2009 al 9/12/2011</option>
+							<option value="0ZRIEIuurWE=">FRENTE PARA LA VICTORIA -  8/3/2006 al  9/12/2007</option>
+							<option value="nZpmE4Fr-CY=">FRENTE RENOVADOR</option>
+							<option value="3D54FEXKeEk=">PARTIDO SOCIALISTA</option>
+							<option value="rhxtfSFoqEg=">UNION POR CORDOBA - 10/12/2001 al 31/12/2007</option>
+							<option value="MxHm0Fyll8c=">UNI&#211;N POR C&#211;RDOBA - FRENTE PARA LA VICTORIA</option>
+							<option value="Jy6PKZOznAM=">UNI&#211;N PRO</option>
+							<option value="gf38IAaP-1E=">RECREAR PARA EL CRECIMIENTO</option>
+							<option value="YS5Hk2iIbUw=">CONCENTRACION PLURAL</option>
+							<option value="QHBmzgtMdl0=">FRENTE PROGRESISTA</option>
+							<option value="zXbeKwXB5-s=">MOVIMIENTO DE ACCION VECINAL</option>
+							<option value="ZGI1f9LVcbw=">MOVIMIENTO PATRIOTICO</option>
+							<option value="0FBdnpclJUs=">PERONISMO MILITANTE-PARTIDO COMUNISTA</option>
+							<option value="M-GO4riw1Ig=">IZQUIERDA SOCIALISTA- F.I.T.</option>
+							<option value="1Zfu2O80X2I=">UNI&#211;N VECINAL FEDERAL</option>
+							<option value="bAL4ci-46Ds=">VECINALISMO INDEPENDIENTE</option>
+							<option value="Dbj2LxNSStw=">PARTIDO RECREAR</option>
+							<option value="zkTdPDQ4sac=">PARTIDO NUEVO</option>
+							<option value="fHHjJtz7Pm8=">P.A.I.S.</option>
+							<option value="MJNe4oTq4p8=">IZQUIERDA UNIDA</option>
+							<option value="eTUR2rQYVCQ=">C&#211;RDOBA JUSTICIALISTA</option>
+							<option value="GMwZnJwnwgE=">Bloque PSP - PSD (ARI)</option>
+							<option value="z_lE-Cqo4ak=">BLOQUE UNIPERSONAL</option>
+							<option value="PfSUe_9VIj8=">INDEPENDIENTE</option>
+							<option value="Xr5tffJGoHM=">C&#243;rdoba Aut&#233;ntica</option>
+							<option value="niqJ5jpnycc=">FRENTE CIVICO DE CORDOBA</option>
+							<option value="9teJ6yZAUm0=">HACEMOS UNIDOS POR CORDOBA</option>
+							<option value="6IdxXWsVigc=">UCR</option>
+							<option value="nGfd4U-JHDo=">PRO</option>
+							<option value="5Xe9DHmYIgk=">CONSTRUYENDO CORDOBA </option>
+							<option value="lWx-ooIJv_A=">CREO EN CORDOBA</option>
+							<option value="JrWeZYzTiG8=">CORDOBA</option>
+							<option value="QldnPW4oqwg=">LA LIBERTAD AVANZA</option>
+							<option value="YUvedOd2yl8=">MST en el FIT-UNIDAD</option>
+							<option value="7fiRyVaVZFQ=">COALICION CIVICA ARI</option>
+							<option value="E3_sDBF3_ec=">MEJOR FUTURO</option>
+							<option value="6uZS1B7fF0M=">JUNTOS POR EL INTERIOR</option>
+							<option value="EwKsGWind_M=">VALORES REPUBLICANOS</option>
+							<option value="gvWgld1E_58=">IZQUIERDA SOCIALISTA - FITU</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_BloqueCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_BloqueCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+
+                                
+                                <div id="Body_P_Autores" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Autores">Autores</span>
+                                    <select id="LB_Autores" multiple="multiple" class="form-control select-multiple-ajax" data-url="../Handlers/Persona.ashx" data-target="Body_HF_IdAutores"></select>
+                                    <input type="hidden" name="ctl00$Body$HF_IdAutores" id="Body_HF_IdAutores" />
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_Comision" class="col-xl-12 col-lg-12 col-md-12 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Comision">Comisiones</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_Comision" multiple="multiple" id="Body_LB_Comision" class="form-control select-multiple">
+							<option value="z_lE-Cqo4ak=">Comisi&#243;n de Labor Parlamentaria</option>
+							<option value="nNFzMzcYLBg=">Legislaci&#243;n General</option>
+							<option value="sAokTPvY_d4=">Asuntos Constitucionales, Justicia y Acuerdos</option>
+							<option value="ETxU6i6E0VQ=">Asuntos Municipales y Comunales</option>
+							<option value="3ZUMjIbuvxs=">Educaci&#243;n </option>
+							<option value="r-WtQ-tqZxY=">Seguridad</option>
+							<option value="Jxl9Vjcr1Mk=">Cultura</option>
+							<option value="r6Cjd9pDJmo=">Tecnolog&#237;a, Innovaci&#243;n y Econom&#237;a del Conocimiento</option>
+							<option value="SXXbCrdlN08=">Legislaci&#243;n del Trabajo, Previsi&#243;n y Seguridad Social</option>
+							<option value="Kq-bM0mFHXo=">Econom&#237;a Social, Cooperativas y Mutuales</option>
+							<option value="-MXc17ILd1s=">Salud</option>
+							<option value="ZmDfu4aOfA8=">Ambiente y Recursos Renovables</option>
+							<option value="FNYJSALtxmg=">Economia y Presupuesto</option>
+							<option value="BU5agbT93g0=">Obras P&#250;blicas y Vivienda</option>
+							<option value="B2lBCiOeenY=">Infraestructura y Servicios P&#250;blicos</option>
+							<option value="8nQcwAu1nTI=">Juventud y Nueva Gobernanza</option>
+							<option value="jJTv-KiWCi8=">Agricultura y Ganaderia</option>
+							<option value="fATJVaLhlog=">Industria y Miner&#237;a</option>
+							<option value="zPH447Z1zK0=">Turismo</option>
+							<option value="lpwQXM4m7lE=">Derechos Humanos</option>
+							<option value="DZTzji7wweg=">Desarrollo Social</option>
+							<option value="VU0SBXKGIaM=">Deportes</option>
+							<option value="PrNgFh9d6ko=">Promoci&#243;n y Desarrollo de las Econom&#237;as Regionales</option>
+							<option value="lyPfx5Dfn9k=">Adicciones y Culto</option>
+							<option value="ORzvofJ6yF4=">Relaciones Internacionales, Mercosur y Comercio Exterior</option>
+							<option value="0ZRIEIuurWE=">Promoci&#243;n y Desarrollo de las Comunidades Regionales</option>
+							<option value="nZpmE4Fr-CY=">Promoci&#243;n y Defensa de los Derechos de la Ni&#241;ez, Adolescencia y Familia</option>
+							<option value="JNNsy1gVu-8=">G&#233;nero y Diversidad</option>
+							<option value="WnuvlgHXSNY=">Promoci&#243;n de Derechos de Personas con Discapacidad</option>
+							<option value="AQL7pGfFENQ=">Transporte y Comunicaciones</option>
+							<option value="_yEQxNXdbRM=">Pymes</option>
+							<option value="7fiRyVaVZFQ=">Legislaci&#243;n General, Funci&#243;n P&#250;blica, Reforma Administrativa y Descentralizaci&#243;n</option>
+							<option value="6uZS1B7fF0M=">Educaci&#243;n Y Cultura</option>
+							<option value="EwKsGWind_M=">Trabajo, Previsi&#243;n Y Seguridad Social, Cooperativas Y Mutuales</option>
+							<option value="gvWgld1E_58=">Ciencia, Tecnolog&#237;a e Inform&#225;tica.</option>
+							<option value="E3_sDBF3_ec=">Educaci&#243;n, Cultura, Ciencia, Tecnolog&#237;a e Inform&#225;tica.</option>
+							<option value="RH5Ckn56qkI=">Cooperativas y Mutuales</option>
+							<option value="YUldpHklaps=">Asuntos ecol&#243;gicos</option>
+							<option value="P8ysM8CNC2k=">Econom&#237;a, Presupuesto y Hacienda</option>
+							<option value="GQa6vMgcktE=">Obras, Servicios P&#250;blicos, Vivienda, Transporte, Comunicaciones y Energ&#237;a</option>
+							<option value="D4FWBWSlL5c=">Solidaridad</option>
+							<option value="L5erObfVC28=">Solidaridad y Derechos Humanos</option>
+							<option value="QvfbQvSF3rM=">Deportes, Recreaci&#243;n y su relaci&#243;n con Pol&#237;ticas de Prevenci&#243;n de la Drogadicci&#243;n</option>
+							<option value="Tz6t9K5zrMo=">Prevenci&#243;n de las Adicciones, Deportes y Recreaci&#243;n</option>
+							<option value="VC8x9IdpcvU=">Comercio  Interior,  Exterior y Mercosur</option>
+							<option value="7M6Mt40IfIQ=">Comisi&#243;n de Mercosur, Comercio Interior y Exterior</option>
+							<option value="zQwkSahtAEc=">Agua, Energ&#237;a y Transporte</option>
+							<option value="Hd7Y2HKXXaI=">Asuntos Institucionales, Municipales y Comunales</option>
+							<option value="UAJlxLqE3yY=">Educaci&#243;n, Cultura, Ciencia, Tecnolog&#237;a e Inform&#225;tica</option>
+							<option value="SN6UE-b_4-o=">Ambiente</option>
+							<option value="priE3DYWIek=">Obras P&#250;blicas, Vivienda y Comunicaciones</option>
+							<option value="9y-vjYQWpDU=">Salud Humana</option>
+							<option value="IISzCSxObi4=">Servicios P&#250;blicos</option>
+							<option value="btHlXBmleY4=">Econom&#237;a, Presupuesto, Gesti&#243;n P&#250;blica e Innovaci&#243;n</option>
+							<option value="HyzvFJfkjgw=">Agricultura, Ganader&#237;a y Recursos Renovables</option>
+							<option value="qizG_qnJH0w=">Prevenci&#243;n, Tratamiento y Control de las Adicciones</option>
+							<option value="IzenJcKNxLY=">Turismo y su Relaci&#243;n con el Desarrollo Regional</option>
+							<option value="57UrG-Xee54=">Derechos Humanos y Desarrollo Social</option>
+							<option value="KXHRUP9vva8=">Deportes y Recreaci&#243;n</option>
+							<option value="5aTpKdkZ7Vc=">Promoci&#243;n y Desarrollo de Econom&#237;as Regionales y Pymes</option>
+							<option value="3D54FEXKeEk=">Equidad y Lucha contra la Violencia de G&#233;nero</option>
+							<option value="niqJ5jpnycc=">comision de Prueba en prod</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_ComisionCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_ComisionCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_Estado" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Estado">Estado actual</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_Estado" multiple="multiple" id="Body_LB_Estado" class="form-control select-multiple">
+							<option value="Kq-bM0mFHXo=">Archivado</option>
+							<option value="SN6UE-b_4-o=">Estado Parlamentario</option>
+							<option value="priE3DYWIek=">Aprobado</option>
+							<option value="o7wE1jQPimA=">En Comisi&#243;n</option>
+							<option value="IISzCSxObi4=">Caducado</option>
+							<option value="HyzvFJfkjgw=">Notificado Al Poder Ejecutivo</option>
+							<option value="fATJVaLhlog=">Ley Sancionada, Promulgada Y Publicada En B.O</option>
+							<option value="IzenJcKNxLY=">Ley Con Nota De Veto</option>
+							<option value="57UrG-Xee54=">Rechazado</option>
+							<option value="KXHRUP9vva8=">Rehabilitado</option>
+							<option value="ORzvofJ6yF4=">Ley Sanc. Promulg. Y Publ. En B.O.Con Veto Parcial</option>
+							<option value="5aTpKdkZ7Vc=">Ley Con Veto Parcial</option>
+							<option value="6pHcN_GfMzI=">Primera Lectura</option>
+							<option value="4RVXc8Iwp_w=">Segunda Lectura</option>
+							<option value="ZGI1f9LVcbw=">Ley Vetada</option>
+							<option value="GMwZnJwnwgE=">Reservado en Secretar&#237;a Legislativa</option>
+							<option value="niqJ5jpnycc=">Aprobado en Primera Lectura</option>
+							<option value="9teJ6yZAUm0=">Debatido en Camara</option>
+							<option value="6IdxXWsVigc=">Archivado por Art 111</option>
+							<option value="lWx-ooIJv_A=">Ley Sancionada Ficta</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_EstadoCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_EstadoCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+
+                                
+                                <div id="Body_P_Situacion" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+
+                                    <div id="Body_UP_Situacion">
+							
+
+                                            <span id="Body_L_Situacion">Situación actual</span>
+                                            <div class="input-group">
+                                                <select size="4" name="ctl00$Body$LB_Situacion" multiple="multiple" id="Body_LB_Situacion" class="form-control select-multiple">
+								<option value="Hd7Y2HKXXaI=">Normal Con Despacho C&#225;mara Comisi&#243;n</option>
+								<option value="UAJlxLqE3yY=">Sobre Tablas</option>
+								<option value="qizG_qnJH0w=">Normal </option>
+								<option value="nZpmE4Fr-CY=">Sobre Tablas Con Despacho C&#225;mara En Comisi&#243;n</option>
+								<option value="rhxtfSFoqEg=">Por Nota</option>
+								<option value="MxHm0Fyll8c=">Por Acuerdo De Los Bloques</option>
+								<option value="Jy6PKZOznAM=">Con Debate</option>
+								<option value="QHBmzgtMdl0=">T&#225;cita (Art. 110 C.P)</option>
+								<option value="zXbeKwXB5-s=">Por Voluntad Expresa De La C&#225;mara</option>
+								<option value="bAL4ci-46Ds=">Por Art. 101</option>
+								<option value="Dbj2LxNSStw=">Por Contestaci&#243;n</option>
+								<option value="zkTdPDQ4sac=">Art 104 Inc 31 _Cuentas De Inversion</option>
+								<option value="fHHjJtz7Pm8=">Explicita</option>
+								<option value="MJNe4oTq4p8=">Art 109 RI</option>
+								<option value="eTUR2rQYVCQ=">Art 110 (tramite normal)</option>
+								<option value="z_lE-Cqo4ak=">Por Rechazo</option>
+								<option value="PfSUe_9VIj8=">Sobre tabla con despacho</option>
+								<option value="nGfd4U-JHDo=">Por Art 115</option>
+								<option value="5Xe9DHmYIgk=">Normal con Despacho Comisi&#243;n</option>
+
+							</select>
+                                                <div class="input-group-append">
+                                                    <a id="Body_LB_SituacionCheckAll" title="Marcar todos" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SituacionCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                        
+						</div>
+
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_Ruta" class="col-xl-12 col-lg-12 col-md-12 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Ruta">Que haya pasado por</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_Ruta" multiple="multiple" id="Body_LB_Ruta" class="form-control select-multiple">
+							<option value="Kq-bM0mFHXo=">Archivado</option>
+							<option value="SN6UE-b_4-o=">Estado Parlamentario</option>
+							<option value="priE3DYWIek=">Aprobado</option>
+							<option value="o7wE1jQPimA=">En Comisi&#243;n</option>
+							<option value="IISzCSxObi4=">Caducado</option>
+							<option value="HyzvFJfkjgw=">Notificado Al Poder Ejecutivo</option>
+							<option value="fATJVaLhlog=">Ley Sancionada, Promulgada Y Publicada En B.O</option>
+							<option value="IzenJcKNxLY=">Ley Con Nota De Veto</option>
+							<option value="57UrG-Xee54=">Rechazado</option>
+							<option value="KXHRUP9vva8=">Rehabilitado</option>
+							<option value="ORzvofJ6yF4=">Ley Sanc. Promulg. Y Publ. En B.O.Con Veto Parcial</option>
+							<option value="5aTpKdkZ7Vc=">Ley Con Veto Parcial</option>
+							<option value="6pHcN_GfMzI=">Primera Lectura</option>
+							<option value="4RVXc8Iwp_w=">Segunda Lectura</option>
+							<option value="ZGI1f9LVcbw=">Ley Vetada</option>
+							<option value="GMwZnJwnwgE=">Reservado en Secretar&#237;a Legislativa</option>
+							<option value="niqJ5jpnycc=">Aprobado en Primera Lectura</option>
+							<option value="9teJ6yZAUm0=">Debatido en Camara</option>
+							<option value="6IdxXWsVigc=">Archivado por Art 111</option>
+							<option value="lWx-ooIJv_A=">Ley Sancionada Ficta</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_RutaCheckAll" title="Marcar todos" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_RutaCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                
+                                <div id="Body_P_FechaEstadoParlamentario" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <div id="Body_UP_FechaEstadoParlamentario">
+							
+                                            <span>Fecha de estado parlamentario</span>
+                                            <div class="input-group">
+                                                <select name="ctl00$Body$DDL_PeriodoEstadoParlamentario" id="Body_DDL_PeriodoEstadoParlamentario" class="form-control select-single">
+								<option value="">Per&#237;odo</option>
+								<option value="ZGI1f9LVcbw=">149</option>
+								<option value="zXbeKwXB5-s=">148</option>
+								<option value="QHBmzgtMdl0=">147</option>
+								<option value="gf38IAaP-1E=">146</option>
+								<option value="Jy6PKZOznAM=">145</option>
+								<option value="rhxtfSFoqEg=">144</option>
+								<option value="Kq-bM0mFHXo=">143</option>
+								<option value="SXXbCrdlN08=">142</option>
+								<option value="9y-vjYQWpDU=">141</option>
+								<option value="SN6UE-b_4-o=">140</option>
+								<option value="btHlXBmleY4=">139</option>
+								<option value="priE3DYWIek=">138</option>
+								<option value="o7wE1jQPimA=">137</option>
+								<option value="IISzCSxObi4=">136</option>
+								<option value="HyzvFJfkjgw=">135</option>
+								<option value="fATJVaLhlog=">134</option>
+								<option value="IzenJcKNxLY=">133</option>
+								<option value="57UrG-Xee54=">132</option>
+								<option value="KXHRUP9vva8=">131</option>
+								<option value="qizG_qnJH0w=">130</option>
+								<option value="ORzvofJ6yF4=">129</option>
+								<option value="5aTpKdkZ7Vc=">128</option>
+								<option value="6pHcN_GfMzI=">127</option>
+								<option value="4RVXc8Iwp_w=">126</option>
+								<option value="0ZRIEIuurWE=">125</option>
+								<option value="nZpmE4Fr-CY=">124</option>
+								<option value="3D54FEXKeEk=">123</option>
+
+							</select>
+                                                <input name="ctl00$Body$TB_FechaEstadoParlamentarioDesde" type="text" id="Body_TB_FechaEstadoParlamentarioDesde" class="form-control date-picker" placeholder="Desde" />
+                                                <input name="ctl00$Body$TB_FechaEstadoParlamentarioHasta" type="text" id="Body_TB_FechaEstadoParlamentarioHasta" class="form-control date-picker" placeholder="Hasta" />
+                                                <div class="input-group-append">
+                                                    <a id="Body_LB_EliminaEstado" class="btn btn-outline-secondary text-danger" href="javascript:__doPostBack(&#39;ctl00$Body$LB_EliminaEstado&#39;,&#39;&#39;)">
+                                                <i class="fa fa-trash-o" aria-hidden="true"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        
+						</div>
+                                
+					</div>
+
+                                
+                                <div id="Body_P_FechaAprobacion" class="col-xl-6 col-lg-6 col-md-6 col-sm-12 form-group">
+						
+                                    <div id="Body_UP_FechaAprobacion">
+							
+                                            <span>Fecha de aprobación</span>
+                                            <div class="input-group">
+                                                <select name="ctl00$Body$DDL_PeriodoAprobacion" id="Body_DDL_PeriodoAprobacion" class="form-control select-single">
+								<option value="">Per&#237;odo</option>
+								<option value="ZGI1f9LVcbw=">149</option>
+								<option value="zXbeKwXB5-s=">148</option>
+								<option value="QHBmzgtMdl0=">147</option>
+								<option value="gf38IAaP-1E=">146</option>
+								<option value="Jy6PKZOznAM=">145</option>
+								<option value="rhxtfSFoqEg=">144</option>
+								<option value="Kq-bM0mFHXo=">143</option>
+								<option value="SXXbCrdlN08=">142</option>
+								<option value="9y-vjYQWpDU=">141</option>
+								<option value="SN6UE-b_4-o=">140</option>
+								<option value="btHlXBmleY4=">139</option>
+								<option value="priE3DYWIek=">138</option>
+								<option value="o7wE1jQPimA=">137</option>
+								<option value="IISzCSxObi4=">136</option>
+								<option value="HyzvFJfkjgw=">135</option>
+								<option value="fATJVaLhlog=">134</option>
+								<option value="IzenJcKNxLY=">133</option>
+								<option value="57UrG-Xee54=">132</option>
+								<option value="KXHRUP9vva8=">131</option>
+								<option value="qizG_qnJH0w=">130</option>
+								<option value="ORzvofJ6yF4=">129</option>
+								<option value="5aTpKdkZ7Vc=">128</option>
+								<option value="6pHcN_GfMzI=">127</option>
+								<option value="4RVXc8Iwp_w=">126</option>
+								<option value="0ZRIEIuurWE=">125</option>
+								<option value="nZpmE4Fr-CY=">124</option>
+								<option value="3D54FEXKeEk=">123</option>
+
+							</select>
+                                                <input name="ctl00$Body$TB_FechaAprobacionDesde" type="text" id="Body_TB_FechaAprobacionDesde" class="form-control date-picker" placeholder="Desde" />
+                                                <input name="ctl00$Body$TB_FechaAprobacionHasta" type="text" id="Body_TB_FechaAprobacionHasta" class="form-control date-picker" placeholder="Hasta" />
+                                                <div class="input-group-append">
+                                                    <a id="Body_LB_EliminaFechaAprob" class="btn btn-outline-secondary text-danger" href="javascript:__doPostBack(&#39;ctl00$Body$LB_EliminaFechaAprob&#39;,&#39;&#39;)">
+                                                <i class="fa fa-trash-o" aria-hidden="true"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        
+						</div>
+                                
+					</div>
+                            </div>
+
+                            <div class="row">                                
+                                
+                                <div id="Body_P_TipoAprobacion" class="col-xl-10 col-lg-10 col-md-10 col-sm-12 form-group">
+						
+                                    <span id="Body_L_TipoAprobacion">Tipo de aprobación</span>
+                                    <div class="input-group">
+                                        <select size="4" name="ctl00$Body$LB_TipoAprobacion" multiple="multiple" id="Body_LB_TipoAprobacion" class="form-control select-multiple">
+							<option value="JrWeZYzTiG8=">Texto Aprobado-Ley</option>
+							<option value="7fiRyVaVZFQ=">Texto Aprobado-Resoluci&#243;n</option>
+							<option value="E3_sDBF3_ec=">Texto Aprobado-Declaraci&#243;n</option>
+							<option value="JNNsy1gVu-8=">Migraci&#243;n-Texto aprobado -Ley_*</option>
+							<option value="WnuvlgHXSNY=">Migraci&#243;n-Texto aprobado -Resoluci&#243;n_*</option>
+							<option value="AQL7pGfFENQ=">Migraci&#243;n-Texto aprobado -Declaraci&#243;n_*</option>
+							<option value="Hleew-X62sI=">Migraci&#243;n-Texto aprobado -Ley_*</option>
+
+						</select>
+                                        <div class="input-group-append">
+                                            <a id="Body_LB_TipoAprobacionCheckAll" title="Seleccionar todos los Estados" class="btn btn-outline-primary" href="javascript:__doPostBack(&#39;ctl00$Body$LB_TipoAprobacionCheckAll&#39;,&#39;&#39;)">
+                                                <i class="fa fa-check" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+					</div>
+
+                                
+                                <div id="Body_P_Aprobacion" class="col-xl-2 col-lg-2 col-md-3 col-sm-12 form-group">
+						
+                                    <span id="Body_L_Aprobacion">Nº aprobación</span>
+                                    <input name="ctl00$Body$TB_Aprobacion" type="text" id="Body_TB_Aprobacion" class="form-control numeric-only-5" placeholder="Nº de aprobación" />
+                                
+					</div>
+                            </div>
+
+                            <div class="row">
+
+                                <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 form-group">
+						
+                                    <div class="row">
+                                        <div class="col">
+                                            <input type="button" name="ctl00$Body$B_Reestablecer" value="Reestablecer" onclick="javascript:__doPostBack(&#39;ctl00$Body$B_Reestablecer&#39;,&#39;&#39;)" id="Body_B_Reestablecer" class="btn btn-default" />
+                                        </div>
+                                        <div class="col text-right">
+                                            <input type="button" name="ctl00$Body$B_BusquedaAvanzada" value="Buscar" onclick="javascript:__doPostBack(&#39;ctl00$Body$B_BusquedaAvanzada&#39;,&#39;&#39;)" id="Body_B_BusquedaAvanzada" class="btn btn-primary" />
+                                        </div>
+                                    </div>
+                                
+					</div>
+                            </div>
+                        
+				</div>
+                    
+			</div>
+            
+		</div>
+
+            
+            <div id="Body_UP_Results">
+			
+
+                    <div class="row">
+                        <div class="col-12">
+                            <small>
+                                <span id="Body_L_Results" class="text-muted">0 resultados (0.00 segundos)</span>
+                            </small>
+                        </div>
+                    </div>
+
+                    <hr />
+
+                    
+
+                    <div id="Body_P_Paginacion" class="row">
+				
+                        <div class="col-12">
+                            <nav>
+                                <ul class="pagination justify-content-center flex-wrap">
+
+                                    
+                                </ul>
+                            </nav>
+                        </div>
+                    
+			</div>
+                
+		</div>
+        
+	</div>
+    
+</div>
+
+    
+    <div id="Body_UP_Dummy">
+
+</div>
+
+    <!-- Modal Expediente -->
+    <div id="mdlExpediente" class="modal fade">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_L_ExpedienteNumero">00000/X/00</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div id="Body_UP_mdlExpediente">
+	
+
+                            <span class="text-muted">Extracto</span>
+                            <br />
+                            <span id="Body_L_ExpedienteExtracto">...</span>
+
+                            <hr />
+
+                            <div class="card-body">
+                                
+                            </div>
+                        
+</div>
+
+                    <hr />
+
+                    
+                    <div class="text-center">
+
+                        <p>
+                            <span>Descargar:</span>
+                        </p>
+
+                        <a id="Body_LB_SaveExpedienteHTML" title="Descargar en formato HTML" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveExpedienteHTML&#39;,&#39;&#39;)">
+                            <i class="fa fa-html5" aria-hidden="true"></i>
+                            <span class="ml-1">.HTML</span></a>
+
+                        <a id="Body_LB_SaveExpedienteDOCX" title="Descargar en formato DOCX" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveExpedienteDOCX&#39;,&#39;&#39;)">
+                            <i class="fa fa-file-word-o" aria-hidden="true"></i>
+                            <span class="ml-1">.DOCX</span></a>
+
+                        <a id="Body_LB_SaveExpedientePDF" title="Descargar en formato PDF" class="pl-3 d-none" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveExpedientePDF&#39;,&#39;&#39;)">
+                            <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+                            <span class="ml-1">.PDF</span></a>
+                    </div>
+
+                    
+                    <div class="row">
+                        <div class="col-12">
+
+                            <p>
+                                <b>
+                                    <span>Archivos adjuntos</span>
+                                </b>
+                            </p>
+
+                            <div id="Body_UP_ExpedienteAdjuntos">
+	
+
+                                    <div>
+
+	</div>
+                                
+</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-primary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal NubePalabras -->
+    <div id="mdlNubePalabras" class="modal fade">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_L_NubePalabrasNumero">00000/X/00</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div id="cloud"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Autores/Bloques -->
+    <div id="mdlAutores" class="modal fade">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_L_AutoresNumero">00000/X/00</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div id="Body_UP_mdlAutores">
+	
+
+                            <div>
+
+	</div>
+
+                        
+</div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Comisiones -->
+    <div id="mdlComisiones" class="modal fade">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_L_ComisionesNumero">00000/X/00</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div id="Body_UP_mdlComisiones">
+	
+
+                            <div>
+
+	</div>
+                        
+</div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Ruta -->
+    <div id="mdlRuta" class="modal fade">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_L_RutaNumero">00000/X/00</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div id="Body_UP_mdlRuta">
+	
+
+                            <div class="text-center">
+		
+                                <input type="button" name="ctl00$Body$B_VerOriginal" value="Ver texto original" onclick="javascript:__doPostBack(&#39;ctl00$Body$B_VerOriginal&#39;,&#39;&#39;)" id="Body_B_VerOriginal" class="btn btn-link" />
+                            
+	</div>
+
+                            <div id="Body_P_RutaRuta" class="pl-5">
+		
+
+                                
+                            
+	</div>
+
+                            
+                            <p>
+                                <b>
+                                    <span>Anexos</span>
+                                </b>
+                            </p>
+                            <div>
+
+	</div>
+
+                            <hr />
+                            <p>
+                                <b>
+                                    <span>Actas</span>
+                                </b>
+                            </p>
+                            <div>
+
+	</div>
+
+                            <hr />
+
+                            <p>
+                                <b>
+                                    <span>Despachos</span>
+                                </b>
+                            </p>
+                            <div>
+
+	</div>
+
+                            <hr />
+
+                            <p>
+                                <b>
+                                    <span>Texto aprobado</span>
+                                </b>
+                            </p>
+                            <div>
+
+	</div>
+                             
+                        
+</div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Actas -->
+    <div id="mdlActa" class="modal fade">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_LB_ActaExpediente">Actas</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div id="Body_UP_Acta">
+	
+
+                            <div class="card-body">
+                                
+                            </div>
+                        
+</div>
+
+                    <hr />
+
+                    
+                    <div class="text-center">
+
+                        <p>
+                            <span>Descargar:</span>
+                        </p>
+
+                        <a id="Body_LB_SaveActaHTML" title="Descargar en formato HTML" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveActaHTML&#39;,&#39;&#39;)">
+                            <i class="fa fa-html5" aria-hidden="true"></i>
+                            <span class="ml-1">.HTML</span></a>
+
+                        <a id="Body_LB_SaveActaDOCX" title="Descargar en formato DOCX" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveActaDOCX&#39;,&#39;&#39;)">
+                            <i class="fa fa-file-word-o" aria-hidden="true"></i>
+                            <span class="ml-1">.DOCX</span></a>
+
+                        <a id="Body_LB_SaveActaPDF" title="Descargar en formato PDF" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveActaPDF&#39;,&#39;&#39;)">
+                            <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+                            <span class="ml-1">.PDF</span></a>
+                    </div>
+
+                    
+                    <div class="row">
+                        <div class="col-12">
+
+                            <p>
+                                <b>
+                                    <span>Archivos adjuntos</span>
+                                </b>
+                            </p>
+
+                            <div id="Body_UP_ActaAdjunto">
+	
+
+                                    <div>
+
+	</div>
+                                
+</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Despacho -->
+    <div id="mdlDespacho" class="modal fade">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <span id="Body_L_DespachoNumero">00000/X/00</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div id="Body_UP_mdlDespacho">
+	
+
+                            <div class="card-body">
+                                
+                            </div>
+                        
+</div>
+
+                    <hr />
+
+                    
+                    <div class="text-center">
+
+                        <p>
+                            <span>Descargar:</span>
+                        </p>
+
+                        <a id="Body_LB_SaveDespachoHTML" title="Descargar en formato HTML" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveDespachoHTML&#39;,&#39;&#39;)">
+                            <i class="fa fa-html5" aria-hidden="true"></i>
+                            <span class="ml-1">.HTML</span></a>
+
+                        <a id="Body_LB_SaveDespachoDOCX" title="Descargar en formato DOCX" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveDespachoDOCX&#39;,&#39;&#39;)">
+                            <i class="fa fa-file-word-o" aria-hidden="true"></i>
+                            <span class="ml-1">.DOCX</span></a>
+
+                        <a id="Body_LB_SaveDespachoPDF" title="Descargar en formato PDF" class="pl-3" href="javascript:__doPostBack(&#39;ctl00$Body$LB_SaveDespachoPDF&#39;,&#39;&#39;)">
+                            <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+                            <span class="ml-1">.PDF</span></a>
+                    </div>
+
+                    
+                    <div class="row">
+                        <div class="col-12">
+
+                            <p>
+                                <b>
+                                    <span>Archivos adjuntos</span>
+                                </b>
+                            </p>
+
+                            <div id="Body_UP_DespachoAdjuntos">
+	
+
+                                    <div>
+
+	</div>
+                                
+</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-primary" data-dismiss="modal">
+                        <span>Cerrar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            </header>
+        </form>
+    </div>
+</body>
+</html>

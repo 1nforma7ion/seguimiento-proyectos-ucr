@@ -1,0 +1,88 @@
+{
+ "numero": "48746/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, remitido por el Poder Ejecutivo, estableciendo la Ley Impositiva para el ejercicio fiscal 2027; ratificando las disposiciones contenidas en los Decretos Nros 50/2026, 106/2026 y 107/2026.",
+ "tema": "Proyecto de Ley, remitido por el Poder Ejecutivo, estableciendo la Ley Impositiva para el ejercicio fiscal 2027; ratificando las disposiciones contenidas en los Decretos Nros 50/2026, 106/2026 y 107/2026.",
+ "titulo": "Ley Impositiva para el ejercicio fiscal 2027",
+ "autores": [],
+ "comisiones": [
+  "Economia y Presupuesto",
+  "Legislación General",
+  "Asuntos Constitucionales, Justicia y Acuerdos"
+ ],
+ "estado": {
+  "etapa": 2,
+  "etapa_nombre": "En estudio en comisión",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2026-11-18",
+  "ultimo_movimiento": {
+   "fecha": "2026-11-18",
+   "texto": "Pasó a estudio en comisión"
+  },
+  "caduca_el": "2027-11-18",
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-11-18",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-11-18",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  },
+  {
+   "fecha": "2026-11-18",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Actas",
+   "nombre": "Economia y Presupuesto · 22",
+   "url": null
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48746%2FL%2F26",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

@@ -1,0 +1,131 @@
+{
+ "numero": "47283/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, ratificando los Decretos Nº 60, de fecha 23 de julio de 2026, y Nº 72, de fecha 4 de agosto de 2026, modificatorios del Decreto Nº 2206/2023 -ratificado por Ley Nº 10956 y sus modificatorias- que establece la Estructura Orgánica del Poder Ejecutivo Provincial.",
+ "tema": "Ratificando los Decretos Nº 60, de fecha 23 de julio de 2026, y Nº 72, de fecha 4 de agosto de 2026, modificatorios del Decreto Nº 2206/2023 -ratificado por Ley Nº 10956 y sus modificatorias- que establece la Estructura Orgánica del Poder Ejecutivo Provincial.",
+ "titulo": "Ratificación de los Decretos Nº 60, de fecha 23 de julio de 2026",
+ "autores": [],
+ "comisiones": [
+  "Asuntos Constitucionales, Justicia y Acuerdos",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2026-08-12",
+  "ultimo_movimiento": {
+   "fecha": "2026-08-12",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-08-12"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-08-12",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 13 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-08-05",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 12 del Período 148"
+  },
+  {
+   "fecha": "2026-08-05",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 12 del Período 148"
+  },
+  {
+   "fecha": "2026-08-12",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 13 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 13 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-08-12"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 12 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-08-05"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 12 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-08-05"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 13 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-08-12"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Actas",
+   "nombre": "Legislación General · 68",
+   "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (8/12/2026)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11133",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=h--PvgSfC04="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11133",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=n_WkYgmO4wc="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11133",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=iA-rh2S7Yw8="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=47283%2FL%2F26",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

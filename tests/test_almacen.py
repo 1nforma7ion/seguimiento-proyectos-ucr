@@ -186,3 +186,26 @@ def test_indice_marca_quien_inicio_el_proyecto(tmp_path):
     idx = construir_indice(tmp_path, CFG.legisladores, CFG.ajustes, AHORA)
     assert idx["expedientes"]["1/L/26"]["principal"] == "ferrero"
     assert idx["expedientes"]["2/L/26"]["principal"] is None
+
+
+def test_indice_incluye_leyes_del_ejecutivo_y_destacados(tmp_path):
+    pe = exp("44749/L/25", autores=())
+    pe.extracto = "Proyecto de Ley, iniciado por el Poder Ejecutivo, estableciendo el Presupuesto General para 2026."
+    guardar_expediente(tmp_path, pe, M)
+    guardar_expediente(tmp_path, exp("9/L/25", autores=("Juez, Daniel",)), M)
+    guardar_expediente(tmp_path, exp("8/L/25", autores=("Juez, Daniel",)), M)   # ni del bloque ni destacado
+    idx = construir_indice(tmp_path, CFG.legisladores, CFG.ajustes, AHORA,
+                           destacados=[{"numero": "9/L/25", "posicion": "En contra."}, {"numero": "1/L/99"}])
+    assert idx["ejecutivo"] == ["44749/L/25"]
+    assert idx["destacados"] == ["9/L/25"]
+    assert idx["expedientes"]["44749/L/25"]["origen"] == "ejecutivo"
+    assert idx["expedientes"]["9/L/25"]["posicion"] == "En contra."
+    assert "8/L/25" not in idx["expedientes"]
+
+
+def test_ley_del_ejecutivo_remitida_tambien_cuenta(tmp_path):
+    pe = exp("48746/L/26", autores=())
+    pe.extracto = "Proyecto de Ley, remitido por el Poder Ejecutivo, estableciendo la Ley Impositiva para el ejercicio 2027."
+    guardar_expediente(tmp_path, pe, M)
+    idx = construir_indice(tmp_path, CFG.legisladores, CFG.ajustes, AHORA)
+    assert idx["ejecutivo"] == ["48746/L/26"]

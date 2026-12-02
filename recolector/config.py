@@ -25,6 +25,9 @@ class Config:
     legisladores: list[Legislador]
     etapas: dict
     ajustes: dict
+    # Proyectos que el bloque sigue aunque no los haya firmado, con su posición opcional:
+    # [{"numero": "44749/L/25", "posicion": "Votó a favor en general…"}]
+    destacados: list[dict] = field(default_factory=list)
 
 
 def _leer(ruta: Path):
@@ -37,4 +40,5 @@ def cargar_config(raiz: Path) -> Config:
         legisladores=[Legislador(**x) for x in _leer(d / "legisladores.json")],
         etapas=_leer(d / "etapas.json"),
         ajustes=_leer(d / "ajustes.json"),
+        destacados=_leer(d / "destacados.json") if (d / "destacados.json").exists() else [],
     )

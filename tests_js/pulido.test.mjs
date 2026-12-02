@@ -66,3 +66,11 @@ test("iniciadosPor deja solo los proyectos que el legislador inició", () => {
   const xs = [{ numero: "1", principal: "ferrero" }, { numero: "2", principal: "bria" }, { numero: "3", principal: null }];
   assert.deepEqual(iniciadosPor(xs, "ferrero").map((x) => x.numero), ["1"]);
 });
+
+import { claveSesion } from "../sitio/js/logica.js";
+
+test("claveSesion arma la misma clave que el recolector", () => {
+  assert.equal(claveSesion("Sesión Ordinaria 21 del Período 147"), "147-21-ordinaria");
+  assert.equal(claveSesion("Sesión Especial 3 del Período 148"), "148-3-especial");
+  assert.equal(claveSesion(null), null);
+});

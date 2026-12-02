@@ -1,5 +1,6 @@
 """Guarda los expedientes como JSON y arma el índice, las novedades y el estado que lee el sitio."""
 import json
+import re
 import os
 from dataclasses import asdict, dataclass
 from datetime import date, datetime, timedelta
@@ -145,17 +146,23 @@ def construir_novedades(dir_datos: Path, hoy: date, dias: int, mapeo: dict) -> l
     return novedades
 
 
+RE_EJECUTIVO = re.compile(r"(iniciad|remitid|enviad|elevad)[oa] por el Poder Ejecutivo", re.I)
+
+
 def construir_indice(dir_datos: Path, legisladores: list[Legislador], ajustes: dict, ahora: datetime,
-                     dir_fotos: Path | None = None) -> dict:
+                     dir_fotos: Path | None = None, destacados: list[dict] | None = None) -> dict:
     dir_fotos = Path(dir_fotos) if dir_fotos else Path(dir_datos).parent / "fotos"
     expedientes, por_leg = {}, {l.slug: [] for l in legisladores}
+    destacados_por_numero = {x["numero"]: x for x in destacados or []}
     for archivo in sorted((Path(dir_datos) / "expedientes").glob("*.json")):
         d = _leer(archivo)
         bloque = sorted(l.slug for l in legisladores if any(l.es_autor(a) for a in d["autores"]))
         # Quien inició el proyecto: el portal lista primero a esa persona (los "Bloque X" no cuentan).
         primero = next((a for a in d["autores"] if not a.lower().startswith("bloque")), None)
         principal = next((l.slug for l in legisladores if primero and l.es_autor(primero)), None)
-        if not bloque:
+        ejecutivo = "/L/" in d["numero"] and bool(RE_EJECUTIVO.search(d["extracto"]))
+        destacado = destacados_por_numero.get(d["numero"])
+        if not bloque and not ejecutivo and destacado is None:
             continue
         expedientes[d["numero"]] = {"tipo": d["tipo"], "titulo": d.get("titulo") or recortar(d.get("tema") or d["extracto"], 140),
                                     # Texto extra para el buscador: el tema completo dice más que el título corto.
@@ -164,6 +171,10 @@ def construir_indice(dir_datos: Path, legisladores: list[Legislador], ajustes: d
                                     "n_autores": len(d["autores"]),
                                     "principal": principal,
                                     "estado": d["estado"]}
+        if not bloque:
+            expedientes[d["numero"]]["origen"] = "ejecutivo" if ejecutivo else "otro"
+        if destacado is not None:
+            expedientes[d["numero"]].update(destacado=True, posicion=destacado.get("posicion"))
         for slug in bloque:
             por_leg[slug].append(d["numero"])
     indice = {
@@ -174,6 +185,8 @@ def construir_indice(dir_datos: Path, legisladores: list[Legislador], ajustes: d
                           "foto": f"fotos/{l.slug}.webp" if (dir_fotos / f"{l.slug}.webp").exists() else None,
                           "expedientes": por_leg[l.slug]} for l in legisladores],
         "expedientes": expedientes,
+        "ejecutivo": sorted(n for n, e in expedientes.items() if e.get("origen") == "ejecutivo"),
+        "destacados": [x["numero"] for x in destacados or [] if x["numero"] in expedientes],
     }
     _escribir(Path(dir_datos) / "indice.json", indice)
     return indice

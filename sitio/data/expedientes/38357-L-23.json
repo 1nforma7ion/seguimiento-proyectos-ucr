@@ -1,0 +1,155 @@
+{
+ "numero": "38357/L/23",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, modificando el radio comunal de la localidad de Villa Gutiérrez, Dpto. Ischilín.",
+ "tema": "Modificando el radio comunal de la localidad de Villa Gutiérrez, Dpto. Ischilín.",
+ "titulo": "Modificación del radio comunal de la localidad de Villa Gutiérrez",
+ "autores": [],
+ "comisiones": [
+  "Legislación General",
+  "Asuntos Municipales y Comunales"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2023-12-13",
+  "ultimo_movimiento": {
+   "fecha": "2024-11-22",
+   "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2024-10-30"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": null,
+   "texto": "Se presentó el proyecto",
+   "detalle": null
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2023-12-13",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 39 del Período 145"
+  },
+  {
+   "fecha": "2023-12-13",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 39 del Período 145"
+  },
+  {
+   "fecha": "2024-10-30",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 17 del Período 146"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-11-22",
+   "texto": "Se comunicó al Poder Ejecutivo",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-11-22",
+   "texto": "La ley se promulgó y se publicó en el Boletín Oficial",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 39 del Período 145",
+   "periodo": 145,
+   "fecha": "2023-12-13"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 39 del Período 145",
+   "periodo": 145,
+   "fecha": "2023-12-13"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 17 del Período 146",
+   "periodo": 146,
+   "fecha": "2024-10-30"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Notificado Al Poder Ejecutivo",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2024-11-22"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Ley Sancionada, Promulgada Y Publicada En B.O",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2024-11-22"
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Actas",
+   "nombre": "Asuntos Municipales y Comunales · 9",
+   "url": null
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Legislación General · 25",
+   "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión en Mayoría (10/30/2024)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 10999",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=O0_-IhUnh3Q="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 10999",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=Lc_K7hfSnmc="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=38357%2FL%2F23",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

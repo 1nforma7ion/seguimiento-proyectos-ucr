@@ -1,0 +1,120 @@
+{
+ "numero": "45105/L/25",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, ratificando el Decreto Nº 239/2025, modificatorio del Decreto Nº 2206/2023, que establece la Estructura Orgánica del Poder Ejecutivo Provincial.",
+ "tema": "Ratificando el Decreto Nº 239/2025, modificatorio del Decreto Nº 2206/2023, que establece la Estructura Orgánica del Poder Ejecutivo Provincial.",
+ "titulo": "Ratificación del Decreto Nº 239/2025, modificatorio del Decreto Nº 2206/2023, que establece la Estructura…",
+ "autores": [],
+ "comisiones": [
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2025-12-23",
+  "ultimo_movimiento": {
+   "fecha": "2025-12-29",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2025-12-29"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2025-12-23",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 24 del Período 147"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2025-12-23",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 24 del Período 147"
+  },
+  {
+   "fecha": "2025-12-23",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 24 del Período 147"
+  },
+  {
+   "fecha": "2025-12-29",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 25 del Período 147"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 24 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-23"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 24 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-23"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 24 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-23"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 25 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-29"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (12/29/2025)",
+   "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11094",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=1MpZJwuJ1U8="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11094",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=S1jj_RtbMXs="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=45105%2FL%2F25",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}

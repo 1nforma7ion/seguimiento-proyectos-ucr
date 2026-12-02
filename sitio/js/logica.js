@@ -204,3 +204,9 @@ export function buscarEnTodo(exps, texto, legs) {
 export function iniciadosPor(exps, slug) {
   return exps.filter((e) => e.principal === slug);
 }
+
+// "Sesión Ordinaria 21 del Período 147" → "147-21-ordinaria" (igual que recolector/sesiones.py).
+export function claveSesion(texto) {
+  const m = /Sesi[óo]n\s+(\S+)\s+(\d+)\s+del\s+Per[íi]odo\s+(\d+)/i.exec(texto || "");
+  return m ? `${m[3]}-${Number(m[2])}-${m[1].toLowerCase()}` : null;
+}

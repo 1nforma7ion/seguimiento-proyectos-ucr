@@ -1,0 +1,116 @@
+{
+ "numero": "38492/L/23",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Poder Ejecutivo, ratificando el Decreto N° 2206/23 que establece la Estructura Orgánica del Poder Ejecutivo, y modificando el artículo 19 de la Ley Orgánica de la Fiscalía de Estado N° 7854, en lo que hace al número de Fiscales Adjuntos.",
+ "tema": "Ratificando el Decreto N° 2206/23 que establece la Estructura Orgánica del Poder Ejecutivo, y modificando el artículo 19 de la Ley Orgánica de la Fiscalía de Estado N° 7854, en lo que hace al número de Fiscales Adjuntos.",
+ "titulo": "Ratificación del Decreto N° 2206/23 que establece la Estructura Orgánica del Poder Ejecutivo",
+ "autores": [],
+ "comisiones": [
+  "Legislación General",
+  "Asuntos Constitucionales, Justicia y Acuerdos"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2023-12-27",
+  "ultimo_movimiento": {
+   "fecha": "2023-12-29",
+   "texto": "Se comunicó al Poder Ejecutivo"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2023-12-27"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": null,
+   "texto": "Se presentó el proyecto",
+   "detalle": null
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2023-12-27",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 41 del Período 145"
+  },
+  {
+   "fecha": "2023-12-27",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 41 del Período 145"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho de la Cámara en comisión",
+   "detalle": null
+  },
+  {
+   "fecha": "2023-12-29",
+   "texto": "Se comunicó al Poder Ejecutivo",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 41 del Período 145",
+   "periodo": 145,
+   "fecha": "2023-12-27"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 41 del Período 145",
+   "periodo": 145,
+   "fecha": "2023-12-27"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas Con Despacho Cámara En Comisión",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Notificado Al Poder Ejecutivo",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2023-12-29"
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 10956",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=COYgSLSlCIA="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 10956",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=1yeIa6XJ0Rw="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=38492%2FL%2F23",
+ "recolectado": "2026-12-02T00:41:56.556499-03:00"
+}
