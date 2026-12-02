@@ -1,11 +1,6 @@
 {
- "ultima_corrida": "2026-11-30T20:27:44.344666-03:00",
- "ultima_actualizacion_ok": "2026-11-26T16:42:06.604664-03:00",
- "ok": false,
- "advertencias": [
-  "La corrida falló: fallaron 3 expedientes seguidos; el portal parece caído",
-  "No se pudo leer el expediente 48546/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48549/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48550/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
- ]
+ "ultima_corrida": "2026-12-02T00:28:22.250115-03:00",
+ "ultima_actualizacion_ok": "2026-12-02T00:28:22.250115-03:00",
+ "ok": true,
+ "advertencias": []
 }
