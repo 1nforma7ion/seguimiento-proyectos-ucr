@@ -110,17 +110,26 @@ def falso(monkeypatch):
     reg.llamadas = []       # (id_portal, desde, hasta)
     reg.fallan = set()      # números cuyo detalle falla ("*" = todos)
     reg.excepcion = PortalError
+    reg.caidas_detalle = 0   # cuántas consultas de detalle más fallan (portal caído por un rato)
+    reg.caidas_listado = 0   # ídem para el listado
+    reg.esperas = []         # pausas que hizo la corrida esperando al portal
 
     def listar(portal, id_portal, desde, hasta):
         reg.llamadas.append((id_portal, desde, hasta))
         if reg.error_en == id_portal:
             raise PortalError("se cayó")
+        if reg.caidas_listado:
+            reg.caidas_listado -= 1
+            raise PortalError("fuera de servicio")
         if reg.corte_en == id_portal:
             raise TimeoutError
         return dict(reg.listados.get(id_portal, {})), list(reg.pendientes.pop(id_portal, []))
 
     def detalle(portal, numero, con_autores=True, con_comisiones=True):
         reg.detalles.append((numero, con_autores))
+        if reg.caidas_detalle:
+            reg.caidas_detalle -= 1
+            raise PortalError("fuera de servicio")
         if numero in reg.fallan or "*" in reg.fallan:
             raise reg.excepcion(f"no se encontró {numero}")
         return (f"Extracto {numero}", reg.autores.get(numero, ["Ferrero, Alejandra"]) if con_autores else None,
@@ -140,8 +149,12 @@ MARTES = date(2026, 11, 24)
 LUNES = date(2026, 11, 23)
 
 
+ESPERAS = []
+
+
 def correr(raiz, hoy=MARTES, **kw):
     ahora = datetime(hoy.year, hoy.month, hoy.day, 7, 0, tzinfo=AR)
+    kw.setdefault("esperar", ESPERAS.append)
     return corrida.correr(raiz, portal=None, hoy=hoy, ahora=ahora, **kw)
 
 
@@ -281,11 +294,44 @@ def test_expediente_inencontrable_no_corta_la_corrida(raiz, falso):
     assert any("1/L/26" in a for a in leer(raiz, "estado.json")["advertencias"])
 
 
-def test_tres_fallas_seguidas_cortan(raiz, falso):
+def test_portal_caido_todo_el_rato_corta_despues_de_esperar(raiz, falso):
     falso.listados[2950] = {f"{i}/L/26": "x" for i in range(6)}
     falso.fallan = {"*"}
-    assert correr(raiz, solo="ferrero") == 1
-    assert len(falso.detalles) == 3
+    esperas = []
+    assert correr(raiz, solo="ferrero", esperar=esperas.append) == 1
+    assert esperas == list(corrida.PAUSAS_PORTAL_CAIDO)
+    assert any("el portal parece caído" in a for a in leer(raiz, "estado.json")["advertencias"])
+
+
+def test_caida_breve_del_portal_espera_y_sigue(raiz, falso):
+    falso.listados[2950] = {f"{i}/L/26": "x" for i in range(5)}
+    falso.caidas_detalle = 4          # 3 seguidas disparan la pausa; la 4.ª es el reintento, que también falla
+    esperas = []
+    assert correr(raiz, solo="ferrero", esperar=esperas.append) == 0
+    assert esperas == list(corrida.PAUSAS_PORTAL_CAIDO[:2])
+    est = leer(raiz, "estado.json")
+    assert est["ok"] is True
+    # Los dos primeros quedaron para la próxima; el resto se guardó después de la pausa.
+    assert len(leer(raiz, "indice.json")["expedientes"]) == 3
+
+
+def test_caida_del_portal_al_listar_espera_y_reintenta(raiz, falso):
+    falso.listados[2950] = {"1/L/26": "x"}
+    falso.caidas_listado = 1
+    esperas = []
+    assert correr(raiz, solo="ferrero", esperar=esperas.append) == 0
+    assert esperas == [corrida.PAUSAS_PORTAL_CAIDO[0]]
+    assert list(leer(raiz, "indice.json")["expedientes"]) == ["1/L/26"]
+
+
+def test_no_espera_si_la_pausa_pasa_el_limite_de_tiempo(raiz, falso):
+    falso.listados[2950] = {f"{i}/L/26": "x" for i in range(6)}
+    falso.fallan = {"*"}
+    esperas = []
+    limite = datetime.now(AR) + timedelta(minutes=2)
+    assert correr(raiz, solo="ferrero", esperar=esperas.append, limite=limite) == 1
+    assert esperas == []
+    assert any("se cortó por tiempo" in a for a in leer(raiz, "estado.json")["advertencias"])
 
 
 def test_error_inesperado_igual_escribe_estado(raiz, falso):

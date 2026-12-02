@@ -2,7 +2,14 @@ name: actualizar
 
 on:
   schedule:
-    - cron: "17 10 * * 1-5"  # 7:17 de Argentina, de lunes a viernes (fuera de la hora en punto, que GitHub suele saltear)
+    # Varios intentos por día, todos los días (hora de Argentina: 7:17, 9:47, 12:17, 14:47 y 17:17).
+    # GitHub a veces atrasa horas o saltea una ejecución programada, y el portal a veces está caído:
+    # con varios intentos, alguno sale bien. Si uno ya actualizó los datos ese día, los demás no hacen nada.
+    - cron: "17 10 * * *"
+    - cron: "47 12 * * *"
+    - cron: "17 15 * * *"
+    - cron: "47 17 * * *"
+    - cron: "17 20 * * *"
   workflow_dispatch:
     inputs:
       completo:
@@ -14,13 +21,37 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: actualizar
   cancel-in-progress: false
 
 jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      hacer: ${{ steps.hoy.outputs.hacer }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ¿Ya se actualizó hoy?
+        id: hoy
+        run: |
+          hoy=$(TZ=America/Argentina/Cordoba date +%F)
+          ultima=$(python3 -c "import json; print((json.load(open('sitio/data/estado.json')).get('ultima_actualizacion_ok') or '')[:10])" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$ultima" = "$hoy" ]; then
+            echo "Los datos ya se actualizaron hoy ($hoy): este intento no hace falta."
+            echo "hacer=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "Última actualización completa: ${ultima:-nunca}. Se actualiza ahora."
+            echo "hacer=si" >> "$GITHUB_OUTPUT"
+          fi
+
   actualizar:
+    needs: control
+    if: needs.control.outputs.hacer == 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 350
     environment:
@@ -47,9 +78,14 @@ jobs:
           git config user.email "actualizador@users.noreply.github.com"
           git add sitio/data
           git diff --cached --quiet || git commit -m "Datos al $(TZ=America/Argentina/Cordoba date +'%d/%m/%Y %H:%M')"
-          # Si alguien editó el repositorio durante la corrida, se incorporan sus cambios antes de subir.
-          git pull --rebase --autostash
-          git push
+          # Si otra corrida o alguien subió cambios mientras tanto, se incorporan antes de subir. Si los
+          # datos chocan, gana lo de esta corrida, que es lo más nuevo. Se reintenta hasta 3 veces.
+          for intento in 1 2 3; do
+            if git pull --rebase -X theirs --autostash && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 20
+          done
+          exit 1
 
       - uses: actions/configure-pages@v5
         if: always() && steps.recolectar.outcome != 'skipped'
@@ -79,3 +115,11 @@ jobs:
         id: publicar2
         if: always() && steps.publicar.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      # Si pasa un día entero sin una actualización completa, abre un aviso en GitHub (llega por mail al
+      # dueño del repositorio). Cuando el sitio se vuelve a actualizar, lo cierra solo.
+      - name: Avisar si el sitio lleva un día sin actualizarse
+        if: always() && steps.recolectar.outcome != 'skipped'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m herramientas.avisar

@@ -1,6 +1,7 @@
 """Una corrida completa: descubre expedientes del bloque, actualiza su recorrido y publica los JSON."""
 import math
 import os
+import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -82,10 +83,14 @@ def _guardar(dir_datos, cfg, hoy, numero, extracto, autores, ruta, comisiones, a
 
 
 MAX_FALLAS_SEGUIDAS = 3
+# Si el portal se cae, la corrida espera y reintenta antes de rendirse (en segundos: 5, 10 y 20 minutos).
+# El portal suele tener caídas de unos minutos; abortar a la primera dejaba días sin actualizar.
+PAUSAS_PORTAL_CAIDO = (300, 600, 1200)
 
 
 def correr(raiz: Path, portal, hoy: date, ahora: datetime, solo: str | None = None,
-           completo: bool = False, limite: datetime | None = None, max_nuevos: int | None = None) -> int:
+           completo: bool = False, limite: datetime | None = None, max_nuevos: int | None = None,
+           esperar=time.sleep) -> int:
     raiz = Path(raiz)
     cfg = cargar_config(raiz)
     dir_datos = raiz / "sitio" / "data"
@@ -105,25 +110,49 @@ def correr(raiz: Path, portal, hoy: date, ahora: datetime, solo: str | None = No
 
     advertencias, desconocidos, ok = [], set(), True
     nuevos, fallidos = set(), []
-    fallas = {"seguidas": 0}
+    fallas = {"seguidas": 0, "pausas": 0}
 
     def a_tiempo():
         if limite is not None and datetime.now(ahora.tzinfo) >= limite:
             raise TimeoutError
 
+    def esperar_al_portal(error: PortalError) -> None:
+        """El portal parece caído: espera un rato antes de volver a intentar. Si ya se esperó
+        todas las veces previstas, o la espera pasaría el límite de tiempo, corta la corrida."""
+        if fallas["pausas"] >= len(PAUSAS_PORTAL_CAIDO):
+            raise PortalError(f"el portal parece caído (no respondió después de {len(PAUSAS_PORTAL_CAIDO)} "
+                              f"esperas): {error}") from error
+        pausa = PAUSAS_PORTAL_CAIDO[fallas["pausas"]]
+        if limite is not None and datetime.now(ahora.tzinfo) + timedelta(seconds=pausa) >= limite:
+            raise TimeoutError
+        fallas["pausas"] += 1
+        # Si el reintento después de la pausa también falla, el portal sigue caído: se espera de nuevo.
+        fallas["seguidas"] = MAX_FALLAS_SEGUIDAS - 1
+        esperar(pausa)
+
     def intentar(numero, funcion) -> bool:
-        """Un expediente que falla no corta la corrida, salvo varios seguidos (portal caído)."""
-        try:
-            funcion()
-            fallas["seguidas"] = 0
-            return True
-        except PortalError as e:
-            fallas["seguidas"] += 1
-            fallidos.append(f"{numero} ({e})")
-            if fallas["seguidas"] >= MAX_FALLAS_SEGUIDAS:
-                raise PortalError(f"fallaron {MAX_FALLAS_SEGUIDAS} expedientes seguidos; "
-                                  "el portal parece caído") from e
-            return False
+        """Un expediente que falla no corta la corrida. Varios seguidos indican el portal caído:
+        se espera y se reintenta el mismo expediente."""
+        while True:
+            try:
+                funcion()
+                fallas["seguidas"] = 0
+                return True
+            except PortalError as e:
+                fallas["seguidas"] += 1
+                if fallas["seguidas"] < MAX_FALLAS_SEGUIDAS:
+                    fallidos.append(f"{numero} ({e})")
+                    return False
+                esperar_al_portal(e)
+
+    def listar(id_portal, desde_, hasta_):
+        while True:
+            try:
+                return listar_autor(portal, id_portal, desde_, hasta_)
+            except PortalError as e:
+                if "devolvió 0 resultados" in str(e) or "haya cambiado" in str(e):
+                    raise
+                esperar_al_portal(e)
 
     def guardar_nuevo(numero, extracto_listado):
         extracto, autores, ruta, comisiones = detalle(portal, numero)
@@ -146,11 +175,11 @@ def correr(raiz: Path, portal, hoy: date, ahora: datetime, solo: str | None = No
             a_tiempo()
             carga_completa = completo or leg.slug not in completos
             desde = desde_fecha if carga_completa else ventana
-            encontrados, sin_completar = listar_autor(portal, leg.id_portal, desde, hasta)
+            encontrados, sin_completar = listar(leg.id_portal, desde, hasta)
             for dia in [date.fromisoformat(x) for x in pendientes.get(leg.slug, [])]:
                 if desde <= dia < hasta:
                     continue  # ya se volvió a listar dentro del rango de hoy
-                extra, sigue = listar_autor(portal, leg.id_portal, dia, dia + timedelta(days=1))
+                extra, sigue = listar(leg.id_portal, dia, dia + timedelta(days=1))
                 encontrados.update(extra)
                 sin_completar += sigue
             pendientes.pop(leg.slug, None)

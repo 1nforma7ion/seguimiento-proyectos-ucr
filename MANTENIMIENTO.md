@@ -4,7 +4,10 @@ Esta guía explica cómo mantener el sitio de seguimiento de proyectos. Todo se 
 
 ## Cómo funciona
 
-1. Todos los días hábiles alrededor de las 7:17, GitHub corre el **recolector**. Es un programa que consulta el portal de la Legislatura, en https://gld.legislaturacba.gob.ar.
+1. Todos los días, GitHub corre el **recolector**. Es un programa que consulta el portal de la Legislatura, en https://gld.legislaturacba.gob.ar.
+   - Hay **cinco intentos por día** (7:17, 9:47, 12:17, 14:47 y 17:17, hora de Argentina). GitHub a veces atrasa horas o saltea una ejecución programada, y el portal a veces está caído: con varios intentos, alguno sale bien.
+   - Cuando un intento actualiza todo bien, los siguientes de ese día ven que ya está hecho y terminan en segundos, sin consultar el portal.
+   - Si el portal se cae en medio de una corrida, el recolector espera 5, 10 y 20 minutos y reintenta antes de rendirse.
 2. El recolector busca los proyectos de cada legislador del bloque y guarda los datos en la carpeta `sitio/data`.
 3. Después se publica el sitio con los datos nuevos.
 
@@ -22,7 +25,9 @@ Los lunes, además:
 2. Cada corrida aparece en verde si salió bien o en rojo si falló.
 3. Al abrir una corrida, el **resumen** muestra las advertencias.
 
-Si una corrida falla, GitHub te manda un mail. Mientras tanto, el sitio sigue mostrando los datos anteriores. Si pasan más de 2 días hábiles sin una actualización completa, el sitio muestra arriba un aviso de "datos desactualizados".
+Si una corrida falla, GitHub te manda un mail. Mientras tanto, el sitio sigue mostrando los datos anteriores.
+
+Si pasa **un día entero** sin ninguna actualización completa, la automatización abre un aviso en la pestaña **Issues** del repositorio ("El sitio de seguimiento dejó de actualizarse"), asignado al dueño. GitHub lo manda por mail. El aviso explica el motivo y **se cierra solo** cuando un intento vuelve a salir bien. Además, si pasan más de 2 días hábiles sin actualizar, el sitio muestra arriba un aviso de "datos desactualizados".
 
 ## Forzar una actualización
 
