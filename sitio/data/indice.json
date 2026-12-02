@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T00:28:22.250115-03:00",
+ "generado": "2026-12-02T01:13:29.925685-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -9818,6 +9818,84 @@
     "fecha_resultado": "2024-11-20"
    }
   },
+  "38356/L/23": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de La Quinta",
+   "desc": "Modificando el radio comunal de la localidad de La Quinta, Dpto. Río Primero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Municipales y Comunales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-13",
+    "ultimo_movimiento": {
+     "fecha": "2024-11-22",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-10-16"
+   },
+   "origen": "ejecutivo"
+  },
+  "38357/L/23": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Villa Gutiérrez",
+   "desc": "Modificando el radio comunal de la localidad de Villa Gutiérrez, Dpto. Ischilín.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Municipales y Comunales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-13",
+    "ultimo_movimiento": {
+     "fecha": "2024-11-22",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-10-30"
+   },
+   "origen": "ejecutivo"
+  },
+  "38358/L/23": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de San José de la Dormida",
+   "desc": "Modificando el radio municipal de la localidad de San José de la Dormida, Dpto. Tulumba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Municipales y Comunales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-13",
+    "ultimo_movimiento": {
+     "fecha": "2024-10-23",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-09-18"
+   },
+   "origen": "ejecutivo"
+  },
   "38404/L/23": {
    "tipo": "ley",
    "titulo": "Incorporación del artículo 49 bis a la Ley N° 9571",
@@ -9914,6 +9992,33 @@
     "caduca_el": null,
     "fecha_resultado": "2023-12-13"
    }
+  },
+  "38407/L/23": {
+   "tipo": "ley",
+   "titulo": "Ley de Seguridad Pública y Convivencia Ciudadana",
+   "desc": "Estableciendo la Ley de Seguridad Pública y Convivencia Ciudadana, modificando las Leyes N° 9400, Adhesión provincial al Programa nacional de entrega voluntaria de armas de fuego N° 10571, Régimen de los Prestadores de Servicio de Seguridad Privada; N° 9475, creación del COPEC y N° 9235, Policía de Córdoba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Comisión Ad Hoc para el tratamiento del Proyecto de Ley N° 38407/L/23"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2023-12-13",
+    "ultimo_movimiento": {
+     "fecha": "2023-12-20",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-20"
+   },
+   "origen": "ejecutivo"
   },
   "38408/D/23": {
    "tipo": "declaracion",
@@ -10025,6 +10130,58 @@
     "fecha_resultado": "2024-12-18"
    }
   },
+  "38413/L/23": {
+   "tipo": "ley",
+   "titulo": "11 Fiscalías de Instrucción y 3 Juzgados de Control en la Primera Circunscripción Judicial",
+   "desc": "Creando 11 Fiscalías de Instrucción y 3 Juzgados de Control en la Primera Circunscripción Judicial, con asiento en la ciudad de Córdoba; y 4 Fiscalías de Instrucción en las ciudades de Villa Carlos Paz, Río Cuarto y Cosquín.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2023-12-13",
+    "ultimo_movimiento": {
+     "fecha": "2023-12-20",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-20"
+   },
+   "origen": "ejecutivo"
+  },
+  "38415/L/23": {
+   "tipo": "ley",
+   "titulo": "Fiscalías Móviles de Instrucción de Lucha contra el Narcotráfico en las ciudades de Córdoba",
+   "desc": "Creando Fiscalías Móviles de Instrucción de Lucha contra el Narcotráfico en las ciudades de Córdoba, Río Cuarto, Villa Carlos Paz, Cruz del Eje, Marcos Juárez, Bell Ville, y Villa Dolores; así como un Juzgado de Control con competencia en la Lucha contra el Narcotráfico en la Primera Circunscripción Judicial con sede en la ciudad de Córdoba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2023-12-13",
+    "ultimo_movimiento": {
+     "fecha": "2023-12-20",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-20"
+   },
+   "origen": "ejecutivo"
+  },
   "38416/D/23": {
    "tipo": "declaracion",
    "titulo": "Adhesión al 37° Encuentro Nacional de Fútbol Infantil - ENFI 2023",
@@ -10112,6 +10269,32 @@
     "caduca_el": null,
     "fecha_resultado": "2024-12-20"
    }
+  },
+  "38434/L/23": {
+   "tipo": "ley",
+   "titulo": "Aceptación de la renuncia al cargo de Rector Normalizador de la Universidad Provincial de Córdoba al Mgter…",
+   "desc": "Aceptando la renuncia al cargo de Rector Normalizador de la Universidad Provincial de Córdoba al Mgter. Jorge Omar Abel Jaimez, designando en dicho cargo a la Especialista Lic. María Julia Oliva Cuneo, con los alcances establecidos en el artículo 14 de la Ley Nº 9375 y su modificatoria.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Educación, Cultura, Ciencia, Tecnología e Informática",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-20",
+    "ultimo_movimiento": {
+     "fecha": "2023-12-20",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-20"
+   },
+   "origen": "ejecutivo"
   },
   "38437/D/23": {
    "tipo": "declaracion",
@@ -10674,6 +10857,32 @@
     "fecha_resultado": "2023-12-20"
    }
   },
+  "38468/L/23": {
+   "tipo": "ley",
+   "titulo": "Incorporación del inc, e) al art. 9 de la Ley N° 10724 disponiendo el aporte obligatorio de activos hasta en…",
+   "desc": "Incorporando el inc. e) al art. 9 de la Ley N° 10724 disponiendo el aporte obligatorio de activos hasta en 2 puntos porcentuales sobre el total de las remuneraciones brutas liquidadas; modificando el artículo 33 de la Ley N° 9277, -Creación de la APROSS-.; y creando un fondo complementario para enfermedades emergentes o de tratamiento prolongado.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economía, Presupuesto, Gestión Pública e Innovación",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-20",
+    "ultimo_movimiento": {
+     "fecha": "2023-12-29",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-27"
+   },
+   "origen": "ejecutivo"
+  },
   "38472/D/23": {
    "tipo": "declaracion",
    "titulo": "Pedido de suspensión de la obra del nuevo edificio para el “Centro de Recepción de Procedimientos de Personas…",
@@ -10804,6 +11013,32 @@
     "fecha_resultado": "2024-12-27"
    }
   },
+  "38492/L/23": {
+   "tipo": "ley",
+   "titulo": "Ratificación del Decreto N° 2206/23 que establece la Estructura Orgánica del Poder Ejecutivo",
+   "desc": "Ratificando el Decreto N° 2206/23 que establece la Estructura Orgánica del Poder Ejecutivo, y modificando el artículo 19 de la Ley Orgánica de la Fiscalía de Estado N° 7854, en lo que hace al número de Fiscales Adjuntos.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-27",
+    "ultimo_movimiento": {
+     "fecha": "2023-12-29",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-27"
+   },
+   "origen": "ejecutivo"
+  },
   "38494/R/23": {
    "tipo": "resolucion",
    "titulo": "Citación al Sr. Ministro de Justicia y Trabajo para que informe el estado actual del Servicio Penitenciario y…",
@@ -10882,6 +11117,58 @@
     "fecha_resultado": "2023-12-27"
    }
   },
+  "38510/L/23": {
+   "tipo": "ley",
+   "titulo": "Prevención y Protección de la Flora y Fauna de la provincia frente al Fuego",
+   "desc": "Estableciendo la Prevención y Protección de la Flora y Fauna de la provincia frente al Fuego.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Ambiente",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-27",
+    "ultimo_movimiento": {
+     "fecha": "2024-01-22",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-27"
+   },
+   "origen": "ejecutivo"
+  },
+  "38512/L/23": {
+   "tipo": "ley",
+   "titulo": "Declaración de la Emergencia del Sistema de Transporte Público Interurbano de Pasajeros y Movilidad Urbana de…",
+   "desc": "Declarando la Emergencia del Sistema de Transporte Público Interurbano de Pasajeros y Movilidad Urbana de la provincia, creando el Fondo de Desarrollo Tecnológico del Transporte y el Observatorio de la Movilidad.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Servicios Públicos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2023-12-27",
+    "ultimo_movimiento": {
+     "fecha": "2023-12-29",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2023-12-27"
+   },
+   "origen": "ejecutivo"
+  },
   "38514/R/23": {
    "tipo": "resolucion",
    "titulo": "Pedido de informes sobre el Establecimiento Penitenciario N° 5 de la ciudad de Villa María",
@@ -10933,6 +11220,32 @@
     "caduca_el": null,
     "fecha_resultado": "2024-09-18"
    }
+  },
+  "38520/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Dique Chico",
+   "desc": "Modificando el radio comunal de la localidad de Dique Chico, Dpto. Santa María.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Municipales y Comunales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-02-14",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-18"
+   },
+   "origen": "ejecutivo"
   },
   "38521/R/24": {
    "tipo": "resolucion",
@@ -18055,6 +18368,32 @@
     "fecha_resultado": "2025-04-09"
    }
   },
+  "39045/L/24": {
+   "tipo": "ley",
+   "titulo": "Aprobación de para los Ingenieros Agrimensores",
+   "desc": "Aprobando para los Ingenieros Agrimensores, el Acta Acuerdo N° 14, suscripta por el Secretario de Infraestructura Eléctrica y Arquitectura dependiente del Ministerio de Infraestructura y Servicios Públicos y los representantes de los Colegios Profesionales provinciales de Arquitectos, Ingenieros Civiles, Ingenieros Agrimensores, Ingenieros Especialistas, Ingenieros Agrónomos, Técnicos Constructores Universitarios y/o Constructores Universitarios y Maestros Mayores de Obra y Técnicos en Ingeniería y Arquitectura, además de la representante de la Caja de Previsión de la Ingeniería, Arquitectura, Agrimensura, Agronomía y Profesionales de la Construcción de la provincia.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Legislación del Trabajo, Previsión y Seguridad Social"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2024-04-17",
+    "ultimo_movimiento": {
+     "fecha": "2024-06-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-06-05"
+   },
+   "origen": "ejecutivo"
+  },
   "39049/L/24": {
    "tipo": "ley",
    "titulo": "Modificación de la Ley Nº 7741",
@@ -19208,6 +19547,58 @@
     "caduca_el": null,
     "fecha_resultado": "2024-05-22"
    }
+  },
+  "39130/L/24": {
+   "tipo": "ley",
+   "titulo": "Prórroga de por el término de dos años la vigencia de la Ley N° 10813, por la que se declaró de utilidad…",
+   "desc": "Prorrogando por el término de dos años la vigencia de la Ley N° 10813, por la que se declaró de utilidad pública y sujeto a expropiación, los inmuebles ubicados en Barrio Guiñazú, en el asentamiento “El Chaparral”, Dpto. Capital.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Desarrollo Social",
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-05-22",
+    "ultimo_movimiento": {
+     "fecha": "2025-07-28",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-03-19"
+   },
+   "origen": "ejecutivo"
+  },
+  "39131/L/24": {
+   "tipo": "ley",
+   "titulo": "Prórroga de por el término de dos años la vigencia de la Ley N° 10812, por la que se declaró de utilidad…",
+   "desc": "Prorrogando por el término de dos años la vigencia de la Ley N° 10812, por la que se declaró de utilidad pública y sujetos a expropiación los inmuebles ubicados en B° Ferreyra, en el asentamiento “Los Cuarenta Guasos-El Trencito”, Dpto. Capital.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Desarrollo Social",
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-05-22",
+    "ultimo_movimiento": {
+     "fecha": "2025-07-28",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-03-19"
+   },
+   "origen": "ejecutivo"
   },
   "39138/L/24": {
    "tipo": "ley",
@@ -24529,6 +24920,32 @@
     "fecha_resultado": "2024-06-19"
    }
   },
+  "39600/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Villa Cura Brochero",
+   "desc": "Modificando el radio municipal de la localidad de Villa Cura Brochero, Dpto. San Alberto.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-06-19",
+    "ultimo_movimiento": {
+     "fecha": "2024-09-06",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-08-07"
+   },
+   "origen": "ejecutivo"
+  },
   "39601/R/24": {
    "tipo": "resolucion",
    "titulo": "Pedido al Poder Ejecutivo que arbitre los medios para entregar una ayuda económica a la comuna de Chalacea",
@@ -26060,6 +26477,32 @@
     "fecha_resultado": "2026-11-12"
    }
   },
+  "39722/L/24": {
+   "tipo": "ley",
+   "titulo": "Aprobación del Acuerdo Marco de Colaboración en Materia de Obras Públicas entre la Secretaría de Obras…",
+   "desc": "Aprobando el Acuerdo Marco de Colaboración en Materia de Obras Públicas entre la Secretaría de Obras Públicas del Ministerio de Economía y la provincia de Córdoba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Obras Públicas y Vivienda",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2024-07-24",
+    "ultimo_movimiento": {
+     "fecha": "2024-10-23",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-10-02"
+   },
+   "origen": "ejecutivo"
+  },
   "39723/R/24": {
    "tipo": "resolucion",
    "titulo": "Pedido al Sr. Gobernador: suspensión de la Resolución 6 letra “D” de la Secretaría de Ingresos Públicos",
@@ -26646,6 +27089,32 @@
     "fecha_resultado": "2025-07-24"
    }
   },
+  "39764/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Sauce Arriba",
+   "desc": "Modificando el radio comunal de la localidad de Sauce Arriba, Dpto. San Alberto.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-07-24",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-18"
+   },
+   "origen": "ejecutivo"
+  },
   "39767/L/24": {
    "tipo": "ley",
    "titulo": "Modificación de la Ley N° 8624",
@@ -26983,6 +27452,32 @@
     "caduca_el": null,
     "fecha_resultado": "2024-12-18"
    }
+  },
+  "39792/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Colonia Prosperidad",
+   "desc": "Modificando el radio municipal de la localidad de Colonia Prosperidad, Dpto. San Justo.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-07-24",
+    "ultimo_movimiento": {
+     "fecha": "2025-07-28",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-07-23"
+   },
+   "origen": "ejecutivo"
   },
   "39795/D/24": {
    "tipo": "declaracion",
@@ -29117,6 +29612,110 @@
     "fecha_resultado": "2024-10-30"
    }
   },
+  "39991/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Balnearia",
+   "desc": "Modificando el radio municipal de la localidad de Balnearia, Dpto. San Justo.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-08-21",
+    "ultimo_movimiento": {
+     "fecha": "2025-04-30",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-04-30"
+   },
+   "origen": "ejecutivo"
+  },
+  "39992/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Cruz Alta",
+   "desc": "Modificando el radio municipal de la localidad de Cruz Alta, Dpto. Marcos Juárez.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-08-21",
+    "ultimo_movimiento": {
+     "fecha": "2025-07-03",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-07-01"
+   },
+   "origen": "ejecutivo"
+  },
+  "39994/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Villa San Isidro",
+   "desc": "Modificando el radio comunal de la localidad de Villa San Isidro, Dpto. Santa María.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-08-21",
+    "ultimo_movimiento": {
+     "fecha": "2024-10-23",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-09-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "39995/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la ciudad de Oliva",
+   "desc": "Modificando el radio municipal de la ciudad de Oliva, Dpto. Tercero Arriba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-08-21",
+    "ultimo_movimiento": {
+     "fecha": "2024-10-23",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-09-04"
+   },
+   "origen": "ejecutivo"
+  },
   "40001/D/24": {
    "tipo": "declaracion",
    "titulo": "Reconocimiento a Julieta Jankunas y Victoria Miranda",
@@ -30790,6 +31389,32 @@
     "fecha_resultado": "2024-08-21"
    }
   },
+  "40142/L/24": {
+   "tipo": "ley",
+   "titulo": "Proyecto de Ley, iniciado por el Poder Ejecutivo",
+   "desc": "Proyecto de Ley, iniciado por el Poder Ejecutivo, por el que se propicia liberar el pago del Impuesto sobre los Ingresos Brutos a quienes adhieran al Régimen de Regularización de Activos, instituido en el Título II de la Ley Nacional Nº 27743.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-08-21",
+    "ultimo_movimiento": {
+     "fecha": "2024-09-06",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-08-21"
+   },
+   "origen": "ejecutivo"
+  },
   "40143/D/24": {
    "tipo": "declaracion",
    "titulo": "Desagravio a la designación del Director General de Desarrollo del Departamento Marcos Juárez",
@@ -32263,6 +32888,58 @@
     "caduca_el": null,
     "fecha_resultado": "2025-09-04"
    }
+  },
+  "40299/L/24": {
+   "tipo": "ley",
+   "titulo": "Denominación de Enfermeras Heroínas de Malvinas al puente peatonal que conecta el Parque Las Heras-Elisa con…",
+   "desc": "Denominando Enfermeras Heroínas de Malvinas al puente peatonal que conecta el Parque Las Heras-Elisa con la ex Plaza Austria de la ciudad de Córdoba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-09-18",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "40300/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Bañado de Soto",
+   "desc": "Modificando el radio comunal de la localidad de Bañado de Soto, Dpto. Cruz del Eje.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-09-18",
+    "ultimo_movimiento": {
+     "fecha": "2025-09-10",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-09-10"
+   },
+   "origen": "ejecutivo"
   },
   "40303/R/24": {
    "tipo": "resolucion",
@@ -36748,6 +37425,33 @@
     "fecha_resultado": "2024-10-16"
    }
   },
+  "40740/L/24": {
+   "tipo": "ley",
+   "titulo": "Aprobación del Convenio suscripto entre la provincia",
+   "desc": "Aprobando el Convenio suscripto entre la provincia, la Municipalidad de la ciudad de Córdoba y el Ente Intermunicipal de Gestión Metropolitana, el que tiene por objeto la implementación del Sistema Integrado de Transporte Metropolitano de Córdoba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Transporte y Comunicaciones",
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-10-16",
+    "ultimo_movimiento": {
+     "fecha": "2024-10-30",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-10-30"
+   },
+   "origen": "ejecutivo"
+  },
   "40749/D/24": {
    "tipo": "declaracion",
    "titulo": "Adhesión al 8º Concurso del Cordero a la Estaca",
@@ -37281,6 +37985,32 @@
     "caduca_el": null,
     "fecha_resultado": "2026-10-29"
    }
+  },
+  "40813/L/24": {
+   "tipo": "ley",
+   "titulo": "Adhesión al Régimen de Incentivo para Grandes Inversiones (RIGI) previsto en la Ley N° 27742 y su marco…",
+   "desc": "Adhiriendo la provincia al Régimen de Incentivo para Grandes Inversiones (RIGI) previsto en la Ley N° 27742 y su marco regulatorio.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-10-16",
+    "ultimo_movimiento": {
+     "fecha": "2024-10-23",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-10-16"
+   },
+   "origen": "ejecutivo"
   },
   "40814/D/24": {
    "tipo": "declaracion",
@@ -39599,6 +40329,32 @@
     "fecha_resultado": "2024-11-13"
    }
   },
+  "40996/L/24": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles destinados a la nueva Sede Regional…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles destinados a la nueva Sede Regional de la Universidad Provincial en la ciudad de Río Tercero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2024-11-13",
+    "ultimo_movimiento": {
+     "fecha": "2024-11-28",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-11-27"
+   },
+   "origen": "ejecutivo"
+  },
   "40998/D/24": {
    "tipo": "declaracion",
    "titulo": "Beneplácito por la 13ª Noche de los Héroes",
@@ -39976,6 +40732,58 @@
     "caduca_el": null,
     "fecha_resultado": "2024-11-13"
    }
+  },
+  "41037/L/24": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles que resulten necesarios para la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles que resulten necesarios para la ejecución de la obra Pavimentación Ruta Provincial S-372, tramo Santa Rosa de Calamuchita - Soconcho, Dpto. Calamuchita.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-11-13",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "41038/L/24": {
+   "tipo": "ley",
+   "titulo": "Prórroga de por el término de 2 años la declaración de utilidad pública y sujeción a expropiación de los…",
+   "desc": "Prorrogando por el término de 2 años la declaración de utilidad pública y sujeción a expropiación de los lotes individualizados en la Ley N° 10837, para ser afectados a la regularización dominial y saneamiento de títulos de inmuebles ubicados en el asentamiento La Toma de la ciudad de Córdoba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Desarrollo Social",
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-11-13",
+    "ultimo_movimiento": {
+     "fecha": "2025-07-28",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-04-09"
+   },
+   "origen": "ejecutivo"
   },
   "41039/D/24": {
    "tipo": "declaracion",
@@ -41306,6 +42114,87 @@
     "fecha_resultado": "2024-11-20"
    }
   },
+  "41176/L/24": {
+   "tipo": "ley",
+   "titulo": "Remitiendo el Presupuesto General de la Administración Pública Provincial para el año 2025",
+   "desc": "Remitiendo el Presupuesto General de la Administración Pública Provincial para el año 2025",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2024-11-20",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-12"
+   },
+   "origen": "ejecutivo"
+  },
+  "41177/L/24": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley 6006",
+   "desc": "Modificando la Ley 6006, Código Tributario Provincial; las leyes Nros. 8663, 9024,10724, 10928, 5589, 9867, 10454, 10835, y creando el Fondo de Innovación y Modernización en la Gestión Tributaria de Municipios y Comunas.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2024-11-20",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-12"
+   },
+   "origen": "ejecutivo"
+  },
+  "41178/L/24": {
+   "tipo": "ley",
+   "titulo": "Ley Impositiva para el ejercicio fiscal 2025",
+   "desc": "Estableciendo la Ley Impositiva para el ejercicio fiscal 2025.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2024-11-20",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-12"
+   },
+   "origen": "ejecutivo"
+  },
   "41187/R/24": {
    "tipo": "resolucion",
    "titulo": "Pedido de informes sobre el caudal ecológico del río San Guillermo, específicamente si se encuentra…",
@@ -42023,6 +42912,31 @@
     "fecha_resultado": "2024-12-12"
    }
   },
+  "41257/L/24": {
+   "tipo": "ley",
+   "titulo": "Donando a favor de la Administración Provincial del Seguro de Salud",
+   "desc": "Donando a favor de la Administración Provincial del Seguro de Salud, APROSS, un inmueble de propiedad de la Provincia de Córdoba, ubicado en Avenida Marcelo Torcuato de Alvear N° 758 de la ciudad de Córdoba, Departamento Capital, para continuar siendo sede central de la institución.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-11-27",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-18"
+   },
+   "origen": "ejecutivo"
+  },
   "41261/R/24": {
    "tipo": "resolucion",
    "titulo": "Pedido de informes sobre el avance de obra de emergencia de la Ruta Nº 28 en el tramo: Taninga-Rotonda de los…",
@@ -42616,6 +43530,33 @@
     "caduca_el": null,
     "fecha_resultado": "2025-11-27"
    }
+  },
+  "41323/L/24": {
+   "tipo": "ley",
+   "titulo": "Ratificación del Acuerdo Federal 2024, de fecha 19 de noviembre, suscripto entre la Provincia",
+   "desc": "Ratificando el Acuerdo Federal 2024, de fecha 19 de noviembre, suscripto entre la Provincia, Municipios y Comunas cuyos objetivos son la cancelación de las deudas de los Municipios y Comunas con la Provincia de Córdoba; el refuerzo del Fondo Permanente para la Financiación de Proyectos y Programas de los Gobiernos Locales – Aporte Provincial; y el Fondo de Financiamiento para Municipios y Comunas.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Economia y Presupuesto",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-11-27",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-12"
+   },
+   "origen": "ejecutivo"
   },
   "41332/R/24": {
    "tipo": "resolucion",
@@ -43425,6 +44366,32 @@
     "fecha_resultado": "2025-12-12"
    }
   },
+  "41427/L/24": {
+   "tipo": "ley",
+   "titulo": "Autorización de al Poder Ejecutivo para disponer la participación de la provincia de Córdoba en el Régimen de…",
+   "desc": "Autorizando al Poder Ejecutivo para disponer la participación de la provincia de Córdoba en el Régimen de Extinción de Obligaciones Recíprocas entre el Estado Nacional, las Provincias y la Ciudad Autónoma de Buenos Aires, creado por Decreto Nacional Nº 969/2024.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-12-12",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-12"
+   },
+   "origen": "ejecutivo"
+  },
   "41431/D/24": {
    "tipo": "declaracion",
    "titulo": "Adhesión al 65º Festival Nacional de Folklore",
@@ -43656,6 +44623,32 @@
     "caduca_el": null,
     "fecha_resultado": "2024-12-12"
    }
+  },
+  "41459/L/24": {
+   "tipo": "ley",
+   "titulo": "Aprobación del Convenio suscripto entre la Provincia y FCA Automóbiles Argentina SA",
+   "desc": "Aprobando el Convenio suscripto entre la Provincia y FCA Automóbiles Argentina SA, FCA Fiat Chrysler Automóveis Brasil Ltda. y Suramericana de Plásticos Soplados S.A.U. que, bajo el Nº 020/2024, tiene por finalidad generar nuevas fuentes de trabajo, mediante la producción de pick ups, autos, componentes, autopartes y repuestos, estableciendo incentivos fiscales.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Industria y Minería",
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2024-12-12",
+    "ultimo_movimiento": {
+     "fecha": "2024-12-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2024-12-12"
+   },
+   "origen": "ejecutivo"
   },
   "41460/D/24": {
    "tipo": "declaracion",
@@ -45016,6 +46009,32 @@
     "fecha_resultado": "2026-02-05"
    }
   },
+  "41611/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de San Ignacio",
+   "desc": "Modificando el radio comunal de la localidad de San Ignacio, Dpto. Calamuchita.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-02-05",
+    "ultimo_movimiento": {
+     "fecha": "2025-05-28",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-05-28"
+   },
+   "origen": "ejecutivo"
+  },
   "41614/D/25": {
    "tipo": "declaracion",
    "titulo": "Beneplácito al acuerdo entre Israel y la Organización Hamas",
@@ -45177,6 +46196,32 @@
     "caduca_el": "2027-08-05",
     "fecha_resultado": null
    }
+  },
+  "41620/L/25": {
+   "tipo": "ley",
+   "titulo": "Fijación del radio comunal de la localidad de Luyaba",
+   "desc": "Fijando el radio comunal de la localidad de Luyaba, Dpto. San Javier.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-02-05",
+    "ultimo_movimiento": {
+     "fecha": "2025-07-28",
+     "texto": "La ley se promulgó y se publicó en el Boletín Oficial"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-04-09"
+   },
+   "origen": "ejecutivo"
   },
   "41621/D/25": {
    "tipo": "declaracion",
@@ -46196,6 +47241,32 @@
     "fecha_resultado": "2025-02-19"
    }
   },
+  "41712/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la obra Circunvalación en Río Cuarto, tramo: Ruta Nacional Nº 8 - Ruta Nacional Nº 36.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-02-19",
+    "ultimo_movimiento": {
+     "fecha": "2025-03-19",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-03-19"
+   },
+   "origen": "ejecutivo"
+  },
   "41713/R/25": {
    "tipo": "resolucion",
    "titulo": "Citación al Sr. Ministro de Economía y Gestión Pública para que informe sobre el cálculo del impuesto…",
@@ -46229,6 +47300,32 @@
     "caduca_el": null,
     "fecha_resultado": "2026-02-19"
    }
+  },
+  "41741/L/25": {
+   "tipo": "ley",
+   "titulo": "Programa de Igualdad Territorial",
+   "desc": "Creando el Programa de Igualdad Territorial, destinado a promover el desarrollo productivo a través de la inversión, la innovación y el empleo, en las regiones del Noroeste y Sur de la provincia.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Promoción y Desarrollo de las Economías Regionales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-02-19",
+    "ultimo_movimiento": {
+     "fecha": "2025-09-10",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-09-10"
+   },
+   "origen": "ejecutivo"
   },
   "41742/R/25": {
    "tipo": "resolucion",
@@ -46428,6 +47525,32 @@
     "caduca_el": null,
     "fecha_resultado": "2025-02-19"
    }
+  },
+  "41756/L/25": {
+   "tipo": "ley",
+   "titulo": "Como lugares para la apertura del periodo ordinario de sesiones legislativas a las localidades de las…",
+   "desc": "Instituyendo como lugares para la apertura del periodo ordinario de sesiones legislativas a las localidades de las regiones del sur, el oeste y el norte provincial, por el término de 10 años.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Promoción y Desarrollo de las Economías Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-02-19",
+    "ultimo_movimiento": {
+     "fecha": "2026-02-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-02-04"
+   },
+   "origen": "ejecutivo"
   },
   "41757/L/25": {
    "tipo": "ley",
@@ -50891,6 +52014,31 @@
     "fecha_resultado": "2026-04-09"
    }
   },
+  "42150/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujeto a expropiación un inmueble sito en la Pedanía Monsalvo",
+   "desc": "Declarando de utilidad pública y sujeto a expropiación un inmueble sito en la Pedanía Monsalvo, Dpto. Calamuchita, denominado El Parador de la Montaña, también conocido como Sauce Norte, para ser destinado a la escuela de nivel primario José Mármol, derogando la Ley Nº 10627.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Educación"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-04-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-04-10",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-04-08"
+   },
+   "origen": "ejecutivo"
+  },
   "42153/L/25": {
    "tipo": "ley",
    "titulo": "Proyecto de Ley, iniciado por los Legisladores Contrera",
@@ -52338,6 +53486,32 @@
     "caduca_el": null,
     "fecha_resultado": "2025-04-14"
    }
+  },
+  "42304/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la ciudad de Río Ceballos",
+   "desc": "Modificando el radio municipal de la ciudad de Río Ceballos, Dpto. Colón.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-04-14",
+    "ultimo_movimiento": {
+     "fecha": "2025-04-30",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-04-30"
+   },
+   "origen": "ejecutivo"
   },
   "42306/D/25": {
    "tipo": "declaracion",
@@ -56382,6 +57556,32 @@
     "caduca_el": null,
     "fecha_resultado": "2025-05-28"
    }
+  },
+  "42720/L/25": {
+   "tipo": "ley",
+   "titulo": "Aprobación del Convenio de Financiamiento entre el Estado Nacional y la provincia",
+   "desc": "Aprobando el Convenio de Financiamiento entre el Estado Nacional y la provincia, suscripto el 14 de mayo.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-05-28",
+    "ultimo_movimiento": {
+     "fecha": "2025-06-11",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-06-11"
+   },
+   "origen": "ejecutivo"
   },
   "42722/D/25": {
    "tipo": "declaracion",
@@ -61772,6 +62972,35 @@
     "fecha_resultado": "2026-07-23"
    }
   },
+  "43253/L/25": {
+   "tipo": "ley",
+   "titulo": "Sistema de Gestión Integral de Caminos Rurales no Pavimentados de la Provincia de Córdoba",
+   "desc": "Estableciendo el Sistema de Gestión Integral de Caminos Rurales no Pavimentados de la Provincia de Córdoba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Agricultura y Ganaderia",
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda",
+    "Promoción y Desarrollo de las Comunidades Regionales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-07-23",
+    "ultimo_movimiento": {
+     "fecha": "2025-08-20",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-08-20"
+   },
+   "origen": "ejecutivo"
+  },
   "43254/N/25": {
    "tipo": "otros",
    "titulo": "Pedido de rehabilitación de los Proyectos Nros. N° 39558/R/24, 39638/L/24 y 39618/R/24",
@@ -66437,6 +67666,32 @@
     "fecha_resultado": "2025-08-20"
    }
   },
+  "43711/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujeto a expropiación los los inmuebles necesarios para la ejecución de…",
+   "desc": "Declarando de utilidad pública y sujeto a expropiación los los inmuebles necesarios para la ejecución de la obra Puente en R.P. S-228 Y Accesos, tr Av. Pedro Roasenda – Av. INT. R. Giagetto, Santa Rosa de Calamuchita.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-08-20",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-03",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-10-29"
+   },
+   "origen": "ejecutivo"
+  },
   "43712/D/25": {
    "tipo": "declaracion",
    "titulo": "Beneplácito por la Semana Olímpica 2025",
@@ -69522,6 +70777,84 @@
     "fecha_resultado": "2026-10-01"
    }
   },
+  "43972/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la obra “Pavimentación Ruta Provincial S-433”, ubicados en el tramo: intersección Ruta Provincial A-174 -Tinoco, Dpto. Colón.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-01",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-03",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-10-29"
+   },
+   "origen": "ejecutivo"
+  },
+  "43973/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la obra “Pavimentación Ruta Provincial S-433”, ubicados en el tramo: Prog. 40+200 A 50+422 (Villa Santa Rosa - Intersección Ruta Provincial Nº 10).",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-01",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-03",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-10-29"
+   },
+   "origen": "ejecutivo"
+  },
+  "43974/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la obra “Pavimentación Ruta Provincial Nº 10”, ubicados en el tramo: Villa Reducción - Intersección Ruta Provincial Nº 11 - Dpto. Juárez Celman.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-01",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-03",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-10-29"
+   },
+   "origen": "ejecutivo"
+  },
   "43978/R/25": {
    "tipo": "resolucion",
    "titulo": "Pedido de informes sobre relevamientos, monitoreo y campañas preventivas de vertederos clandestinos y…",
@@ -69849,6 +71182,32 @@
     "caduca_el": null,
     "fecha_resultado": "2026-10-01"
    }
+  },
+  "43998/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la obra \"Sistematización Vial e Hidráulica de Ruta Provincial A-104 (Camino San Antonio)”, sitos en el tramo: Pk 0+320 (Av. Circunvalación) - Pk 5+500 (Villa Rivadavia), Dpto. Capital\".",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-01",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-03",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-10-29"
+   },
+   "origen": "ejecutivo"
   },
   "43999/D/25": {
    "tipo": "declaracion",
@@ -73350,6 +74709,425 @@
     "fecha_resultado": "2025-10-29"
    }
   },
+  "44303/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Santa María de Punilla",
+   "desc": "Modificando el radio municipal de la localidad de Santa María de Punilla, Departamento Punilla,",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
+    "sobre_tablas": false,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-10-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-10-29"
+   },
+   "origen": "ejecutivo"
+  },
+  "44304/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de El Manzano",
+   "desc": "Modificando el radio comunal de la localidad de El Manzano, Departamento Colón.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-11-12"
+   },
+   "origen": "ejecutivo"
+  },
+  "44305/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Valle de Anisacate",
+   "desc": "Modificando el radio comunal de la localidad de Valle de Anisacate, Departamento Santa María.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-09-22"
+   },
+   "origen": "ejecutivo"
+  },
+  "44306/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Ambul",
+   "desc": "Modificando el radio comunal de la localidad de Ambul, Departamento San Alberto.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-02-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-02-04"
+   },
+   "origen": "ejecutivo"
+  },
+  "44307/L/25": {
+   "tipo": "ley",
+   "titulo": "Fijación del radio comunal de la localidad de Panaholma",
+   "desc": "Fijando el radio comunal de la localidad de Panaholma, Departamento San Alberto.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2025-12-03",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-12-03"
+   },
+   "origen": "ejecutivo"
+  },
+  "44308/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Las Gramillas",
+   "desc": "Modificando el radio comunal de la localidad de Las Gramillas, Departamento Río Primero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-11-12"
+   },
+   "origen": "ejecutivo"
+  },
+  "44309/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Arroyo Cabral",
+   "desc": "Modificando el radio municipal de la localidad de Arroyo Cabral, Departamento General San Martín.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-10-29",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-10-29"
+   },
+   "origen": "ejecutivo"
+  },
+  "44310/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Assunta",
+   "desc": "Modificando el radio comunal de la localidad de Assunta, Departamento Juárez Celman.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-09-22"
+   },
+   "origen": "ejecutivo"
+  },
+  "44311/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Monte de Los Gauchos",
+   "desc": "Modificando el radio municipal de la localidad de Monte de Los Gauchos, Departamento Río Cuarto.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-08-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-08-05"
+   },
+   "origen": "ejecutivo"
+  },
+  "44312/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Rayo Cortado",
+   "desc": "Modificando el radio comunal de la localidad de Rayo Cortado, Departamento Río Seco.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-05-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-05-05"
+   },
+   "origen": "ejecutivo"
+  },
+  "44313/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Villa Candelaria Norte",
+   "desc": "Modificando el radio comunal de la localidad de Villa Candelaria Norte, Departamento Río Seco.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-03-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-03-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "44314/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Santa Elena",
+   "desc": "Modificando el radio comunal de la localidad de Santa Elena, Departamento Río Seco.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-05-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-05-05"
+   },
+   "origen": "ejecutivo"
+  },
+  "44315/L/25": {
+   "tipo": "ley",
+   "titulo": "Fijación del radio municipal de la localidad de Villa Tulumba",
+   "desc": "Fijando el radio municipal de la localidad de Villa Tulumba, Departamento Tulumba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-08-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-08-05"
+   },
+   "origen": "ejecutivo"
+  },
+  "44316/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Las Peñas",
+   "desc": "Modificando el radio municipal de la localidad de Las Peñas, Departamento Totoral.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-20",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-11-19"
+   },
+   "origen": "ejecutivo"
+  },
+  "44317/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Los Mistoles",
+   "desc": "Modificando el radio comunal de la localidad de Los Mistoles, Departamento Totoral.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-03-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-03-05"
+   },
+   "origen": "ejecutivo"
+  },
+  "44318/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Villa del Totoral",
+   "desc": "Modificando el radio municipal de la localidad de Villa del Totoral, Departamento Totoral.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-03-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-03-05"
+   },
+   "origen": "ejecutivo"
+  },
   "44319/D/25": {
    "tipo": "declaracion",
    "titulo": "Adhesión al 2º Encuentro de Agrupaciones Gauchas",
@@ -73375,6 +75153,85 @@
     "caduca_el": null,
     "fecha_resultado": "2025-10-29"
    }
+  },
+  "44320/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Nicolás Bruzone",
+   "desc": "Modificando el radio comunal de la localidad de Nicolás Bruzone, Departamento General Roca.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": false,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-10-29",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-10-29"
+   },
+   "origen": "ejecutivo"
+  },
+  "44321/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Puesto de Castro",
+   "desc": "Modificando el radio comunal de la localidad de Puesto de Castro, Departamento Río Seco.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-09-22"
+   },
+   "origen": "ejecutivo"
+  },
+  "44322/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de La Rinconada",
+   "desc": "Modificando el radio comunal de la localidad de La Rinconada, Departamento Río Seco.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-09-22"
+   },
+   "origen": "ejecutivo"
   },
   "44332/L/25": {
    "tipo": "ley",
@@ -73640,6 +75497,58 @@
     "caduca_el": null,
     "fecha_resultado": "2025-10-29"
    }
+  },
+  "44357/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la obra: Pavimentación Ruta N° 10-tr.: Las Perdices-Intersección Ruta N° 11, etapa 1, Dpto. Juárez Celman.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-20",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-11-19"
+   },
+   "origen": "ejecutivo"
+  },
+  "44358/L/25": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la ejecución de la obra: Pavimentación Ruta N° 10-tr.: Las Perdices-Intersección Ruta N° 11, etapa 2, Dpto. Juárez Celman.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos",
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-10-29",
+    "ultimo_movimiento": {
+     "fecha": "2025-11-20",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-11-19"
+   },
+   "origen": "ejecutivo"
   },
   "44359/D/25": {
    "tipo": "declaracion",
@@ -77704,6 +79613,89 @@
     "fecha_resultado": "2025-11-19"
    }
   },
+  "44747/L/25": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley Nº 6006",
+   "desc": "Modificando la Ley Nº 6006, T.O.2023, Código Tributario Provincial; modificando las Leyes Nros. 9187, 10724, 10928, 11015, 5589, 8614, 10679, 10155 y 10835; creando los programas de Promoción para el Desarrollo Industrial, el de Desarrollo de la Salud, el de Residencias Universitarias, extendiendo plazos de las Leyes Nros. 10724 y 10679; y derogando el art. 37 de la Ley Nº 10792 y el art. 7 de la Ley Nº 8836, y modificando la Ley Nº 10328.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-11-19",
+    "ultimo_movimiento": {
+     "fecha": "2025-12-17",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-12-17"
+   },
+   "origen": "ejecutivo"
+  },
+  "44748/L/25": {
+   "tipo": "ley",
+   "titulo": "Ley Impositiva para el ejercicio fiscal 2026",
+   "desc": "Estableciendo la Ley Impositiva para el ejercicio fiscal 2026, ratificando las disposiciones contenidas en los Decretos Nros 19/2025, 30/2025, 151/2025 y 222/2025.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-11-19",
+    "ultimo_movimiento": {
+     "fecha": "2025-12-17",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-12-17"
+   },
+   "origen": "ejecutivo"
+  },
+  "44749/L/25": {
+   "tipo": "ley",
+   "titulo": "Presupuesto General de la Administración Pública Provincial para el año 2026",
+   "desc": "Estableciendo el Presupuesto General de la Administración Pública Provincial para el año 2026.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-11-19",
+    "ultimo_movimiento": {
+     "fecha": "2025-12-17",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-12-17"
+   },
+   "origen": "ejecutivo",
+   "destacado": true,
+   "posicion": "Primera lectura (3/12/2025): el bloque acompañó en general y no acompañó en particular los artículos sobre agencias y transferencias a agencias y sociedades (arts. 9 a 19 y 25 a 31), delegaciones de facultades (32 y 34), deuda pública (35 a 40 y 42), facultades delegadas a EPEC (50 y 51), compras y contrataciones (53), inmuebles expropiables (55) y transferencias a la Caja (70). Fuente: Diario de Sesiones del 3/12/2025."
+  },
   "44759/R/25": {
    "tipo": "resolucion",
    "titulo": "Pedido de informes sobre el mantenimiento en seguridad eléctrica en espacios públicos",
@@ -80544,6 +82536,32 @@
     "fecha_resultado": "2025-12-17"
    }
   },
+  "45060/L/25": {
+   "tipo": "ley",
+   "titulo": "Ratificación del informe de la Secretaría de Transporte de la provincia de Córdoba",
+   "desc": "Ratificando el informe de la Secretaría de Transporte de la provincia de Córdoba, prorrogando por término de dos años la vigencia de la Ley Nº 10957, que declara la Emergencia del Sistema de Transporte Público Interurbano de Pasajeros y Movilidad Urbana, a partir del vencimiento del plazo previsto en la Ley Nº 11032.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Transporte y Comunicaciones",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2025-12-17",
+    "ultimo_movimiento": {
+     "fecha": "2025-12-17",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2026-12-17",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
   "45067/D/25": {
    "tipo": "declaracion",
    "titulo": "Rechazo a la Resolución Nº 265 de la Apross que dispone el incremento de las capitas por servicios",
@@ -80750,6 +82768,31 @@
     "caduca_el": "2026-12-23",
     "fecha_resultado": null
    }
+  },
+  "45105/L/25": {
+   "tipo": "ley",
+   "titulo": "Ratificación del Decreto Nº 239/2025, modificatorio del Decreto Nº 2206/2023, que establece la Estructura…",
+   "desc": "Ratificando el Decreto Nº 239/2025, modificatorio del Decreto Nº 2206/2023, que establece la Estructura Orgánica del Poder Ejecutivo Provincial.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2025-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2025-12-29",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2025-12-29"
+   },
+   "origen": "ejecutivo"
   },
   "45106/L/25": {
    "tipo": "ley",
@@ -82467,6 +84510,32 @@
     "fecha_resultado": null
    }
   },
+  "45251/L/26": {
+   "tipo": "ley",
+   "titulo": "Fondo Provincial de Capital Emprendedor",
+   "desc": "Creando el Fondo Provincial de Capital Emprendedor, destinado a impulsar la promoción y desarrollo de proyectos de innovación y emprendimientos dinámicos innovadores.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Tecnología, Innovación y Economía del Conocimiento"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-02-04",
+    "ultimo_movimiento": {
+     "fecha": "2026-06-10",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-06-10"
+   },
+   "origen": "ejecutivo"
+  },
   "45252/L/26": {
    "tipo": "ley",
    "titulo": "Obligatoriedad de la pesquisa neonatal ampliada para la detección temprana de enfermedades metabólicas",
@@ -83108,6 +85177,32 @@
     "caduca_el": null,
     "fecha_resultado": "2026-07-08"
    }
+  },
+  "45353/L/26": {
+   "tipo": "ley",
+   "titulo": "Ratificación de los Decretos Nros. 274/25 y 6/26, modificatorios del Decreto Nº 2206/23",
+   "desc": "Ratificando los Decretos Nros. 274/25 y 6/26, modificatorios del Decreto Nº 2206/23, -ratificado por Ley Nº 10956-, que establece la Estructura Orgánica del Poder Ejecutivo, modificado por su similar Nº 239/25, -ratificado por Ley Nº11094- y, en consecuencia, convalidando todo lo actuado en su mérito, hasta la fecha de entrada en vigencia del presente instrumento legal.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-02-19",
+    "ultimo_movimiento": {
+     "fecha": "2026-03-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-03-18"
+   },
+   "origen": "ejecutivo"
   },
   "45361/D/26": {
    "tipo": "declaracion",
@@ -85035,6 +87130,33 @@
     "fecha_resultado": "2026-03-05"
    }
   },
+  "45512/L/26": {
+   "tipo": "ley",
+   "titulo": "Régimen de Protección de Víctimas de Delitos",
+   "desc": "Estableciendo el Régimen de Protección de Víctimas de Delitos, modificando la Ley Nº 8123, Código Procesal Penal.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General",
+    "Seguridad"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-03-05",
+    "ultimo_movimiento": {
+     "fecha": "2026-05-29",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-05-28"
+   },
+   "origen": "ejecutivo"
+  },
   "45513/L/26": {
    "tipo": "ley",
    "titulo": "Modificación de la Ley Nº 10003",
@@ -86423,6 +88545,58 @@
     "fecha_resultado": null
    }
   },
+  "45652/L/26": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles necesarios para la realización de…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles necesarios para la realización de un programa de Loteos, facultando al Sr. Ministro de Cooperativas y Mutuales a efectuar la individualización de dichos bienes, modificando la Ley Nº 8555, de la Dirección de Vialidad.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economía Social, Cooperativas y Mutuales",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-03-05",
+    "ultimo_movimiento": {
+     "fecha": "2026-03-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-03-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "45653/L/26": {
+   "tipo": "ley",
+   "titulo": "Ratificación del Decreto Nº 12, de fecha 27 de febrero de 2026, modificatorio del Decreto Nº 2206/2023…",
+   "desc": "Ratificando el Decreto Nº 12, de fecha 27 de febrero de 2026, modificatorio del Decreto Nº 2206/2023 -ratificado por Ley Nº 10956 y sus modificatorias- que establece la Estructura Orgánica del Poder Ejecutivo.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-03-05",
+    "ultimo_movimiento": {
+     "fecha": "2026-03-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-03-18"
+   },
+   "origen": "ejecutivo"
+  },
   "45658/D/26": {
    "tipo": "declaracion",
    "titulo": "Adhesión a la Feria Umara-edición Mujer",
@@ -87128,6 +89302,32 @@
     "caduca_el": "2027-03-18",
     "fecha_resultado": null
    }
+  },
+  "45736/L/26": {
+   "tipo": "ley",
+   "titulo": "Aprobación del Convenio de Financiamiento Protocolo Nº 01 de fecha 25 de febrero de 2026",
+   "desc": "Aprobando el Convenio de Financiamiento Protocolo Nº 01 de fecha 25 de febrero de 2026, suscripto entre la Provincia de Córdoba y el Estado Nacional a través de la Administración Nacional de Seguridad Social -ANSES-.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Legislación del Trabajo, Previsión y Seguridad Social"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-03-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-04-09",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-04-08"
+   },
+   "origen": "ejecutivo"
   },
   "45737/D/26": {
    "tipo": "declaracion",
@@ -94620,6 +96820,32 @@
     "fecha_resultado": "2026-05-28"
    }
   },
+  "46532/L/26": {
+   "tipo": "ley",
+   "titulo": "Nuevos órganos jurisdiccionales y del Ministerio Público de la Defensa",
+   "desc": "Creando nuevos órganos jurisdiccionales y del Ministerio Público de la Defensa, en distintas sedes judiciales de la provincia.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-05-28",
+    "ultimo_movimiento": {
+     "fecha": "2026-08-05",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-08-05"
+   },
+   "origen": "ejecutivo"
+  },
   "46534/D/26": {
    "tipo": "declaracion",
    "titulo": "Adhesión al 200º aniversario de la ciudad de Villa Nueva",
@@ -98883,6 +101109,32 @@
     "caduca_el": "2027-06-25",
     "fecha_resultado": null
    }
+  },
+  "46849/L/26": {
+   "tipo": "ley",
+   "titulo": "Intervención de bienes muebles e inmuebles que puedan generar lugares de riesgo para la seguridad pública o…",
+   "desc": "Estableciendo la intervención de bienes muebles e inmuebles que puedan generar lugares de riesgo para la seguridad pública o en que puedan desarrollarse actividades delictivas, conocidos como guaridas, aguantaderos o búnkers; y modificando la Ley Nº 10067, de Lucha contra el Narcotráfico.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Seguridad",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-06-25",
+    "ultimo_movimiento": {
+     "fecha": "2026-07-08",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-07-08"
+   },
+   "origen": "ejecutivo"
   },
   "46854/L/26": {
    "tipo": "ley",
@@ -103736,6 +105988,84 @@
     "fecha_resultado": "2026-08-05"
    }
   },
+  "47283/L/26": {
+   "tipo": "ley",
+   "titulo": "Ratificación de los Decretos Nº 60, de fecha 23 de julio de 2026",
+   "desc": "Ratificando los Decretos Nº 60, de fecha 23 de julio de 2026, y Nº 72, de fecha 4 de agosto de 2026, modificatorios del Decreto Nº 2206/2023 -ratificado por Ley Nº 10956 y sus modificatorias- que establece la Estructura Orgánica del Poder Ejecutivo Provincial.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-08-12",
+    "ultimo_movimiento": {
+     "fecha": "2026-08-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-08-12"
+   },
+   "origen": "ejecutivo"
+  },
+  "47284/L/26": {
+   "tipo": "ley",
+   "titulo": "Autorización al Gobierno Provincial a suscribir con el Estado Nacional el Acuerdo a efectos de establecer las…",
+   "desc": "Facultando al Gobierno Provincial a suscribir con el Estado Nacional el Acuerdo a efectos de establecer las condiciones de desembolso, formas de cancelación y demás estipulaciones aplicables, respecto del anticipo financiero dispuesto por Decreto Nacional Nº 584/2026, en favor de la provincia.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-08-05",
+    "ultimo_movimiento": {
+     "fecha": "2026-08-13",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-08-12"
+   },
+   "origen": "ejecutivo"
+  },
+  "47285/L/26": {
+   "tipo": "ley",
+   "titulo": "Autorización al Gobierno Provincial a suscribir con el Estado Nacional el acuerdo para imputar la suma de…",
+   "desc": "Facultando al Gobierno Provincial a suscribir con el Estado Nacional el acuerdo para imputar la suma de Pesos Quince Mil Millones transferidos a la provincia en el mes de junio de 2026 por el Gobierno Nacional, en concepto de pago a cuenta de la suma adeudada en el marco de los ajustes por la Compensación del Consenso Fiscal 2017.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-08-05",
+    "ultimo_movimiento": {
+     "fecha": "2026-08-12",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-08-12"
+   },
+   "origen": "ejecutivo"
+  },
   "47286/D/26": {
    "tipo": "declaracion",
    "titulo": "Adhesión a las fiestas patronales de la localidad de Etruria",
@@ -106167,6 +108497,32 @@
     "caduca_el": "2027-08-26",
     "fecha_resultado": null
    }
+  },
+  "47520/L/26": {
+   "tipo": "ley",
+   "titulo": "“Programa Provincial de Alivio y Reordenamiento del Endeudamiento Familiar”",
+   "desc": "Creando el “Programa Provincial de Alivio y Reordenamiento del Endeudamiento Familiar”.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-08-26",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-03",
+     "texto": "Se comunicó al Poder Ejecutivo"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-09-02"
+   },
+   "origen": "ejecutivo"
   },
   "47521/D/26": {
    "tipo": "declaracion",
@@ -109265,6 +111621,578 @@
     "fecha_resultado": null
    }
   },
+  "47901/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de La Cruz, departamento Calamuchita",
+   "desc": "Modificando el radio municipal de la localidad de La Cruz, departamento Calamuchita.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47902/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de La Pampa, departamento Totoral",
+   "desc": "Modificando el radio comunal de la localidad de La Pampa, departamento Totoral.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "47903/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de El Crispín, departamento Río Primero",
+   "desc": "Modificando el radio comunal de la localidad de El Crispín, departamento Río Primero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47904/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Rafael García, departamento Santa María",
+   "desc": "Modificando el radio comunal de la localidad de Rafael García, departamento Santa María.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "47905/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Lutti, departamento Calamuchita",
+   "desc": "Modificando el radio comunal de la localidad de Lutti, departamento Calamuchita.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47906/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Melo, departamento Presidente Roque Sáenz Peña",
+   "desc": "Modificando el radio municipal de la localidad de Melo, departamento Presidente Roque Sáenz Peña.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47907/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Las Perdices, departamento Tercero Arriba",
+   "desc": "Modificando el radio municipal de la localidad de Las Perdices, departamento Tercero Arriba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
+  },
+  "47908/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Simbolar, departamento Totoral",
+   "desc": "Modificando el radio comunal de la localidad de Simbolar, departamento Totoral.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "47909/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Etruria, departamento General San Martín",
+   "desc": "Modificando el radio municipal de la localidad de Etruria, departamento General San Martín.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-18"
+   },
+   "origen": "ejecutivo"
+  },
+  "47910/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de Maquinista Gallini, departamento Río Primero",
+   "desc": "Modificando el radio comunal de la localidad de Maquinista Gallini, departamento Río Primero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47911/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de San Roque, departamento Punilla",
+   "desc": "Modificando el radio comunal de la localidad de San Roque, departamento Punilla.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
+  },
+  "47912/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de El Tío, departamento San Justo",
+   "desc": "Modificando el radio municipal de la localidad de El Tío, departamento San Justo.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
+  },
+  "47913/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Obispo Trejo, departamento Río Primero",
+   "desc": "Modificando el radio municipal de la localidad de Obispo Trejo, departamento Río Primero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 3,
+    "etapa_nombre": "Con dictamen de comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47914/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Piquillín, departamento Río Primero",
+   "desc": "Modificando el radio municipal de la localidad de Piquillín, departamento Río Primero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47915/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Las Higueras, departamento Río Cuarto",
+   "desc": "Modificando el radio municipal de la localidad de Las Higueras, departamento Río Cuarto.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
+  },
+  "47916/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Calchín Oeste, departamento Río Segundo",
+   "desc": "Modificando el radio municipal de la localidad de Calchín Oeste, departamento Río Segundo.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
+  },
+  "47917/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Toledo, departamento Santa María",
+   "desc": "Modificando el radio municipal de la localidad de Toledo, departamento Santa María.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47918/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Canals, departamento Unión",
+   "desc": "Modificando el radio municipal de la localidad de Canals, departamento Unión.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47919/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Agua de Oro, departamento Colón",
+   "desc": "Modificando el radio municipal de la localidad de Agua de Oro, departamento Colón.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
+  },
+  "47920/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de El Rodeo, departamento Tulumba",
+   "desc": "Modificando el radio comunal de la localidad de El Rodeo, departamento Tulumba.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47921/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Villa Concepción del Tío",
+   "desc": "Modificando el radio municipal de la localidad de Villa Concepción del Tío, departamento San Justo.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 3,
+    "etapa_nombre": "Con dictamen de comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "47922/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de La Posta, departamento Río Primero",
+   "desc": "Modificando el radio comunal de la localidad de La Posta, departamento Río Primero.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-09-22",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-09-22",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
   "47926/L/26": {
    "tipo": "ley",
    "titulo": "Promoción de e incrementando las acciones destinadas a la reforestación de tabaquillos en las Sierras Grandes…",
@@ -109476,6 +112404,32 @@
     "caduca_el": null,
     "fecha_resultado": "2026-09-22"
    }
+  },
+  "47969/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de San Lorenzo del departamento San Alberto",
+   "desc": "Reconociendo como Municipio a la actual comuna de San Lorenzo del departamento San Alberto, facultando al Presidente Comunal a convocar a elegir las autoridades previstas en la Ley Nº 8102, Orgánica de Municipios y Comunas.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-09-22",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
   },
   "47971/D/26": {
    "tipo": "declaracion",
@@ -110290,6 +113244,33 @@
     "caduca_el": "2027-10-07",
     "fecha_resultado": null
    }
+  },
+  "48064/L/26": {
+   "tipo": "ley",
+   "titulo": "Régimen de Incentivo a las Inversiones",
+   "desc": "Creando el Régimen de Incentivo a las Inversiones, la Innovación y el Empleo, estableciendo un cuerpo normativo uniforme de las normas aplicables a las inversiones industriales, derogando y actualizando las leyes vigentes.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Industria y Minería",
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-10-07",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-04",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-04"
+   },
+   "origen": "ejecutivo"
   },
   "48065/D/26": {
    "tipo": "declaracion",
@@ -115607,6 +118588,32 @@
     "fecha_resultado": "2026-11-18"
    }
   },
+  "48686/L/26": {
+   "tipo": "ley",
+   "titulo": "Autorización al Gobierno Provincial a suscribir con el Estado Nacional el acuerdo de compensación de deudas y…",
+   "desc": "Facultando al Gobierno Provincial a suscribir con el Estado Nacional el acuerdo de compensación de deudas y créditos recíprocos en el marco del Régimen de Extinción de Obligaciones Recíprocas creado por Decreto del Poder Ejecutivo Nacional Nº 969/2024 y su modificatorio Decreto Nº 171/2026.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-11-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-11-18",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
   "48688/D/26": {
    "tipo": "declaracion",
    "titulo": "Beneplácito a la “Jornada de Actualización, Reflexión y Debate sobre Derecho Procesal Administrativo”",
@@ -116320,6 +119327,33 @@
     "fecha_resultado": "2026-11-18"
    }
   },
+  "48739/L/26": {
+   "tipo": "ley",
+   "titulo": "Denominación de corredor turístico \"Ruta 100\"",
+   "desc": "Denominando corredor turístico \"Ruta 100\", la que estará integrada por distintos tramos de la red vial provincial y un tramo de la red vial nacional, conformando un itinerario de interés turístico, paisajístico y cultural de la provincia.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Turismo",
+    "Cultura",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-11-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-11-18",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
   "48740/D/26": {
    "tipo": "declaracion",
    "titulo": "Pedido de se disponga la señalización y demarcación de la Ruta Provincial E-52",
@@ -116371,6 +119405,87 @@
     "caduca_el": null,
     "fecha_resultado": "2026-11-18"
    }
+  },
+  "48744/L/26": {
+   "tipo": "ley",
+   "titulo": "Autorización de al Gobierno Provincial a adherir a las disposiciones que se establezcan",
+   "desc": "Remitiendo el Presupuesto General de la Administración Pública Provincial para el año 2027, autorizando al Gobierno Provincial a adherir a las disposiciones que se establezcan en el marco de la Ley Nacional Nº 25917, Régimen Federal de Responsabilidad Fiscal y sus modificatorias.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-11-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-11-18",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48745/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de las leyes Nros. 10454 y 10663",
+   "desc": "Remitiendo modificaciones al Código Tributario Provincial, Ley Nº 6006, T.O. 2023 y sus modificatorias-, modificando las leyes Nros. 10454 y 10663, y creando el Programa de “Promoción para el Desarrollo y Consolidación de la Actividad Comercial en la Provincia de Córdoba”.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-11-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-11-18",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48746/L/26": {
+   "tipo": "ley",
+   "titulo": "Ley Impositiva para el ejercicio fiscal 2027",
+   "desc": "Proyecto de Ley, remitido por el Poder Ejecutivo, estableciendo la Ley Impositiva para el ejercicio fiscal 2027; ratificando las disposiciones contenidas en los Decretos Nros 50/2026, 106/2026 y 107/2026.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-11-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-11-18",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
   },
   "48747/D/26": {
    "tipo": "declaracion",
@@ -116908,6 +120023,157 @@
     "caduca_el": null,
     "fecha_resultado": "2026-11-18"
    }
+  },
+  "48845/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de artículos de la Ley Nº 8435",
+   "desc": "Modificando artículos de la Ley Nº 8435, Orgánica del Poder Judicial, y la Ley Nº 9449, Proceso de Selección de Jueces de Paz, estableciendo modos de designación e inamovilidad en el cargo; incompatibilidades, prohibiciones, garantías e inmunidades.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-11-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-11-18",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-11-18",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
   }
- }
+ },
+ "ejecutivo": [
+  "38356/L/23",
+  "38357/L/23",
+  "38358/L/23",
+  "38407/L/23",
+  "38413/L/23",
+  "38415/L/23",
+  "38434/L/23",
+  "38468/L/23",
+  "38492/L/23",
+  "38510/L/23",
+  "38512/L/23",
+  "38520/L/24",
+  "39045/L/24",
+  "39130/L/24",
+  "39131/L/24",
+  "39600/L/24",
+  "39722/L/24",
+  "39764/L/24",
+  "39792/L/24",
+  "39991/L/24",
+  "39992/L/24",
+  "39994/L/24",
+  "39995/L/24",
+  "40142/L/24",
+  "40299/L/24",
+  "40300/L/24",
+  "40740/L/24",
+  "40813/L/24",
+  "40996/L/24",
+  "41037/L/24",
+  "41038/L/24",
+  "41176/L/24",
+  "41177/L/24",
+  "41178/L/24",
+  "41257/L/24",
+  "41323/L/24",
+  "41427/L/24",
+  "41459/L/24",
+  "41611/L/25",
+  "41620/L/25",
+  "41712/L/25",
+  "41741/L/25",
+  "41756/L/25",
+  "42150/L/25",
+  "42304/L/25",
+  "42720/L/25",
+  "43253/L/25",
+  "43711/L/25",
+  "43972/L/25",
+  "43973/L/25",
+  "43974/L/25",
+  "43998/L/25",
+  "44303/L/25",
+  "44304/L/25",
+  "44305/L/25",
+  "44306/L/25",
+  "44307/L/25",
+  "44308/L/25",
+  "44309/L/25",
+  "44310/L/25",
+  "44311/L/25",
+  "44312/L/25",
+  "44313/L/25",
+  "44314/L/25",
+  "44315/L/25",
+  "44316/L/25",
+  "44317/L/25",
+  "44318/L/25",
+  "44320/L/25",
+  "44321/L/25",
+  "44322/L/25",
+  "44357/L/25",
+  "44358/L/25",
+  "44747/L/25",
+  "44748/L/25",
+  "44749/L/25",
+  "45060/L/25",
+  "45105/L/25",
+  "45251/L/26",
+  "45353/L/26",
+  "45512/L/26",
+  "45652/L/26",
+  "45653/L/26",
+  "45736/L/26",
+  "46532/L/26",
+  "46849/L/26",
+  "47283/L/26",
+  "47284/L/26",
+  "47285/L/26",
+  "47520/L/26",
+  "47901/L/26",
+  "47902/L/26",
+  "47903/L/26",
+  "47904/L/26",
+  "47905/L/26",
+  "47906/L/26",
+  "47907/L/26",
+  "47908/L/26",
+  "47909/L/26",
+  "47910/L/26",
+  "47911/L/26",
+  "47912/L/26",
+  "47913/L/26",
+  "47914/L/26",
+  "47915/L/26",
+  "47916/L/26",
+  "47917/L/26",
+  "47918/L/26",
+  "47919/L/26",
+  "47920/L/26",
+  "47921/L/26",
+  "47922/L/26",
+  "47969/L/26",
+  "48064/L/26",
+  "48686/L/26",
+  "48739/L/26",
+  "48744/L/26",
+  "48745/L/26",
+  "48746/L/26",
+  "48845/L/26"
+ ],
+ "destacados": [
+  "44749/L/25"
+ ]
 }
