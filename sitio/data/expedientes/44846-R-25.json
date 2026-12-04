@@ -15,17 +15,17 @@
   "Salud"
  ],
  "estado": {
-  "etapa": 2,
-  "etapa_nombre": "En estudio en comisión",
-  "resultado": null,
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "archivado",
   "sobre_tablas": false,
   "ingreso": "2025-12-03",
   "ultimo_movimiento": {
-   "fecha": "2025-12-03",
-   "texto": "Pasó a estudio en comisión"
+   "fecha": "2026-12-03",
+   "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
   },
-  "caduca_el": "2026-12-03",
-  "fecha_resultado": null
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-03"
  },
  "desconocidos": [],
  "linea_tiempo": [
@@ -48,6 +48,16 @@
    "fecha": "2025-12-03",
    "texto": "Pasó a estudio en comisión",
    "detalle": "Sesión Ordinaria 21 del Período 147"
+  },
+  {
+   "fecha": "2026-12-03",
+   "texto": "Caducó: pasaron 12 meses sin tratarse",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-03",
+   "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+   "detalle": null
   }
  ],
  "eventos_crudos": [
@@ -78,9 +88,23 @@
    "sesion": "Sesión Ordinaria 21 del Período 147",
    "periodo": 147,
    "fecha": "2025-12-03"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Caducado",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2026-12-03"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Archivado por Art 111",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2026-12-03"
   }
  ],
  "documentos": [],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=44846%2FR%2F25",
- "recolectado": "2026-11-24T14:23:06.892381-03:00"
+ "recolectado": "2026-12-04T16:02:23.009550-03:00"
 }

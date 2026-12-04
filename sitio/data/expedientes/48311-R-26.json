@@ -79,7 +79,13 @@
    "fecha": "2026-10-29"
   }
  ],
- "documentos": [],
+ "documentos": [
+  {
+   "seccion": "Actas",
+   "nombre": "Salud · 57",
+   "url": null
+  }
+ ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48311%2FR%2F26",
- "recolectado": "2026-11-24T14:23:06.892381-03:00"
+ "recolectado": "2026-12-04T16:02:23.009550-03:00"
 }

@@ -9,17 +9,17 @@
  ],
  "comisiones": [],
  "estado": {
-  "etapa": 1,
-  "etapa_nombre": "Presentado",
-  "resultado": null,
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "archivado",
   "sobre_tablas": false,
   "ingreso": "2025-12-03",
   "ultimo_movimiento": {
    "fecha": "2025-12-03",
-   "texto": "Quedó reservado en Secretaría Legislativa"
+   "texto": "Se archivó"
   },
   "caduca_el": null,
-  "fecha_resultado": null
+  "fecha_resultado": "2025-12-03"
  },
  "desconocidos": [],
  "linea_tiempo": [
@@ -42,6 +42,11 @@
    "fecha": "2025-12-03",
    "texto": "Quedó reservado en Secretaría Legislativa",
    "detalle": null
+  },
+  {
+   "fecha": "2025-12-03",
+   "texto": "Se archivó",
+   "detalle": "Sesión Ordinaria 21 del Período 147"
   }
  ],
  "eventos_crudos": [
@@ -72,9 +77,16 @@
    "sesion": null,
    "periodo": null,
    "fecha": "2025-12-03"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Archivado",
+   "sesion": "Sesión Ordinaria 21 del Período 147",
+   "periodo": 147,
+   "fecha": "2025-12-03"
   }
  ],
  "documentos": [],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=44814%2FN%2F25",
- "recolectado": "2026-11-24T19:49:00.829158-03:00"
+ "recolectado": "2026-12-04T16:02:23.009550-03:00"
 }

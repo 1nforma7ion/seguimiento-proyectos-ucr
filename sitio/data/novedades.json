@@ -1,5 +1,421 @@
 [
  {
+  "numero": "44900/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44900/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44899/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44899/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44898/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44898/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44897/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44897/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44890/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44890/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44889/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44889/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44888/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44888/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44874/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44874/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44873/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44873/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44869/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44869/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44859/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44859/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44853/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44853/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44848/D/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44848/D/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44847/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44847/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44846/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44846/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44845/D/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44845/D/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44838/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44838/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44837/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44837/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44818/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44818/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44815/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44815/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44813/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44813/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44801/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44801/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44800/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44800/L/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44786/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44786/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "44785/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "44785/R/25",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "40844/L/24",
+  "fecha": "2026-12-03",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 10
+ },
+ {
+  "numero": "40844/L/24",
+  "fecha": "2026-12-03",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 11
+ },
+ {
   "numero": "44808/R/25",
   "fecha": "2026-11-19",
   "texto": "Caducó: pasaron 12 meses sin tratarse",
