@@ -76,7 +76,13 @@
    "fecha": "2026-11-04"
   }
  ],
- "documentos": [],
+ "documentos": [
+  {
+   "seccion": "Actas",
+   "nombre": "Ambiente y Recursos Renovables · 19",
+   "url": null
+  }
+ ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48568%2FR%2F26",
- "recolectado": "2026-11-24T19:49:00.829158-03:00"
+ "recolectado": "2026-12-05T15:47:06.111569-03:00"
 }
