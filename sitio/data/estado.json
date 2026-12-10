@@ -1,14 +1,13 @@
 {
- "ultima_corrida": "2026-12-09T21:53:47.755897-03:00",
+ "ultima_corrida": "2026-12-10T00:46:13.585591-03:00",
  "ultima_actualizacion_ok": "2026-12-09T21:53:47.755897-03:00",
- "ok": true,
+ "ok": false,
  "advertencias": [
-  "No se pudo leer el expediente 46015/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 46017/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 46301/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 47082/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 47083/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48712/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48713/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
+  "La corrida falló: el portal parece caído (no respondió después de 3 esperas): El portal de la Legislatura está fuera de servicio (devuelve su página de error interno)",
+  "No se pudo actualizar la lista de sesiones (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 46248/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 46255/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 46854/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 46859/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
  ]
 }
