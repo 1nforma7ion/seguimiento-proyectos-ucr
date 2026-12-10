@@ -238,11 +238,6 @@
  "documentos": [
   {
    "seccion": "Actas",
-   "nombre": "Legislación del Trabajo, Previsión y Seguridad Social · 6",
-   "url": null
-  },
-  {
-   "seccion": "Actas",
    "nombre": "Legislación del Trabajo, Previsión y Seguridad Social · 7",
    "url": null
   },
@@ -250,8 +245,13 @@
    "seccion": "Actas",
    "nombre": "Legislación del Trabajo, Previsión y Seguridad Social · 9",
    "url": null
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Legislación del Trabajo, Previsión y Seguridad Social · 6",
+   "url": null
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=38905%2FL%2F24",
- "recolectado": "2026-11-24T19:49:00.829158-03:00"
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
 }

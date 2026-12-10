@@ -10,17 +10,17 @@
   "Promoción y Desarrollo de las Comunidades Regionales"
  ],
  "estado": {
-  "etapa": 2,
-  "etapa_nombre": "En estudio en comisión",
-  "resultado": null,
-  "sobre_tablas": false,
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
   "ingreso": "2026-09-22",
   "ultimo_movimiento": {
-   "fecha": "2026-09-22",
-   "texto": "Pasó a estudio en comisión"
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado"
   },
-  "caduca_el": "2027-09-22",
-  "fecha_resultado": null
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-09"
  },
  "desconocidos": [],
  "linea_tiempo": [
@@ -43,6 +43,16 @@
    "fecha": "2026-09-22",
    "texto": "Pasó a estudio en comisión",
    "detalle": "Sesión Ordinaria 16 del Período 148"
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
   }
  ],
  "eventos_crudos": [
@@ -73,6 +83,20 @@
    "sesion": "Sesión Ordinaria 16 del Período 148",
    "periodo": 148,
    "fecha": "2026-09-22"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
   }
  ],
  "documentos": [
@@ -80,8 +104,13 @@
    "seccion": "Actas",
    "nombre": "Promoción y Desarrollo de las Comunidades Regionales · 22",
    "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (12/9/2026)",
+   "url": null
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=47917%2FL%2F26",
- "recolectado": "2026-12-02T00:41:56.556499-03:00"
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
 }

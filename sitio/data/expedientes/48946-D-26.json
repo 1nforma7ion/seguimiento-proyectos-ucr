@@ -1,0 +1,100 @@
+{
+ "numero": "48946/D/26",
+ "tipo": "declaracion",
+ "extracto": "Proyecto de Declaración, iniciado por la Legisladora Ferrero, reconociendo al padre Nicolás Gilardi, a Luca Mateo Weht y a Francisco Pucheta por la organización y conducción de \"La Vigilia Joven\", desarrollada el día 9 de noviembre en el predio de FAdeA, en la ciudad de Córdoba, como actividad preparatoria de la misa celebrada por el Papa León XIV.",
+ "tema": "Reconociendo al padre Nicolás Gilardi, a Luca Mateo Weht y a Francisco Pucheta por la organización y conducción de \"La Vigilia Joven\", desarrollada el día 9 de noviembre en el predio de FAdeA, en la ciudad de Córdoba, como actividad preparatoria de la misa celebrada por el Papa León XIV.",
+ "titulo": "Reconocimiento al padre Nicolás Gilardi",
+ "autores": [
+  "Ferrero, Alejandra"
+ ],
+ "comisiones": [
+  "Adicciones y Culto"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2026-12-09",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-09"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-09",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas: se votó el mismo día, sin pasar por comisión",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 32328",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=5JFtyI8C814="
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48946%2FD%2F26",
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
+}

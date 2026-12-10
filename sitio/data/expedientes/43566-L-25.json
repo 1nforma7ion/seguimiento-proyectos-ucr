@@ -15,17 +15,17 @@
   "Salud"
  ],
  "estado": {
-  "etapa": 2,
-  "etapa_nombre": "En estudio en comisión",
-  "resultado": null,
-  "sobre_tablas": false,
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
   "ingreso": "2025-08-20",
   "ultimo_movimiento": {
-   "fecha": "2026-08-26",
-   "texto": "Pasó a estudio en comisión"
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado"
   },
-  "caduca_el": "2027-08-26",
-  "fecha_resultado": null
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-09"
  },
  "desconocidos": [],
  "linea_tiempo": [
@@ -83,6 +83,16 @@
    "fecha": "2026-08-26",
    "texto": "Pasó a estudio en comisión",
    "detalle": "Sesión Ordinaria 14 del Período 148"
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
   }
  ],
  "eventos_crudos": [
@@ -162,6 +172,20 @@
    "sesion": "Sesión Ordinaria 14 del Período 148",
    "periodo": 148,
    "fecha": "2026-08-26"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
   }
  ],
  "documentos": [
@@ -177,5 +201,5 @@
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=43566%2FL%2F25",
- "recolectado": "2026-11-24T14:23:06.892381-03:00"
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
 }

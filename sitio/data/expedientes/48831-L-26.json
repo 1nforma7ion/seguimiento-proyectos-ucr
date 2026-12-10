@@ -1,0 +1,114 @@
+{
+ "numero": "48831/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de ley, iniciado por los Legisladores Rinaldi y Carignano, ratificando la donación del Superior Gobierno de la Provincia de Córdoba, con fecha 14 de abril de 1947, a favor de la “Población fronteriza del Saladillo de Ruisdias”, rectificando la identificación donataria, estableciendo como beneficiaria a la Comuna del Saladillo, siendo su objeto regularizar la situación dominial de los inmuebles comprendidos en ella, derogando la Ley Nº 10952.",
+ "tema": "Ratificando la donación del Superior Gobierno de la Provincia de Córdoba, con fecha 14 de abril de 1947, a favor de la “Población fronteriza del Saladillo de Ruisdias”, rectificando la identificación donataria, estableciendo como beneficiaria a la Comuna del Saladillo, siendo su objeto regularizar la situación dominial de los inmuebles comprendidos en ella, derogando la Ley Nº 10952.",
+ "titulo": "Ratificación de la donación del Superior Gobierno de la Provincia de Córdoba",
+ "autores": [
+  "Rinaldi, Julieta",
+  "Carignano, Carlos Atilio"
+ ],
+ "comisiones": [
+  "Asuntos Municipales y Comunales",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2026-11-18",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-09"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-11-18",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-11-18",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  },
+  {
+   "fecha": "2026-11-18",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 20 del Período 148"
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 20 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-11-18"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (12/9/2026)",
+   "url": null
+  }
+ ],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48831%2FL%2F26",
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
+}

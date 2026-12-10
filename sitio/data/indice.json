@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T01:51:49.335260-03:00",
+ "generado": "2026-12-09T21:53:47.755897-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -410,7 +410,36 @@
     "48630/L/26",
     "48777/D/26",
     "48780/R/26",
-    "48829/L/26"
+    "48829/L/26",
+    "48846/L/26",
+    "48868/L/26",
+    "48892/D/26",
+    "48893/D/26",
+    "48894/L/26",
+    "48895/L/26",
+    "48903/R/26",
+    "48904/R/26",
+    "48905/R/26",
+    "48906/R/26",
+    "48918/R/26",
+    "48920/R/26",
+    "48921/R/26",
+    "48922/R/26",
+    "48923/R/26",
+    "48925/R/26",
+    "48926/L/26",
+    "48927/R/26",
+    "48958/L/26",
+    "48959/L/26",
+    "48960/L/26",
+    "48961/L/26",
+    "48962/L/26",
+    "48963/L/26",
+    "48987/L/26",
+    "49014/L/26",
+    "49024/L/26",
+    "49026/L/26",
+    "49044/D/26"
    ]
   },
   {
@@ -775,7 +804,14 @@
     "48652/D/26",
     "48670/L/26",
     "48673/D/26",
-    "48691/D/26"
+    "48691/D/26",
+    "48867/L/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48987/L/26",
+    "49024/L/26",
+    "49044/D/26"
    ]
   },
   {
@@ -1431,7 +1467,16 @@
     "48696/R/26",
     "48788/D/26",
     "48829/L/26",
-    "48834/D/26"
+    "48834/D/26",
+    "48873/L/26",
+    "48877/R/26",
+    "49014/L/26",
+    "49020/D/26",
+    "49021/D/26",
+    "49022/D/26",
+    "49023/D/26",
+    "49024/L/26",
+    "49044/D/26"
    ]
   },
   {
@@ -1700,7 +1745,13 @@
     "48386/D/26",
     "48457/D/26",
     "48517/D/26",
-    "48634/D/26"
+    "48634/D/26",
+    "48873/L/26",
+    "48887/R/26",
+    "48888/R/26",
+    "48987/L/26",
+    "49063/L/26",
+    "49066/D/26"
    ]
   },
   {
@@ -2176,8 +2227,18 @@
     "48670/L/26",
     "48689/D/26",
     "48829/L/26",
+    "48831/L/26",
     "48833/D/26",
-    "48834/D/26"
+    "48834/D/26",
+    "48867/L/26",
+    "48877/R/26",
+    "48887/R/26",
+    "48888/R/26",
+    "48974/D/26",
+    "48975/D/26",
+    "48987/L/26",
+    "49009/D/26",
+    "49044/D/26"
    ]
   },
   {
@@ -3282,7 +3343,38 @@
     "48731/R/26",
     "48777/D/26",
     "48818/D/26",
-    "48829/L/26"
+    "48829/L/26",
+    "48847/N/26",
+    "48854/L/26",
+    "48855/N/26",
+    "48856/D/26",
+    "48857/R/26",
+    "48858/R/26",
+    "48859/R/26",
+    "48860/R/26",
+    "48861/R/26",
+    "48862/R/26",
+    "48863/R/26",
+    "48864/R/26",
+    "48865/R/26",
+    "48866/L/26",
+    "48867/L/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48896/R/26",
+    "48897/R/26",
+    "48898/R/26",
+    "48987/L/26",
+    "49001/D/26",
+    "49009/D/26",
+    "49014/L/26",
+    "49024/L/26",
+    "49026/L/26",
+    "49043/D/26",
+    "49044/D/26",
+    "49045/R/26",
+    "49046/R/26"
    ]
   },
   {
@@ -3974,7 +4066,18 @@
     "48719/L/26",
     "48738/D/26",
     "48829/L/26",
-    "48834/D/26"
+    "48834/D/26",
+    "48877/R/26",
+    "48945/D/26",
+    "48946/D/26",
+    "48951/R/26",
+    "48952/R/26",
+    "48953/R/26",
+    "48987/L/26",
+    "49014/L/26",
+    "49016/L/26",
+    "49024/L/26",
+    "49044/D/26"
    ]
   },
   {
@@ -4300,7 +4403,13 @@
     "48517/D/26",
     "48559/D/26",
     "48677/D/26",
-    "48689/D/26"
+    "48689/D/26",
+    "48841/D/26",
+    "48877/R/26",
+    "48987/L/26",
+    "49024/L/26",
+    "49044/D/26",
+    "49060/D/26"
    ]
   },
   {
@@ -4541,7 +4650,9 @@
     "48129/D/26",
     "48203/D/26",
     "48208/L/26",
-    "48517/D/26"
+    "48517/D/26",
+    "49014/L/26",
+    "49024/L/26"
    ]
   },
   {
@@ -5200,7 +5311,11 @@
     "48670/L/26",
     "48705/R/26",
     "48706/R/26",
-    "48707/R/26"
+    "48707/R/26",
+    "48843/R/26",
+    "48844/D/26",
+    "48872/D/26",
+    "48990/R/26"
    ]
   },
   {
@@ -5649,7 +5764,12 @@
     "48649/L/26",
     "48670/L/26",
     "48689/D/26",
-    "48754/D/26"
+    "48754/D/26",
+    "48837/R/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48987/L/26"
    ]
   },
   {
@@ -6042,7 +6162,13 @@
     "48661/D/26",
     "48670/L/26",
     "48770/R/26",
-    "48829/L/26"
+    "48829/L/26",
+    "48870/D/26",
+    "48871/R/26",
+    "48935/D/26",
+    "48936/L/26",
+    "48979/D/26",
+    "48980/D/26"
    ]
   },
   {
@@ -6429,7 +6555,16 @@
     "48689/D/26",
     "48696/R/26",
     "48776/L/26",
-    "48829/L/26"
+    "48829/L/26",
+    "48867/L/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48986/D/26",
+    "48987/L/26",
+    "49012/L/26",
+    "49024/L/26",
+    "49044/D/26"
    ]
   },
   {
@@ -6948,7 +7083,14 @@
     "48764/D/26",
     "48779/D/26",
     "48829/L/26",
-    "48834/D/26"
+    "48834/D/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48987/L/26",
+    "49014/L/26",
+    "49024/L/26",
+    "49044/D/26"
    ]
   },
   {
@@ -7539,7 +7681,20 @@
     "48689/D/26",
     "48782/D/26",
     "48826/D/26",
-    "48829/L/26"
+    "48829/L/26",
+    "48866/L/26",
+    "48867/L/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48884/N/26",
+    "48987/L/26",
+    "49010/D/26",
+    "49014/L/26",
+    "49024/L/26",
+    "49033/D/26",
+    "49044/D/26",
+    "49065/D/26"
    ]
   },
   {
@@ -8106,7 +8261,15 @@
     "48708/N/26",
     "48718/D/26",
     "48753/D/26",
-    "48838/D/26"
+    "48838/D/26",
+    "48866/L/26",
+    "48867/L/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48987/L/26",
+    "49000/N/26",
+    "49044/D/26"
    ]
   },
   {
@@ -9128,7 +9291,19 @@
     "48710/N/26",
     "48743/D/26",
     "48829/L/26",
-    "48834/D/26"
+    "48834/D/26",
+    "48868/L/26",
+    "48869/L/26",
+    "48877/R/26",
+    "48886/N/26",
+    "48984/N/26",
+    "48987/L/26",
+    "48998/D/26",
+    "49014/L/26",
+    "49024/L/26",
+    "49042/D/26",
+    "49044/D/26",
+    "49048/D/26"
    ]
   },
   {
@@ -9676,7 +9851,11 @@
     "48740/D/26",
     "48747/D/26",
     "48750/D/26",
-    "48836/D/26"
+    "48836/D/26",
+    "48875/D/26",
+    "48934/D/26",
+    "49027/D/26",
+    "49052/D/26"
    ]
   }
  ],
@@ -30508,17 +30687,17 @@
    "n_autores": 11,
    "principal": "briner",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2024-08-21",
     "ultimo_movimiento": {
-     "fecha": "2026-08-26",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-08-26",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
    }
   },
   "40069/R/24": {
@@ -66407,17 +66586,17 @@
    "n_autores": 3,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2025-08-20",
     "ultimo_movimiento": {
-     "fecha": "2026-08-26",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-08-26",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
    }
   },
   "43579/R/25": {
@@ -112049,17 +112228,17 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-09-22",
     "ultimo_movimiento": {
-     "fecha": "2026-09-22",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-09-22",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
    },
    "origen": "ejecutivo"
   },
@@ -118600,17 +118779,17 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-11-18",
     "ultimo_movimiento": {
-     "fecha": "2026-11-18",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-11-18",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
    },
    "origen": "ejecutivo"
   },
@@ -119419,13 +119598,13 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
+    "etapa": 3,
+    "etapa_nombre": "Con dictamen de comisión",
     "resultado": null,
     "sobre_tablas": false,
     "ingreso": "2026-11-18",
     "ultimo_movimiento": {
-     "fecha": "2026-11-18",
+     "fecha": "2026-12-09",
      "texto": "Pasó a estudio en comisión"
     },
     "caduca_el": "2027-11-18",
@@ -119446,13 +119625,13 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
+    "etapa": 3,
+    "etapa_nombre": "Con dictamen de comisión",
     "resultado": null,
     "sobre_tablas": false,
     "ingreso": "2026-11-18",
     "ultimo_movimiento": {
-     "fecha": "2026-11-18",
+     "fecha": "2026-12-09",
      "texto": "Pasó a estudio en comisión"
     },
     "caduca_el": "2027-11-18",
@@ -119473,13 +119652,13 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
+    "etapa": 3,
+    "etapa_nombre": "Con dictamen de comisión",
     "resultado": null,
     "sobre_tablas": false,
     "ingreso": "2026-11-18",
     "ultimo_movimiento": {
-     "fecha": "2026-11-18",
+     "fecha": "2026-12-09",
      "texto": "Pasó a estudio en comisión"
     },
     "caduca_el": "2027-11-18",
@@ -119916,6 +120095,33 @@
     "fecha_resultado": null
    }
   },
+  "48831/L/26": {
+   "tipo": "ley",
+   "titulo": "Ratificación de la donación del Superior Gobierno de la Provincia de Córdoba",
+   "desc": "Ratificando la donación del Superior Gobierno de la Provincia de Córdoba, con fecha 14 de abril de 1947, a favor de la “Población fronteriza del Saladillo de Ruisdias”, rectificando la identificación donataria, estableciendo como beneficiaria a la Comuna del Saladillo, siendo su objeto regularizar la situación dominial de los inmuebles comprendidos en ella, derogando la Ley Nº 10952.",
+   "autores_bloque": [
+    "carignano"
+   ],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General"
+   ],
+   "n_autores": 2,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-11-18",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
   "48833/D/26": {
    "tipo": "declaracion",
    "titulo": "Beneplácito por la ExpoSET 2026 - Noche de la Técnica",
@@ -119998,6 +120204,33 @@
     "fecha_resultado": "2026-11-18"
    }
   },
+  "48837/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el funcionamiento del Programa \"Familias para Familias\"",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos al funcionamiento del Programa \"Familias para Familias\".",
+   "autores_bloque": [
+    "jaimes"
+   ],
+   "comisiones": [
+    "Salud",
+    "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia"
+   ],
+   "n_autores": 4,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
   "48838/D/26": {
    "tipo": "declaracion",
    "titulo": "Beneplácito por el 125º aniversario de la ciudad de Huinca Renancó",
@@ -120022,6 +120255,84 @@
     },
     "caduca_el": null,
     "fecha_resultado": "2026-11-18"
+   }
+  },
+  "48841/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el centenario del Hogar y Capilla San José",
+   "desc": "Expresando beneplácito por el centenario del Hogar y Capilla San José, de la ciudad de Río Cuarto, celebrado el día 5 de diciembre.",
+   "autores_bloque": [
+    "grich"
+   ],
+   "comisiones": [
+    "Adicciones y Culto"
+   ],
+   "n_autores": 1,
+   "principal": "grich",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48843/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la provisión de agua potable en el departamento Minas",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre diversos aspectos referidos a la provisión de agua potable en el departamento Minas.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48844/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Preocupación por la grave situación que atraviesan los habitantes del paraje El Crespín",
+   "desc": "Expresando preocupación por la grave situación que atraviesan los habitantes del paraje El Crespín, Dpto. Minas, como consecuencia de la falta de provisión de agua potable, solicitando al Gobierno provincial se disponga garantizar su abastecimiento.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
    }
   },
   "48845/L/26": {
@@ -120049,6 +120360,3025 @@
     "fecha_resultado": null
    },
    "origen": "ejecutivo"
+  },
+  "48846/L/26": {
+   "tipo": "ley",
+   "titulo": "Incorporación de manera progresiva y transversal en el sistema educativo de la provincia",
+   "desc": "Estableciendo la incorporación de manera progresiva y transversal en el sistema educativo de la provincia, contenidos y prácticas pedagógicas orientadas a promover la compasión, el respeto, el cuidado responsable, el trato digno y la protección de los derechos de los animales.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Educación",
+    "Ambiente y Recursos Renovables",
+    "Legislación General"
+   ],
+   "n_autores": 2,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48847/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de rehabilitación",
+   "desc": "Solicitando la rehabilitación, en virtud de lo establecido por el art. 111 del R.I., del proyecto Nº 40736/L/24.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Se archivó"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48854/L/26": {
+   "tipo": "ley",
+   "titulo": "Uso de pictogramas, en espacios públicos y edificios dependientes del Estado",
+   "desc": "Estableciendo el uso de pictogramas, en espacios públicos y edificios dependientes del Estado, a fin de facilitar la accesibilidad de información de personas con discapacidad que manifiestan dificultades en la comunicación y el lenguaje verbal.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Promoción de Derechos de Personas con Discapacidad",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48855/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de rehabilitación del expediente 44023/L/25",
+   "desc": "Solicitando la rehabilitación (Art. 111 R.I.) del expediente 44023/L/25.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Se archivó"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48856/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento al arquitecto Juan Ignacio San Martín",
+   "desc": "Reconociendo al arquitecto Juan Ignacio San Martín, por su labor en investigación, preservación y difusión del patrimonio histórico, industrial y tecnológico de Córdoba y del país.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48857/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la Subasta Electrónica Nº 2026/000009, de fecha 25 de septiembre de 2026",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre la Subasta Electrónica Nº 2026/000009, de fecha 25 de septiembre de 2026, destinada a la adquisición de notebooks para la innovación y modernización de la gestión tributaria de municipios y comunas.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48858/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la Subasta Electrónica Nº 2026/000010, de fecha 25 de septiembre de 2026",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre la Subasta Electrónica Nº 2026/000010, de fecha 25 de septiembre de 2026, destinada a la contratación de servicios integrales de sonido para desfiles de gran escala en Córdoba.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48859/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el Expediente Electrónico Nº 0045-027848/2026",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre el Expediente Electrónico Nº 0045-027848/2026, correspondiente a la Licitación Pública con soporte digital y doble apertura para la obra \"Pavimentación R.P. U-312 (calle B. López), tramo Av. Juan B. Justo – Av. Rancagua, Departamento Capital\".",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48860/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el expediente administrativo correspondiente a la Subasta Electrónica Nº…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre el expediente administrativo correspondiente a la Subasta Electrónica Nº 2026/000040, de fecha 25 de septiembre de 2026, para el \"Servicio de limpieza y gestión de floraciones algales y residuos en el Lago San Roque\".",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Ambiente y Recursos Renovables"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48861/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la Subasta Electrónica Inversa correspondiente a la Solicitud de Cotización Nº…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre la Subasta Electrónica Inversa correspondiente a la Solicitud de Cotización Nº 2026/000004 (Expediente Nº 0002-091601/2026), para la contratación del servicio de fabricación e instalación de equipamiento de seguridad especial, bajo la modalidad llave en mano, para la flota del GEOT.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Seguridad"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48862/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la contratación del Servicio de Cerrajería para los Programas de Protección a la…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre la contratación del Servicio de Cerrajería para los Programas de Protección a la Víctima de Violencia, solicitud de Cotización N.º 2026/000063, Expediente N.º 0755-009088/2026.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Desarrollo Social"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48863/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la Subasta Electrónica Inversa correspondiente a la Solicitud de Cotización Nº…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre la Subasta Electrónica Inversa correspondiente a la Solicitud de Cotización Nº 2026/000072 (Expediente Nº 0919-071455/2026), para la adquisición de pinturas e insumos destinados a tareas en establecimientos educativos en el marco del Programa Impulsar Oficio.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Desarrollo Social"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48864/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la obra “Sistematización de Travesía Urbana Salsipuedes”",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos relacionados con la obra “Sistematización de Travesía Urbana Salsipuedes”, correspondiente al expediente Nº 0045-027889/2026.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48865/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la seguridad eléctrica en espacios cubiertos y al aire libre provinciales que sean…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos relacionados con la seguridad eléctrica en espacios cubiertos y al aire libre provinciales que sean de acceso público.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48866/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley Nº 7706",
+   "desc": "Modificando la Ley Nº 7706, Ejercicio de la Podología, derogando y suprimiendo artículos, eliminando el Consejo Deontológico.",
+   "autores_bloque": [
+    "contrera",
+    "nigro",
+    "saliba"
+   ],
+   "comisiones": [
+    "Salud",
+    "Legislación del Trabajo, Previsión y Seguridad Social",
+    "Legislación General"
+   ],
+   "n_autores": 3,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48867/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley Nº 9571",
+   "desc": "Modificando la Ley Nº 9571, Código Electoral, en lo referido al derecho al sufragio de personas con discapacidad.",
+   "autores_bloque": [
+    "bottasso",
+    "carignano",
+    "contrera",
+    "molina",
+    "nigro",
+    "saliba"
+   ],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Promoción de Derechos de Personas con Discapacidad",
+    "Legislación General"
+   ],
+   "n_autores": 6,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48868/L/26": {
+   "tipo": "ley",
+   "titulo": "Declaración de de utilidad pública y sujetos a expropiación los inmuebles ubicados en la zona Este de la…",
+   "desc": "Declarando de utilidad pública y sujetos a expropiación los inmuebles ubicados en la zona Este de la ciudad de Córdoba, que delimitan con los barrios Los Pinos, Yofre Sur y Yofre I, destinados a la construcción de Reserva Natural Parque del Este.",
+   "autores_bloque": [
+    "austin",
+    "bottasso",
+    "contrera",
+    "jaimes",
+    "molina",
+    "nicolas",
+    "nigro",
+    "saliba",
+    "szpanin"
+   ],
+   "comisiones": [
+    "Ambiente y Recursos Renovables",
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 9,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48869/L/26": {
+   "tipo": "ley",
+   "titulo": "Régimen especial para los sectores turísticos y gastronómicos contemplados en la Ley Nº 10881, de reducción…",
+   "desc": "Disponiendo un régimen especial para los sectores turísticos y gastronómicos contemplados en la Ley Nº 10881, de reducción del 50% en los consumos de los servicios de energía y agua, y en la contribución de los Ingresos Brutos durante los meses de temporada turística baja.",
+   "autores_bloque": [
+    "bottasso",
+    "contrera",
+    "jaimes",
+    "molina",
+    "nicolas",
+    "nigro",
+    "saliba",
+    "szpanin"
+   ],
+   "comisiones": [
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 8,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48870/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el acto conmemorativo por el 166º aniversario de la Policía de la Provincia de Córdoba",
+   "desc": "Expresando beneplácito por el acto conmemorativo por el 166º aniversario de la Policía de la Provincia de Córdoba, desarrollado el día 26 de noviembre en la Unidad Regional Departamental Cruz del Eje.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Seguridad"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48871/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido al Poder Ejecutivo: disponer el restablecimiento del sistema de bombeo de agua en la localidad de…",
+   "desc": "Instando al Poder Ejecutivo a disponer el restablecimiento del sistema de bombeo de agua en la localidad de Canteras Quilpo, Dpto. Cruz del Eje, evaluando una nueva perforación para consumo domiciliario y reforzando el abastecimiento de agua potable a las familias afectadas.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48872/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Pedido al Poder Ejecutivo Provincial que declare zona de desastre a las ciudades de General Cabrera y General…",
+   "desc": "Solicitando al Poder Ejecutivo Provincial que declare zona de desastre a las ciudades de General Cabrera y General Deheza del departamento Juárez Celman, disponiendo asistencia económica para los afectados por el temporal.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Desarrollo Social"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48873/L/26": {
+   "tipo": "ley",
+   "titulo": "Marco Integral de Protección de Menores de Edad en Línea",
+   "desc": "Estableciendo el Marco Integral de Protección de Menores de Edad en Línea, referido a entornos digitales, promoviendo el uso seguro, responsable y consciente de las tecnologías de la información y la comunicación (TIC), modificando la Ley Nº 10326, Código de Convivencia Ciudadana.",
+   "autores_bloque": [
+    "bria",
+    "briner"
+   ],
+   "comisiones": [
+    "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia",
+    "Legislación General",
+    "Tecnología, Innovación y Economía del Conocimiento"
+   ],
+   "n_autores": 7,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48875/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el proyecto educativo institucional “Aulas con Memoria: Malvinas vive en nosotros”",
+   "desc": "Expresando beneplácito por el proyecto educativo institucional “Aulas con Memoria: Malvinas vive en nosotros”, desarrollado por el IPET Nº 62 - Álvarez Condarco de la ciudad de Río Segundo.",
+   "autores_bloque": [
+    "valiente"
+   ],
+   "comisiones": [
+    "Educación"
+   ],
+   "n_autores": 1,
+   "principal": "valiente",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48877/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la participación e inclusión laboral de personas con discapacidad en los programas…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre la participación e inclusión laboral de personas con discapacidad en los programas provinciales de empleo durante los años 2025 y 2026.",
+   "autores_bloque": [
+    "bottasso",
+    "bria",
+    "carignano",
+    "contrera",
+    "ferrero",
+    "grich",
+    "jaimes",
+    "molina",
+    "nicolas",
+    "nigro",
+    "saliba",
+    "szpanin"
+   ],
+   "comisiones": [
+    "Promoción de Derechos de Personas con Discapacidad"
+   ],
+   "n_autores": 12,
+   "principal": "carignano",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48878/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Bialet Massé, departamento Punilla",
+   "desc": "Modificando el radio municipal de la localidad de Bialet Massé, departamento Punilla.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48879/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio comunal de la localidad de La Serranita, departamento Santa María",
+   "desc": "Modificando el radio comunal de la localidad de La Serranita, departamento Santa María.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48880/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Luca, departamento General San Martín",
+   "desc": "Modificando el radio municipal de la localidad de Luca, departamento General San Martín.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48881/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Santa Catalina, departamento Río Cuarto",
+   "desc": "Modificando el radio municipal de la localidad de Santa Catalina, departamento Río Cuarto.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48882/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de San Antonio de Arredondo",
+   "desc": "Modificando el radio municipal de la localidad de San Antonio de Arredondo, departamento Punilla.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48883/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación del radio municipal de la localidad de Reducción, departamento Juárez Celman",
+   "desc": "Modificando el radio municipal de la localidad de Reducción, departamento Juárez Celman.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48884/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de rehabilitación del proyecto 43534/L/25",
+   "desc": "Solicitando la rehabilitación (Art. 111 R.I.) del proyecto 43534/L/25.",
+   "autores_bloque": [
+    "nigro"
+   ],
+   "comisiones": [],
+   "n_autores": 1,
+   "principal": "nigro",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Se archivó"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48886/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de licencia en su cargo desde el día 22 de diciembre de 2026 hasta el 23 de enero de 2027",
+   "desc": "Solicitando licencia en su cargo desde el día 22 de diciembre de 2026 hasta el 23 de enero de 2027, conforme al art. 15 del R.I..",
+   "autores_bloque": [
+    "szpanin"
+   ],
+   "comisiones": [],
+   "n_autores": 1,
+   "principal": "szpanin",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48887/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Proyecto de Resolución",
+   "desc": "Proyecto de Resolución, iniciado por los Legisladores Agüero, Carignano, Grosso y Briner, Solicitando al Poder Ejecutivo informe (Art. 102 C.P.) sobre diversos aspectos relacionados al Servicio de Mantenimiento e Infraestructura del Hospital Córdoba.",
+   "autores_bloque": [
+    "briner",
+    "carignano"
+   ],
+   "comisiones": [
+    "Salud"
+   ],
+   "n_autores": 4,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48888/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el supuesto incidente ocurrido",
+   "desc": "Solicitando al Poder Ejecutivo informe (Art. 102 C.P.) sobre aspectos relacionados al supuesto incidente ocurrido, en el mes de mayo, con el resonador del Hospital Córdoba.",
+   "autores_bloque": [
+    "briner",
+    "carignano"
+   ],
+   "comisiones": [
+    "Salud"
+   ],
+   "n_autores": 4,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48892/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Preocupación por los hechos denunciados por Santiago Pinsiroli, ex titular del Ente Municipal Córdoba Obras y…",
+   "desc": "Expresando preocupación por los hechos denunciados por Santiago Pinsiroli, ex titular del Ente Municipal Córdoba Obras y Servicios, relacionados a presuntas irregularidades administrativas.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Asuntos Municipales y Comunales"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48893/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Preocupación frente al episodio de agresión, violencia física y discriminación por orientación sexual",
+   "desc": "Expresando preocupación frente al episodio de agresión, violencia física y discriminación por orientación sexual, ocurrido el día 22 de noviembre en la localidad de Despeñaderos, Dpto. Santa María.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Género y Diversidad"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48894/L/26": {
+   "tipo": "ley",
+   "titulo": "Programa Provincial Integral de Atención Educativa para Estudiantes con Altas Capacidades",
+   "desc": "Creando el Programa Provincial Integral de Atención Educativa para Estudiantes con Altas Capacidades, con el objeto de garantizar el derecho a una educación equitativa, inclusiva y de calidad para niñas, niños y adolescentes con Altas Capacidades en la provincia.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Educación",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48895/L/26": {
+   "tipo": "ley",
+   "titulo": "Mecanismo Local para la Prevención de la Tortura y Otros Tratos y Penas Crueles",
+   "desc": "Creando el Mecanismo Local para la Prevención de la Tortura y Otros Tratos y Penas Crueles, Inhumanos o Degradantes de la provincia de Córdoba, en cumplimiento del mandato emergente de la Ley Nacional Nº 26827.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Derechos Humanos",
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48896/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el expediente administrativo Nº 0927-002774/2026",
+   "desc": "Solicitando al Poder Ejecutivo informe (Art. 102 C.P.) sobre el expediente administrativo Nº 0927-002774/2026, para la adquisición de 24 vehículos utilitarios destinados a la Secretaría de Niñez, Adolescencia y Familia.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Salud"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48897/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la obra de construcción del edificio del IPEM Nº 345 - Maestro Hugo Barrera",
+   "desc": "Solicitando al Poder Ejecutivo informe (Art. 102 C.P.) sobre diversos aspectos relacionados a la obra de construcción del edificio del IPEM Nº 345 - Maestro Hugo Barrera-, de la ciudad de Alta Gracia, Dpto. Santa María.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Educación"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48898/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la construcción del nuevo edificio para la escuela primaria “José Hernández”",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos relacionados con la construcción del nuevo edificio para la escuela primaria “José Hernández”, de la localidad de Villa del Prado, Dpto. Santa María.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Educación"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48903/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre las resoluciones dictadas por el Directorio de la Administración Provincial del…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre diversos aspectos referidos a las resoluciones dictadas por el Directorio de la Administración Provincial del Seguro de Salud (APROSS) referidas a la modificación de aportes de afiliados, Fondo de Enfermedades Catastróficas y coseguros.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Salud"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48904/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el convenio suscripto con el Gobierno de la Nación",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre diversos aspectos referidos al convenio suscripto con el Gobierno de la Nación en el marco del Decreto Nacional Nº 584/2026.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48905/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la normativa reglamentaria vigente del régimen disciplinario de las fuerzas de…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre diversos aspectos referidos a la normativa reglamentaria vigente del régimen disciplinario de las fuerzas de seguridad provinciales.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Seguridad"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48906/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la obra \"Sistematización y readecuación del cauce del río Anisacate, tramo Puente…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos a la obra \"Sistematización y readecuación del cauce del río Anisacate, tramo Puente Ruta Provincial Nº 5 - Puente Ruta Nº 36, Dpto. Santa María\".",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48918/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la supuesta ocupación irregular de un inmueble colindante al barrio Nuestro Hogar III",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre diversos aspectos referidos a la supuesta ocupación irregular de un inmueble colindante al barrio Nuestro Hogar III, de la ciudad de Córdoba.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Seguridad"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48920/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el operativo de pagos desplegado desde el día 23 de octubre del 2026, que incluyó la…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos al operativo de pagos desplegado desde el día 23 de octubre del 2026, que incluyó la entrega de subsidios y créditos blandos a miles de beneficiarios en distintos puntos del territorio provincial.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Desarrollo Social"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48921/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre los hechos de hostigamiento, persecución, amenazas y agresiones denunciados por…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre los hechos de hostigamiento, persecución, amenazas y agresiones denunciados por familiares de Ezequiel Castro, ocurridos en el año 2022 en la ciudad de Córdoba.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Seguridad",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48922/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre las partidas coparticipables transferidas a los municipios y comunas en el primer…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos a las partidas coparticipables transferidas a los municipios y comunas en el primer cuatrimestre del año 2026.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48923/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre aspectos referidos la prestación de servicios de transporte interurbano de pasajeros…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos la prestación de servicios de transporte interurbano de pasajeros del corredor Sierras Chicas.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Transporte y Comunicaciones"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48925/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el plan integral de adecuación, egreso y traslado de personas internadas en…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre el plan integral de adecuación, egreso y traslado de personas internadas en hospitales psiquiátricos provinciales.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Salud"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48926/L/26": {
+   "tipo": "ley",
+   "titulo": "25 de junio de cada año como Día Provincial de las Altas Capacidades (AACC)",
+   "desc": "Instituyendo el 25 de junio de cada año como Día Provincial de las Altas Capacidades (AACC).",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Educación",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48927/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el estado actual, riesgos ambientales y plan de remediación del ex Complejo Minero…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre diversos aspectos referidos al estado actual, riesgos ambientales y plan de remediación del ex Complejo Minero Fabril Los Gigantes.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Ambiente y Recursos Renovables"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48934/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por la restauración y puesta en valor de la histórica imagen de Nuestra Señora del Carmen",
+   "desc": "Expresando beneplácito por la restauración y puesta en valor de la histórica imagen de Nuestra Señora del Carmen, obra religiosa del Siglo XIX, así como del retablo de la capilla ubicada en la localidad de Capilla del Carmen, Dpto. Río Segundo.",
+   "autores_bloque": [
+    "valiente"
+   ],
+   "comisiones": [
+    "Adicciones y Culto"
+   ],
+   "n_autores": 1,
+   "principal": "valiente",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48935/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Adhesión al acto protocolar de imposición del nombre Antonio Velardez a la sala de la biblioteca de la…",
+   "desc": "Adhiriendo al acto protocolar de imposición del nombre Antonio Velardez a la sala de la biblioteca de la escuela Joaquín Víctor González de la ciudad de Cruz del Eje, a desarrollarse el día 3 de diciembre.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Educación"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48936/L/26": {
+   "tipo": "ley",
+   "titulo": "Declaración de “Monumento Histórico Provincial” e incorporando al Patrimonio Cultural de la provincia a la…",
+   "desc": "Declarando “Monumento Histórico Provincial” e incorporando al Patrimonio Cultural de la provincia a la Capilla “Nuestra Señora del Rosario del Milagro”, sita en el paraje Characato, Dpto. Cruz del Eje.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Cultura",
+    "Turismo"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48945/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento al Centro Barrial Madre de la Ternura y Hogar de Cristo Don Bosco",
+   "desc": "Reconociendo al Centro Barrial Madre de la Ternura y Hogar de Cristo Don Bosco, perteneciente a la Parroquia San José del barrio Alto Alberdi de la ciudad de Córdoba, por su labor para con los jóvenes en situación de consumo problemático y vulnerabilidad social.",
+   "autores_bloque": [
+    "ferrero"
+   ],
+   "comisiones": [
+    "Adicciones y Culto"
+   ],
+   "n_autores": 1,
+   "principal": "ferrero",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48946/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento al padre Nicolás Gilardi",
+   "desc": "Reconociendo al padre Nicolás Gilardi, a Luca Mateo Weht y a Francisco Pucheta por la organización y conducción de \"La Vigilia Joven\", desarrollada el día 9 de noviembre en el predio de FAdeA, en la ciudad de Córdoba, como actividad preparatoria de la misa celebrada por el Papa León XIV.",
+   "autores_bloque": [
+    "ferrero"
+   ],
+   "comisiones": [
+    "Adicciones y Culto"
+   ],
+   "n_autores": 1,
+   "principal": "ferrero",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48951/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la licitación referente a la contratación del Servicio de Seguridad Privada en el…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre la licitación referente a la contratación del Servicio de Seguridad Privada en el Loteo de barrio Zepa C de la ciudad de Córdoba, publicado en el Boletín Oficial Nº 230 del 26 de noviembre.",
+   "autores_bloque": [
+    "ferrero"
+   ],
+   "comisiones": [
+    "Desarrollo Social",
+    "Seguridad"
+   ],
+   "n_autores": 1,
+   "principal": "ferrero",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48952/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre los recursos humanos, caninos y tecnológicos destinados al control del narcotráfico…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos a los recursos humanos, caninos y tecnológicos destinados al control del narcotráfico en la provincia.",
+   "autores_bloque": [
+    "ferrero"
+   ],
+   "comisiones": [
+    "Seguridad"
+   ],
+   "n_autores": 1,
+   "principal": "ferrero",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48953/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la denuncia referida al pago de hora extras en forma irregular en el Ente Córdoba…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos a la denuncia referida al pago de hora extras en forma irregular en el Ente Córdoba Obras y Servicios (COyS).",
+   "autores_bloque": [
+    "ferrero"
+   ],
+   "comisiones": [
+    "Legislación General",
+    "Economía Social, Cooperativas y Mutuales"
+   ],
+   "n_autores": 1,
+   "principal": "ferrero",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48958/L/26": {
+   "tipo": "ley",
+   "titulo": "Derogación del Capítulo II - Fuero Penal Económico y Anticorrupción",
+   "desc": "Derogando el Capítulo II - Fuero Penal Económico y Anticorrupción-, Título III de la Ley Nº 8835, la Ley Nº 9122 y su modificatoria Ley Nº 9181; manteniendo la derogación de artículos de la Ley Nº 8180, y sustituyendo el artículo 2º de la Ley Nº 9182.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48959/L/26": {
+   "tipo": "ley",
+   "titulo": "Obligatoriedad de brindar capacitación en hospitales, clínicas y maternidades públicas previa al alta…",
+   "desc": "Estableciendo la obligatoriedad de brindar capacitación en hospitales, clínicas y maternidades públicas previa al alta postparto, de técnicas básicas de reanimación cardiopulmonar (RCP) y pautas de prevención de muerte súbita en lactantes.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Salud",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48960/L/26": {
+   "tipo": "ley",
+   "titulo": "Promoción del acceso igualitario de género en el Poder Judicial y en el Consejo de la Magistratura de la…",
+   "desc": "Promoviendo el acceso igualitario de género en el Poder Judicial y en el Consejo de la Magistratura de la Provincia de Córdoba, modificando las leyes Nº 8435, Orgánica del Poder Judicial; Nº 8802, Consejo de la Magistratura; Nº 7826, Orgánica del Ministerio Público Fiscal y Nº 10915, Ministerio Público de la Defensa.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48961/L/26": {
+   "tipo": "ley",
+   "titulo": "Derechos a la salud, promoviendo la alimentación saludable",
+   "desc": "Estableciendo derechos a la salud, promoviendo la alimentación saludable, la prevención de la malnutrición y de enfermedades crónicas no transmisibles.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Salud",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48962/L/26": {
+   "tipo": "ley",
+   "titulo": "Garantía de derechos de acceso a la información ambiental, participación pública en los procesos de toma de…",
+   "desc": "Garantizando derechos de acceso a la información ambiental, participación pública en los procesos de toma de decisiones ambientales y acceso a la justicia en asuntos ambientales, en el marco del Acuerdo de Escazú -aprobado por Ley Nacional Nº 27566 y demás normas concordantes.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Ambiente y Recursos Renovables",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48963/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley Nº 8435",
+   "desc": "Modificando la Ley Nº 8435, Orgánica del Poder Judicial, respecto de nombramientos miembros del Tribunal Superior de Justicia, Vocales de Cámara y Jueces, una vez que cumplan la edad de setenta y cinco (75) años.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48965/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Los Reartes",
+   "desc": "Reconociendo como Municipio a la actual comuna de Los Reartes, Dpto. Calamuchita, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48966/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Potrero de Garay",
+   "desc": "Reconociendo como Municipio a la actual comuna de Potrero de Garay, Dpto. Santa María , facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48967/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de San Roque",
+   "desc": "Reconociendo como Municipio a la actual comuna de San Roque, Dpto. Punilla, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48968/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Falda del Carmen",
+   "desc": "Reconociendo como Municipio a la actual comuna de Falda del Carmen, Dpto. Santa María, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48969/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Mayu Sumaj",
+   "desc": "Reconociendo como Municipio a la actual comuna de Mayu Sumaj, Dpto. Punilla, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48970/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Villa del Prado",
+   "desc": "Reconociendo como Municipio a la actual comuna de Villa del Prado, Dpto. Santa María, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48971/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Estancia Vieja",
+   "desc": "Reconociendo como Municipio a la actual comuna de Estancia Vieja, Dpto. Punilla, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48972/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Villa Parque Siquiman",
+   "desc": "Reconociendo como Municipio a la actual comuna de Villa Parque Siquiman, Dpto. Punilla, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48973/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Villa Ciudad Parque Los Reartes",
+   "desc": "Reconociendo como Municipio a la actual comuna de Villa Ciudad Parque Los Reartes, Dpto. Calamuchita, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Comunidades Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48974/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento a la trayectoria artística, social y productiva de “Los Pickles Abracadabra”",
+   "desc": "Reconociendo a la trayectoria artística, social y productiva de “Los Pickles Abracadabra”, en el marco de su 15º aniversario de compromiso cultural con la promoción de la salud mental, la inclusión social y laboral.",
+   "autores_bloque": [
+    "carignano"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "carignano",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48975/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento al músico, compositor y docente cordobés Enrico Barbizi",
+   "desc": "Reconociendo al músico, compositor y docente cordobés Enrico Barbizi, por sus más de 30 años de trayectoria y valioso aporte a la cultura e inclusión de personas con discapacidad.",
+   "autores_bloque": [
+    "carignano"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "carignano",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48979/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento a la actividad olivícola de la ciudad de Cruz del Eje como actividad de interés cultural y…",
+   "desc": "Reconociendo la actividad olivícola de la ciudad de Cruz del Eje como actividad de interés cultural y económico local.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Promoción y Desarrollo de las Economías Regionales"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48980/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento a la actividad de pesca deportiva y recreativa de pejerrey en la ciudad de Cruz del Eje como…",
+   "desc": "Reconociendo a la actividad de pesca deportiva y recreativa de pejerrey en la ciudad de Cruz del Eje como actividad de interés cultural y económico local.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Deportes"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48981/L/26": {
+   "tipo": "ley",
+   "titulo": "Reconocimiento a como Municipio a la actual comuna de Luyaba",
+   "desc": "Reconociendo como Municipio a la actual comuna de Luyaba, Dpto. San Javier, facultando a la Presidencia Comunal a convocar a elecciones en el marco de la Ley Nº 8102.",
+   "autores_bloque": [],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Promoción y Desarrollo de las Economías Regionales"
+   ],
+   "n_autores": 0,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   },
+   "origen": "ejecutivo"
+  },
+  "48984/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de rehabilitación de los proyectos Nº 43990/L/25, 43623/L/25, 43495/L/25 y 43247/R/25",
+   "desc": "Nota remitida por la Legisladora Szpanin, solicitando la rehabilitación (art. 111 del R.I.) de los proyectos Nº 43990/L/25, 43623/L/25, 43495/L/25 y 43247/R/25.",
+   "autores_bloque": [
+    "szpanin"
+   ],
+   "comisiones": [],
+   "n_autores": 1,
+   "principal": "szpanin",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Se archivó"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "48986/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Pedido al Poder Ejecutivo que disponga la reparación del camino secundario Nº 425 que une las localidades de…",
+   "desc": "Solicitando al Poder Ejecutivo disponga la reparación del camino secundario Nº 425 que une las localidades de Capilla de Sitón y Cañada de Luque, en intersección con la Ruta Provincial Nº 17, Dpto. Totoral.",
+   "autores_bloque": [
+    "molina"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "molina",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48987/L/26": {
+   "tipo": "ley",
+   "titulo": "Adhesión a la Ley Nacional de Prevención de la Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea",
+   "desc": "Adhiriendo a la Ley Nacional de Prevención de la Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea.",
+   "autores_bloque": [
+    "austin",
+    "bottasso",
+    "briner",
+    "carignano",
+    "contrera",
+    "ferrero",
+    "grich",
+    "jaimes",
+    "molina",
+    "nicolas",
+    "nigro",
+    "saliba",
+    "szpanin"
+   ],
+   "comisiones": [
+    "Adicciones y Culto",
+    "Educación",
+    "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia"
+   ],
+   "n_autores": 13,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48990/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido al Poder Ejecutivo que acompañe lo acordado por la Unidad de Trabajo Provincia - Municipios y Comunas",
+   "desc": "Solicitando al Poder Ejecutivo que acompañe lo acordado por la Unidad de Trabajo Provincia - Municipios y Comunas, para que la Caja de Jubilaciones de Córdoba y la APROSS permitan a los gobiernos locales, abonar los aportes correspondientes al aguinaldo en tres cuotas mensuales, consecutivas y sin intereses.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Legislación del Trabajo, Previsión y Seguridad Social"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "48998/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el VII Festival Nacional del Lomito",
+   "desc": "Expresando beneplácito por el VII Festival Nacional del Lomito, a desarrollarse los días 12 y 13 de febrero de 2027 en la ciudad de La Calera, Dpto. Colón.",
+   "autores_bloque": [
+    "szpanin"
+   ],
+   "comisiones": [
+    "Turismo"
+   ],
+   "n_autores": 1,
+   "principal": "szpanin",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49000/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de licencia en su cargo desde el día 3 de diciembre hasta el 3 de enero de 2027",
+   "desc": "Nota remitida por el Legislador Saliba, solicitando licencia en su cargo desde el día 3 de diciembre hasta el 3 de enero de 2027, conforme al art. 15 del R.I..",
+   "autores_bloque": [
+    "saliba"
+   ],
+   "comisiones": [],
+   "n_autores": 1,
+   "principal": "saliba",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49001/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por la 1ª Feria del Libro Accesible",
+   "desc": "Expresando beneplácito por la 1ª Feria del Libro Accesible, desarrollada el día 3 de diciembre en la ciudad de Córdoba.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 2,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49009/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Adhesión al Día Internacional de las Personas con Discapacidad",
+   "desc": "Adhiriendo al Día Internacional de las Personas con Discapacidad, que se celebra cada 3 de diciembre.",
+   "autores_bloque": [
+    "carignano",
+    "contrera"
+   ],
+   "comisiones": [
+    "Promoción de Derechos de Personas con Discapacidad"
+   ],
+   "n_autores": 4,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49010/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Declaración de interés legislativo del 60º aniversario del Festival de Doma y Folklore de la localidad de…",
+   "desc": "Declarando de Interés Legislativo el 60º aniversario del Festival de Doma y Folklore de la localidad de Chazón, Dpto. General San Martín.",
+   "autores_bloque": [
+    "nigro"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 2,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49012/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley Nº 8102",
+   "desc": "Modificando la Ley Nº 8102, Orgánica Municipal, en lo referido al régimen de organización, elección, duración de los mandatos y sustitución de los integrantes de las Comisiones Comunales.",
+   "autores_bloque": [
+    "molina"
+   ],
+   "comisiones": [
+    "Asuntos Municipales y Comunales",
+    "Legislación General",
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 1,
+   "principal": "molina",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49014/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley Nº 8024, de Jubilaciones, Pensiones y Retiros de la provincia",
+   "desc": "Modificando la Ley Nº 8024, de Jubilaciones, Pensiones y Retiros de la provincia, en lo referido al régimen de compatibilidades, derogando la Ley Nº 10694, de Fortalecimiento de la Solidaridad y Sostenibilidad del Sistema Previsional.",
+   "autores_bloque": [
+    "austin",
+    "bria",
+    "contrera",
+    "ferrero",
+    "gudino",
+    "nicolas",
+    "nigro",
+    "szpanin"
+   ],
+   "comisiones": [
+    "Legislación del Trabajo, Previsión y Seguridad Social",
+    "Economia y Presupuesto",
+    "Legislación General"
+   ],
+   "n_autores": 8,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49016/L/26": {
+   "tipo": "ley",
+   "titulo": "Programa Provincial de Concientización y Prevención sobre Videojuegos Violentos",
+   "desc": "Creando el Programa Provincial de Concientización y Prevención sobre Videojuegos Violentos, destinado a los establecimientos educativos de gestión estatal y privada de la provincia.",
+   "autores_bloque": [
+    "ferrero"
+   ],
+   "comisiones": [
+    "Educación",
+    "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "ferrero",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49020/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el 43º Festival “Canto de Pueblo”",
+   "desc": "Expresando beneplácito por el 43º Festival “Canto de Pueblo”, a desarrollarse el día 5 de diciembre en la localidad de Villa Concepción del Tío, Dpto. San Justo.",
+   "autores_bloque": [
+    "bria"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 3,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49021/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Adhesión al 45º Festival de Doma y Folklore de la Amistad",
+   "desc": "Adhiriendo al 45º Festival de Doma y Folklore de la Amistad, a desarrollarse los días 22 y 23 de enero de 2027 en la localidad de Villa Concepción del Tío, Dpto. San Justo.",
+   "autores_bloque": [
+    "bria"
+   ],
+   "comisiones": [
+    "Asuntos Municipales y Comunales"
+   ],
+   "n_autores": 3,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49022/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Adhesión a la 8ª Fiesta Regional de la Empanada",
+   "desc": "Adhiriendo a la 8ª Fiesta Regional de la Empanada, a desarrollarse el día 9 de enero de 2027 en la localidad de Seeber, Dpto. San Justo.",
+   "autores_bloque": [
+    "bria"
+   ],
+   "comisiones": [
+    "Promoción y Desarrollo de las Economías Regionales"
+   ],
+   "n_autores": 3,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49023/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Adhesión a la 61ª Fiesta Nacional del Sorgo y la Cosecha Gruesa",
+   "desc": "Adhiriendo a la 61ª Fiesta Nacional del Sorgo y la Cosecha Gruesa, y al 6° Festival \"Quiero Freyre\", a desarrollarse el día 2 de enero de 2027 en la localidad de Freyre, Dpto. San Justo.",
+   "autores_bloque": [
+    "bria"
+   ],
+   "comisiones": [
+    "Agricultura y Ganaderia"
+   ],
+   "n_autores": 2,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49024/L/26": {
+   "tipo": "ley",
+   "titulo": "Prevención, abordaje y erradicación de toda forma de discriminación",
+   "desc": "Estableciendo la prevención, abordaje y erradicación de toda forma de discriminación; promoviendo la igualdad real de oportunidades y de trato, el respeto por la dignidad humana, la convivencia democrática y una cultura basada en la diversidad y la inclusión.",
+   "autores_bloque": [
+    "austin",
+    "bottasso",
+    "bria",
+    "contrera",
+    "ferrero",
+    "grich",
+    "gudino",
+    "molina",
+    "nicolas",
+    "nigro",
+    "szpanin"
+   ],
+   "comisiones": [
+    "Derechos Humanos",
+    "Género y Diversidad",
+    "Legislación General"
+   ],
+   "n_autores": 40,
+   "principal": null,
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49026/L/26": {
+   "tipo": "ley",
+   "titulo": "Régimen de Protección Integral de los animales de compañía en la provincia",
+   "desc": "Estableciendo el Régimen de Protección Integral de los animales de compañía en la provincia, modificando la Ley Nº 10326, Código de Convivencia.",
+   "autores_bloque": [
+    "austin",
+    "contrera"
+   ],
+   "comisiones": [
+    "Ambiente y Recursos Renovables",
+    "Asuntos Constitucionales, Justicia y Acuerdos",
+    "Legislación General"
+   ],
+   "n_autores": 2,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49027/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento a Lorenzo Nicolás Primo Vallejos",
+   "desc": "Reconociendo a Lorenzo Nicolás Primo Vallejos, de la ciudad de Río Segundo, por su pase a la XXXV Olimpíada Matemática Ñandú, clasificando a una competencia internacional de matemáticas para jóvenes de Iberoamérica.",
+   "autores_bloque": [
+    "valiente"
+   ],
+   "comisiones": [
+    "Educación"
+   ],
+   "n_autores": 1,
+   "principal": "valiente",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49033/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Declaración de interés legislativo del acto de restitución de los restos de Ester Felipe y Luis Mónaco",
+   "desc": "Declarando de Interés Legislativo el acto de restitución de los restos de Ester Felipe y Luis Mónaco, víctimas del terrorismo de Estado durante la última dictadura cívico-militar, a desarrollarse el día 12 de diciembre en la ciudad de Villa María, Dpto. General San Martín.",
+   "autores_bloque": [
+    "nigro"
+   ],
+   "comisiones": [
+    "Derechos Humanos"
+   ],
+   "n_autores": 3,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49042/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el 30° aniversario de la presentación de Soledad Pastorutti en el Festival Nacional de Doma y…",
+   "desc": "Expresando beneplácito por el 30° aniversario de la presentación de Soledad Pastorutti en el Festival Nacional de Doma y Folklore de la ciudad de Jesús María, Dpto. Colón.",
+   "autores_bloque": [
+    "szpanin"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "szpanin",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49043/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el Día de la Restauración de la Democracia",
+   "desc": "Expresando beneplácito por el Día de la Restauración de la Democracia, conmemorando el 10 de diciembre de1983 en que asumió la Presidencia de la Nación el Dr. Raúl Ricardo Alfonsín.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49044/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el Día Internacional de los Derechos Humanos",
+   "desc": "Expresando beneplácito por el Día Internacional de los Derechos Humanos, que se celebra cada 10 de diciembre.",
+   "autores_bloque": [
+    "austin",
+    "bottasso",
+    "bria",
+    "carignano",
+    "contrera",
+    "ferrero",
+    "grich",
+    "molina",
+    "nicolas",
+    "nigro",
+    "saliba",
+    "szpanin"
+   ],
+   "comisiones": [
+    "Derechos Humanos"
+   ],
+   "n_autores": 17,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49045/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido al Poder Ejecutivo que implemente una campaña de concientización sobre seguridad vial",
+   "desc": "Solicitando al Poder Ejecutivo implemente una campaña de concientización sobre seguridad vial, y disponga reforzar señalizaciones, demarcaciones e iluminación.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Seguridad",
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49046/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la construcción de los Polideportivos Sociales",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos a la construcción de los Polideportivos Sociales.",
+   "autores_bloque": [
+    "contrera"
+   ],
+   "comisiones": [
+    "Desarrollo Social"
+   ],
+   "n_autores": 1,
+   "principal": "contrera",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49048/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento al Club Atlético Belgrano",
+   "desc": "Reconociendo al Club Atlético Belgrano, al cumplirse el 40º aniversario de su consagración como Campeón invicto del Torneo Regional 1985/1986.",
+   "autores_bloque": [
+    "szpanin"
+   ],
+   "comisiones": [
+    "Deportes"
+   ],
+   "n_autores": 1,
+   "principal": "szpanin",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49052/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento a médica pediatra Mariné Luz Simonelli",
+   "desc": "Reconociendo a médica pediatra Mariné Luz Simonelli, por haber sido distinguida como una de las 10 Jóvenes Sobresalientes de la provincia en el rubro Labor Social.",
+   "autores_bloque": [
+    "valiente"
+   ],
+   "comisiones": [
+    "Juventud y Nueva Gobernanza"
+   ],
+   "n_autores": 1,
+   "principal": "valiente",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49060/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento al Club Deportivo Municipal de la localidad de Adelia María",
+   "desc": "Reconociendo al Club Deportivo Municipal de la localidad de Adelia María, Dpto. Río Cuarto, por la obtención del Torneo Clausura y del Campeonato Oficial Anual de la Liga Regional de Fútbol de Río Cuarto.",
+   "autores_bloque": [
+    "grich"
+   ],
+   "comisiones": [
+    "Deportes"
+   ],
+   "n_autores": 1,
+   "principal": "grich",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49063/L/26": {
+   "tipo": "ley",
+   "titulo": "Modificación de la Ley Nº 10954, de Seguridad Pública y Seguridad Ciudadana",
+   "desc": "Modificando la Ley Nº 10954, de Seguridad Pública y Seguridad Ciudadana, en lo referido a exámenes médicos, con carácter aleatorio y sorpresivo, en los lugares en que los funcionarios cumplan sus funciones.",
+   "autores_bloque": [
+    "briner"
+   ],
+   "comisiones": [
+    "Seguridad",
+    "Salud",
+    "Legislación General"
+   ],
+   "n_autores": 1,
+   "principal": "briner",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-09",
+    "fecha_resultado": null
+   }
+  },
+  "49065/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Adhesión al \"Concierto Solidario\" del cantante y armonicista Fabricio Rodríguez",
+   "desc": "Adhiriendo al \"Concierto Solidario\" del cantante y armonicista Fabricio Rodríguez, a desarrollarse el día 10 de diciembre en la ciudad de Villa María, Dpto. General San Martín, a beneficio de la Cooperadora del Hospital Pasteur.",
+   "autores_bloque": [
+    "nigro"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "nigro",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
+  },
+  "49066/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Declaración de interés legislativo del libro “IA como herramienta para la transformación social”",
+   "desc": "Declarando de Interés Legislativo al libro “IA como herramienta para la transformación social”, de autoría de las Dras. María Gabriela Busellini y Andrea Toscanini.",
+   "autores_bloque": [
+    "briner"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "briner",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-09",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-09",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-09"
+   }
   }
  },
  "ejecutivo": [
@@ -120171,7 +123501,23 @@
   "48744/L/26",
   "48745/L/26",
   "48746/L/26",
-  "48845/L/26"
+  "48845/L/26",
+  "48878/L/26",
+  "48879/L/26",
+  "48880/L/26",
+  "48881/L/26",
+  "48882/L/26",
+  "48883/L/26",
+  "48965/L/26",
+  "48966/L/26",
+  "48967/L/26",
+  "48968/L/26",
+  "48969/L/26",
+  "48970/L/26",
+  "48971/L/26",
+  "48972/L/26",
+  "48973/L/26",
+  "48981/L/26"
  ],
  "destacados": [
   "44749/L/25"

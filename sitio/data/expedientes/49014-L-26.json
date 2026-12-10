@@ -1,0 +1,91 @@
+{
+ "numero": "49014/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por los Legisladores Austin, Szpanin, Ferrero, Nigro, Gudiño, Nicolás, Bría y Contrera, modificando la Ley Nº 8024, de Jubilaciones, Pensiones y Retiros de la provincia, en lo referido al régimen de compatibilidades, derogando la Ley Nº 10694, de Fortalecimiento de la Solidaridad y Sostenibilidad del Sistema Previsional.",
+ "tema": "Modificando la Ley Nº 8024, de Jubilaciones, Pensiones y Retiros de la provincia, en lo referido al régimen de compatibilidades, derogando la Ley Nº 10694, de Fortalecimiento de la Solidaridad y Sostenibilidad del Sistema Previsional.",
+ "titulo": "Modificación de la Ley Nº 8024, de Jubilaciones, Pensiones y Retiros de la provincia",
+ "autores": [
+  "Austin, Brenda Lis",
+  "Szpanin, Ariela Yanina",
+  "Ferrero, Alejandra",
+  "Nigro, Alfredo Mariano",
+  "Gudiño, Daniela Soledad",
+  "Nicolas, Miguel Osvaldo",
+  "Bria, Jose Alberto",
+  "Contrera, Ines Mercedes"
+ ],
+ "comisiones": [
+  "Legislación del Trabajo, Previsión y Seguridad Social",
+  "Economia y Presupuesto",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 2,
+  "etapa_nombre": "En estudio en comisión",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2026-12-09",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-09",
+   "texto": "Pasó a estudio en comisión"
+  },
+  "caduca_el": "2027-12-09",
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-09",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49014%2FL%2F26",
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
+}

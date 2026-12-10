@@ -91,11 +91,6 @@
  "documentos": [
   {
    "seccion": "Actas",
-   "nombre": "Promoción de Derechos de Personas con Discapacidad · 31",
-   "url": null
-  },
-  {
-   "seccion": "Actas",
    "nombre": "Promoción de Derechos de Personas con Discapacidad · 32",
    "url": null
   },
@@ -103,8 +98,13 @@
    "seccion": "Actas",
    "nombre": "Deportes · 27",
    "url": null
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Promoción de Derechos de Personas con Discapacidad · 31",
+   "url": null
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=46668%2FL%2F26",
- "recolectado": "2026-12-03T09:35:54.035539-03:00"
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
 }

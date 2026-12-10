@@ -1,0 +1,123 @@
+{
+ "numero": "49024/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por los Legisladores Quaglino, Navarro Alegre, Acuña, Lorenzo, Chamorro, Juez, Martoccia, Gispert, Gloria Pereyra, Figueroa, Tévez, Presas, Szpanin, Nigro, Austin, Ferrero, Nicolás, Gudiño, Mansilla, Rinaldi, Busso, Torres Lima, Limia, Bisotto, Grich, Bottasso, Bría, Molina, Ovejeros, Stella Peralta, Jurich, Russo, Ceballos Recalde, Alesandri, Bruno, Agost Carreño, Contrera, Rossi y Agüero, estableciendo la prevención, abordaje y erradicación de toda forma de discriminación; promoviendo la igualdad real de oportunidades y de trato, el respeto por la dignidad humana, la convivencia democrática y una cultura basada en la diversidad y la inclusión.",
+ "tema": "Estableciendo la prevención, abordaje y erradicación de toda forma de discriminación; promoviendo la igualdad real de oportunidades y de trato, el respeto por la dignidad humana, la convivencia democrática y una cultura basada en la diversidad y la inclusión.",
+ "titulo": "Prevención, abordaje y erradicación de toda forma de discriminación",
+ "autores": [
+  "Quaglino, Ileana",
+  "Suarez, Carmen Esther",
+  "Navarro Alegre, Veronica Fatima",
+  "Acuña, Karen Belen",
+  "Lorenzo, Carlos Mariano",
+  "Chamorro, Matias Ezequiel",
+  "Juez, Daniel Alejandro",
+  "Martoccia, Viviana Raquel Del Valle",
+  "Gispert, Walter Oscar",
+  "Pereyra, Carmen Gloria",
+  "Figueroa, Raul Alberto",
+  "Tevez, Gustavo Alejandro",
+  "Presas, Luciana Maria",
+  "Szpanin, Ariela Yanina",
+  "Nigro, Alfredo Mariano",
+  "Austin, Brenda Lis",
+  "Ferrero, Alejandra",
+  "Nicolas, Miguel Osvaldo",
+  "Gudiño, Daniela Soledad",
+  "Mansilla, Doris Fatima",
+  "Rinaldi, Julieta",
+  "Busso, Maria Victoria",
+  "Torres Lima, Facundo",
+  "Limia, Luis Leonardo",
+  "Bisotto, Graciela Maria",
+  "Grich, Ariel Denis",
+  "Bottasso, Gustavo Armando",
+  "Bria, Jose Alberto",
+  "Molina, Victor Eduardo",
+  "Ovejeros, Pablo Cesar",
+  "Peralta, Stella Maris",
+  "Jurich, Silvina Dolores",
+  "Russo, Antonio Edgardo",
+  "Ceballos Recalde, Mariano",
+  "Alesandri, Carlos Federico",
+  "Bruno, Karina Gabriela",
+  "Agost Carreño, Oscar",
+  "Contrera, Ines Mercedes",
+  "Rossi, Dante Valentin",
+  "Aguero, Noelia Beatriz"
+ ],
+ "comisiones": [
+  "Derechos Humanos",
+  "Género y Diversidad",
+  "Legislación General"
+ ],
+ "estado": {
+  "etapa": 2,
+  "etapa_nombre": "En estudio en comisión",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2026-12-09",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-09",
+   "texto": "Pasó a estudio en comisión"
+  },
+  "caduca_el": "2027-12-09",
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-09",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": "2026-12-09",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 21 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 21 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-09"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49024%2FL%2F26",
+ "recolectado": "2026-12-09T21:53:47.755897-03:00"
+}
