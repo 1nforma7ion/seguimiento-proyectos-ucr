@@ -1400,6 +1400,30 @@
   "orden": 3
  },
  {
+  "numero": "48939/R/26",
+  "fecha": "2026-12-09",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "48939/R/26",
+  "fecha": "2026-12-09",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "48939/R/26",
+  "fecha": "2026-12-09",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
   "numero": "48936/L/26",
   "fecha": "2026-12-09",
   "texto": "Se presentó el proyecto",
