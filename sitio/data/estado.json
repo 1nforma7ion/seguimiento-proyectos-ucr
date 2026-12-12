@@ -1,10 +1,17 @@
 {
- "ultima_corrida": "2026-12-12T04:45:08.045163-03:00",
+ "ultima_corrida": "2026-12-12T05:57:42.657349-03:00",
  "ultima_actualizacion_ok": "2026-12-09T21:53:47.755897-03:00",
  "ok": false,
  "advertencias": [
   "La corrida falló: el portal parece caído (no respondió después de 3 esperas): El portal de la Legislatura está fuera de servicio (devuelve su página de error interno)",
-  "No se pudo leer el expediente 41619/R/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 41623/R/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
+  "No se pudo actualizar la lista de sesiones (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 39638/L/24 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 39719/L/24 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 42153/L/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 42176/L/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 46765/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 46772/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 47097/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 47098/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
  ]
 }
