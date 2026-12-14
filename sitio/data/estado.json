@@ -1,11 +1,11 @@
 {
- "ultima_corrida": "2026-12-14T01:00:25.411102-03:00",
+ "ultima_corrida": "2026-12-14T02:43:12.731572-03:00",
  "ultima_actualizacion_ok": "2026-12-13T22:53:26.451262-03:00",
  "ok": false,
  "advertencias": [
   "La corrida falló: el portal parece caído (no respondió después de 3 esperas): El portal de la Legislatura está fuera de servicio (devuelve su página de error interno)",
-  "No se pudo leer el expediente 39072/R/24 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 39518/R/24 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 39522/R/24 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
+  "No se pudo actualizar la lista de sesiones (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 38912/L/24 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 38916/D/24 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
  ]
 }
