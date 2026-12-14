@@ -109,16 +109,6 @@
  "documentos": [
   {
    "seccion": "Actas",
-   "nombre": "Adicciones y Culto · 2",
-   "url": null
-  },
-  {
-   "seccion": "Actas",
-   "nombre": "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia · 3",
-   "url": null
-  },
-  {
-   "seccion": "Actas",
    "nombre": "Adicciones y Culto · 3",
    "url": null
   },
@@ -131,8 +121,18 @@
    "seccion": "Actas",
    "nombre": "Adicciones y Culto · 5",
    "url": null
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Adicciones y Culto · 2",
+   "url": null
+  },
+  {
+   "seccion": "Actas",
+   "nombre": "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia · 3",
+   "url": null
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=38660%2FL%2F24",
- "recolectado": "2026-11-24T14:23:06.892381-03:00"
+ "recolectado": "2026-12-14T01:00:25.411102-03:00"
 }
