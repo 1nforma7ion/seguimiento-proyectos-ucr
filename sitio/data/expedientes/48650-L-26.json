@@ -78,7 +78,13 @@
    "fecha": "2026-11-18"
   }
  ],
- "documentos": [],
+ "documentos": [
+  {
+   "seccion": "Anexos",
+   "nombre": "0b4f180b-1700-4987-a775-8276eb385350 · PROYECTO 48650- FUNDAMENTOS.docx · 12/10/2026 2:20:25 PM",
+   "url": "https://gld.legislaturacba.gob.ar/_cdd/api/Documento/descargar?guid=0b4f180b-1700-4987-a775-8276eb385350&token=v6q-POrE4E3crt81-7V3yVJSSS-AEDVI0NgaJahX5LNugj_sJWmA6d1vPStF0SUdYLJMPI_kKrRB752rQf6ZdX4YVOfvcoWjpe2Rui-cef5-CkAuMAi3s5bHgsWhPhJ3XTXeoTmnlmfQK_G7hAkxu7kfpGy4-bKmZbA1uTigUPvdNhZ_KEjy-ZiY3tD6yALdGVxmcRosjiSlkHGxXG_zi0lcnhIw8ejGbWQOAYrsrGEK3inOFH2fRiMQIhhV9vbX"
+  }
+ ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48650%2FL%2F26",
- "recolectado": "2026-11-24T14:23:06.892381-03:00"
+ "recolectado": "2026-12-13T22:53:26.451262-03:00"
 }

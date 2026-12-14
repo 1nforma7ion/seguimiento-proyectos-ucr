@@ -5240,6 +5240,22 @@
   "orden": 3
  },
  {
+  "numero": "47921/L/26",
+  "fecha": "2026-11-18",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "47913/L/26",
+  "fecha": "2026-11-18",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
   "numero": "47909/L/26",
   "fecha": "2026-11-18",
   "texto": "Fue aprobado",

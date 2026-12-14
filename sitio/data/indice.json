@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T05:47:36.663389-03:00",
+ "generado": "2026-12-13T22:53:26.451262-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -112125,17 +112125,17 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-09-22",
     "ultimo_movimiento": {
-     "fecha": "2026-09-22",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-11-18",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-09-22",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-18"
    },
    "origen": "ejecutivo"
   },
@@ -112333,17 +112333,17 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-09-22",
     "ultimo_movimiento": {
-     "fecha": "2026-09-22",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-11-18",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-09-22",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-11-18"
    },
    "origen": "ejecutivo"
   },

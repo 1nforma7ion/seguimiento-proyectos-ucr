@@ -76,7 +76,13 @@
    "fecha": "2026-11-18"
   }
  ],
- "documentos": [],
+ "documentos": [
+  {
+   "seccion": "Actas",
+   "nombre": "Turismo · 12",
+   "url": null
+  }
+ ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48739%2FL%2F26",
- "recolectado": "2026-12-02T00:41:56.556499-03:00"
+ "recolectado": "2026-12-13T22:53:26.451262-03:00"
 }
