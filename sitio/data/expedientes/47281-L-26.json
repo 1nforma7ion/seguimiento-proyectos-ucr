@@ -1,7 +1,7 @@
 {
  "numero": "47281/L/26",
  "tipo": "ley",
- "extracto": "Proyecto de Ley, iniciado por los Legisladores Austin y Galo, prohibiendo la fabricación, comercialización y uso de jaulas tramperas y cualquier otro dispositivo cuyo destino sea la captura ilegal y/o cautiverio de fauna silvestre.",
+ "extracto": "Proyecto de Ley, iniciado por los Legisladores Austin, Galo, Bisotto, Gispert, Busso, Chamorro, Mansilla, Carignano, y Aguero, prohibiendo la fabricación, comercialización y uso de jaulas tramperas y cualquier otro dispositivo cuyo destino sea la captura ilegal y/o cautiverio de fauna silvestre.",
  "tema": "Prohibiendo la fabricación, comercialización y uso de jaulas tramperas y cualquier otro dispositivo cuyo destino sea la captura ilegal y/o cautiverio de fauna silvestre.",
  "titulo": "Prohibición de la fabricación, comercialización y uso de jaulas tramperas y cualquier otro dispositivo cuyo…",
  "autores": [
@@ -13,8 +13,8 @@
   "Legislación General"
  ],
  "estado": {
-  "etapa": 2,
-  "etapa_nombre": "En estudio en comisión",
+  "etapa": 3,
+  "etapa_nombre": "Con dictamen de comisión",
   "resultado": null,
   "sobre_tablas": false,
   "ingreso": "2026-08-05",
@@ -88,8 +88,13 @@
    "seccion": "Actas",
    "nombre": "Ambiente y Recursos Renovables · 19",
    "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (12/16/2026)",
+   "url": null
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=47281%2FL%2F26",
- "recolectado": "2026-12-05T15:47:06.111569-03:00"
+ "recolectado": "2026-12-16T16:55:20.772001-03:00"
 }

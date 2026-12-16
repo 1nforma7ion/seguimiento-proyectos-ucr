@@ -1,0 +1,97 @@
+{
+ "numero": "49107/D/26",
+ "tipo": "declaracion",
+ "extracto": "Proyecto de Declaración, iniciado por los Legisladores Soardo, Ortíz, Llamosas y Grich, reconociendo a la Municipalidad de Santa Catalina - Holmberg por la obtención del Primer Premio RIL-Supervielle a la Gestión Eficiente 2026, otorgado a nivel nacional por la Red de Innovación Local (RIL) y el Banco Supervielle.",
+ "tema": "Reconociendo a la Municipalidad de Santa Catalina - Holmberg por la obtención del Primer Premio RIL-Supervielle a la Gestión Eficiente 2026, otorgado a nivel nacional por la Red de Innovación Local (RIL) y el Banco Supervielle.",
+ "titulo": "Reconocimiento a la Municipalidad de Santa Catalina - Holmberg por la obtención del Primer Premio…",
+ "autores": [
+  "Soardo, Leonor Jorgelina",
+  "Ortiz, Maria Nelida",
+  "Llamosas, Juan Manuel",
+  "Grich, Ariel Denis"
+ ],
+ "comisiones": [
+  "Asuntos Municipales y Comunales"
+ ],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
+  "ingreso": "2026-12-16",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-16",
+   "texto": "Fue aprobado"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-16"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-16",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": "2026-12-16",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas: se votó el mismo día, sin pasar por comisión",
+   "detalle": null
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre Tablas",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49107%2FD%2F26",
+ "recolectado": "2026-12-16T16:55:20.772001-03:00"
+}

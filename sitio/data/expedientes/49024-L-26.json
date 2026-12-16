@@ -52,8 +52,8 @@
   "Legislación General"
  ],
  "estado": {
-  "etapa": 2,
-  "etapa_nombre": "En estudio en comisión",
+  "etapa": 3,
+  "etapa_nombre": "Con dictamen de comisión",
   "resultado": null,
   "sobre_tablas": false,
   "ingreso": "2026-12-09",
@@ -117,7 +117,13 @@
    "fecha": "2026-12-09"
   }
  ],
- "documentos": [],
+ "documentos": [
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (12/16/2026)",
+   "url": null
+  }
+ ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49024%2FL%2F26",
- "recolectado": "2026-12-09T21:53:47.755897-03:00"
+ "recolectado": "2026-12-16T16:55:20.772001-03:00"
 }

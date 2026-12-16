@@ -1,0 +1,82 @@
+{
+ "numero": "49159/R/26",
+ "tipo": "resolucion",
+ "extracto": "Proyecto de Resolución, iniciad por el Legislador Carignano, solicitando al Poder Ejecutivo informe sobre aspectos referidos a los descuentos de la Caja de Jubilaciones, Pensiones y Retiros de Córdoba a los Bomberos Voluntarios retirados.",
+ "tema": "Proyecto de Resolución, iniciad por el Legislador Carignano, solicitando al Poder Ejecutivo informe sobre aspectos referidos a los descuentos de la Caja de Jubilaciones, Pensiones y Retiros de Córdoba a los Bomberos Voluntarios retirados.",
+ "titulo": "Pedido de informes sobre los descuentos de la Caja de Jubilaciones",
+ "autores": [
+  "Carignano, Carlos Atilio"
+ ],
+ "comisiones": [
+  "Legislación del Trabajo, Previsión y Seguridad Social"
+ ],
+ "estado": {
+  "etapa": 2,
+  "etapa_nombre": "En estudio en comisión",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2026-12-16",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-16",
+   "texto": "Pasó a estudio en comisión"
+  },
+  "caduca_el": "2027-12-16",
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-16",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": "2026-12-16",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49159%2FR%2F26",
+ "recolectado": "2026-12-16T16:55:20.772001-03:00"
+}

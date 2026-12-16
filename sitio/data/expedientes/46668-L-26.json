@@ -1,8 +1,8 @@
 {
  "numero": "46668/L/26",
  "tipo": "ley",
- "extracto": "Proyecto de Ley, iniciado por los Legisladores Carignano, Botta, Jaimes, Szpanin, Ferrero, Nicolás, Luna, Grich, Bría, Molina, Contrera y Sala restableciendo la institucionalización y fortalecimiento del Programa \"Córdoba Te Incluye\", promoviendo el acceso de personas con discapacidad a la práctica deportiva.",
- "tema": "Promoviendo el acceso de personas con discapacidad a la práctica deportiva.",
+ "extracto": "Proyecto de Ley, iniciado por los Legisladores Carignano, Botta, Jaimes, Szpanin, Ferrero, Nicolás, Luna, Grich, Bría, Molina, Contrera, Sala, Limia, Romero, Knipscheer, Lorenz, Russo, Bisotto, Bría, Juez, Navarro Alegre, Ovejeros, Ortíz, Rufeil, Suárez, Contrera y Peirone, restableciendo la institucionalización y fortalecimiento del Programa \"Córdoba Te Incluye\", promoviendo el acceso de personas con discapacidad a la práctica deportiva.",
+ "tema": "Restableciendo la institucionalización y fortalecimiento del Programa \"Córdoba Te Incluye\", promoviendo el acceso de personas con discapacidad a la práctica deportiva.",
  "titulo": "Promoción del acceso de personas con discapacidad a la práctica deportiva",
  "autores": [
   "Carignano, Carlos Atilio",
@@ -23,8 +23,8 @@
   "Promoción de Derechos de Personas con Discapacidad"
  ],
  "estado": {
-  "etapa": 2,
-  "etapa_nombre": "En estudio en comisión",
+  "etapa": 3,
+  "etapa_nombre": "Con dictamen de comisión",
   "resultado": null,
   "sobre_tablas": false,
   "ingreso": "2026-06-25",
@@ -103,8 +103,13 @@
    "seccion": "Actas",
    "nombre": "Promoción de Derechos de Personas con Discapacidad · 31",
    "url": null
+  },
+  {
+   "seccion": "Despachos",
+   "nombre": "Despacho de Comisión (12/16/2026)",
+   "url": null
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=46668%2FL%2F26",
- "recolectado": "2026-12-09T21:53:47.755897-03:00"
+ "recolectado": "2026-12-16T16:55:20.772001-03:00"
 }

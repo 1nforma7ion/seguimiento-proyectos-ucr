@@ -1,5 +1,877 @@
 [
  {
+  "numero": "49185/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49185/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49185/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49184/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49184/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49184/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49182/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49182/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49182/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49178/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49178/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49178/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49172/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49172/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49172/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49170/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49170/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49170/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49168/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49168/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49168/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49167/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49167/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49167/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49161/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49161/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49161/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49159/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49159/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49159/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49154/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49154/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49154/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49141/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49141/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49141/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49138/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49138/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49138/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49134/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49134/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49134/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49133/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49133/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49133/R/26",
+  "fecha": "2026-12-16",
+  "texto": "Pasó a estudio en comisión",
+  "corto": "Pasó a comisión",
+  "clase": "tramite",
+  "orden": 3
+ },
+ {
+  "numero": "49130/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49130/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49118/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49118/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49118/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49116/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49116/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49110/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49110/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49110/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49107/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49107/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49107/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49106/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49106/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49106/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49105/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49105/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49105/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49104/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49104/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49104/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49102/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49102/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49102/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49101/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49101/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49093/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49093/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49093/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49092/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49092/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49092/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49091/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49091/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49091/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49090/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49090/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49090/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49089/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49089/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49089/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49088/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49088/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49088/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49087/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49087/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "49087/D/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 3
+ },
+ {
+  "numero": "49084/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se presentó el proyecto",
+  "corto": "Se presentó",
+  "clase": "tramite",
+  "orden": 0
+ },
+ {
+  "numero": "49084/N/26",
+  "fecha": "2026-12-16",
+  "texto": "Se informó en la sesión (tomó estado parlamentario)",
+  "corto": "Tomó estado parlamentario",
+  "clase": "tramite",
+  "orden": 2
+ },
+ {
+  "numero": "48981/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48973/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48972/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48971/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48970/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48969/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48968/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48967/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48966/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48965/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48881/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "47922/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "47918/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "47906/L/26",
+  "fecha": "2026-12-16",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
   "numero": "44982/R/25",
   "fecha": "2026-12-11",
   "texto": "Caducó: pasaron 12 meses sin tratarse",

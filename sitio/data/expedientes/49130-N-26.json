@@ -1,0 +1,68 @@
+{
+ "numero": "49130/N/26",
+ "tipo": "otros",
+ "extracto": "Nota remitida por la Legisladora Austin, solicitando el tratamiento en la comisión de Legislación del Trabajo, Previsión y Seguridad Social, de los proyectos Nº 49014/L/26 y Nº 46837/L/26.",
+ "tema": "Nota remitida por la Legisladora Austin, solicitando el tratamiento en la comisión de Legislación del Trabajo, Previsión y Seguridad Social, de los proyectos Nº 49014/L/26 y Nº 46837/L/26.",
+ "titulo": "Pedido de tratamiento en la comisión de Legislación del Trabajo",
+ "autores": [
+  "Austin, Brenda Lis"
+ ],
+ "comisiones": [],
+ "estado": {
+  "etapa": 1,
+  "etapa_nombre": "Presentado",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2026-12-16",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-16",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)"
+  },
+  "caduca_el": null,
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-16",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Sigue el trámite normal",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 110 (tramite normal)",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49130%2FN%2F26",
+ "recolectado": "2026-12-16T16:55:20.772001-03:00"
+}
