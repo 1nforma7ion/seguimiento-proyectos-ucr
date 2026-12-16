@@ -1,9 +1,11 @@
 {
- "ultima_corrida": "2026-12-16T04:25:01.111852-03:00",
+ "ultima_corrida": "2026-12-16T05:11:46.213930-03:00",
  "ultima_actualizacion_ok": "2026-12-15T09:07:54.612819-03:00",
  "ok": false,
  "advertencias": [
   "La corrida falló: el portal parece caído (no respondió después de 3 esperas): El portal de la Legislatura está fuera de servicio (devuelve su página de error interno)",
-  "No se pudo actualizar la lista de sesiones (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
+  "No se pudo actualizar la lista de sesiones (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 42184/R/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 42187/L/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
  ]
 }
