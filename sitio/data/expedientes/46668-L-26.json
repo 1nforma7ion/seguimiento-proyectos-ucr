@@ -23,17 +23,17 @@
   "Promoción de Derechos de Personas con Discapacidad"
  ],
  "estado": {
-  "etapa": 3,
-  "etapa_nombre": "Con dictamen de comisión",
-  "resultado": null,
-  "sobre_tablas": false,
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
   "ingreso": "2026-06-25",
   "ultimo_movimiento": {
-   "fecha": "2026-06-25",
-   "texto": "Pasó a estudio en comisión"
+   "fecha": "2026-12-16",
+   "texto": "Fue aprobado"
   },
-  "caduca_el": "2027-06-25",
-  "fecha_resultado": null
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-16"
  },
  "desconocidos": [],
  "linea_tiempo": [
@@ -56,6 +56,16 @@
    "fecha": "2026-06-25",
    "texto": "Pasó a estudio en comisión",
    "detalle": "Sesión Ordinaria 10 del Período 148"
+  },
+  {
+   "fecha": "2026-12-16",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
   }
  ],
  "eventos_crudos": [
@@ -86,6 +96,20 @@
    "sesion": "Sesión Ordinaria 10 del Período 148",
    "periodo": 148,
    "fecha": "2026-06-25"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
   }
  ],
  "documentos": [
@@ -108,8 +132,13 @@
    "seccion": "Despachos",
    "nombre": "Despacho de Comisión (12/16/2026)",
    "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11194",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=upTezbIJlZ0="
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=46668%2FL%2F26",
- "recolectado": "2026-12-16T16:55:20.772001-03:00"
+ "recolectado": "2026-12-17T13:30:47.001860-03:00"
 }

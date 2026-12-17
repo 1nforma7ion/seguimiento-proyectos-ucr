@@ -1,7 +1,7 @@
 {
  "numero": "49024/L/26",
  "tipo": "ley",
- "extracto": "Proyecto de Ley, iniciado por los Legisladores Quaglino, Navarro Alegre, Acuña, Lorenzo, Chamorro, Juez, Martoccia, Gispert, Gloria Pereyra, Figueroa, Tévez, Presas, Szpanin, Nigro, Austin, Ferrero, Nicolás, Gudiño, Mansilla, Rinaldi, Busso, Torres Lima, Limia, Bisotto, Grich, Bottasso, Bría, Molina, Ovejeros, Stella Peralta, Jurich, Russo, Ceballos Recalde, Alesandri, Bruno, Agost Carreño, Contrera, Rossi y Agüero, estableciendo la prevención, abordaje y erradicación de toda forma de discriminación; promoviendo la igualdad real de oportunidades y de trato, el respeto por la dignidad humana, la convivencia democrática y una cultura basada en la diversidad y la inclusión.",
+ "extracto": "Proyecto de Ley, iniciado por los Legisladores Quaglino, Navarro Alegre, Acuña, Lorenzo, Chamorro, Juez, Martoccia, Gispert, Gloria Pereyra, Figueroa, Tévez, Presas, Szpanin, Nigro, Austin, Ferrero, Nicolás, Gudiño, Mansilla, Rinaldi, Busso, Torres Lima, Limia, Bisotto, Grich, Bottasso, Bría, Molina, Ovejeros, Stella Peralta, Jurich, Russo, Ceballos Recalde, Alesandri, Bruno, Agost Carreño, Contrera, Rossi, Agüero y Almada, estableciendo la prevención, abordaje y erradicación de toda forma de discriminación; promoviendo la igualdad real de oportunidades y de trato, el respeto por la dignidad humana, la convivencia democrática y una cultura basada en la diversidad y la inclusión.",
  "tema": "Estableciendo la prevención, abordaje y erradicación de toda forma de discriminación; promoviendo la igualdad real de oportunidades y de trato, el respeto por la dignidad humana, la convivencia democrática y una cultura basada en la diversidad y la inclusión.",
  "titulo": "Prevención, abordaje y erradicación de toda forma de discriminación",
  "autores": [
@@ -52,17 +52,17 @@
   "Legislación General"
  ],
  "estado": {
-  "etapa": 3,
-  "etapa_nombre": "Con dictamen de comisión",
-  "resultado": null,
-  "sobre_tablas": false,
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
   "ingreso": "2026-12-09",
   "ultimo_movimiento": {
-   "fecha": "2026-12-09",
-   "texto": "Pasó a estudio en comisión"
+   "fecha": "2026-12-16",
+   "texto": "Fue aprobado"
   },
-  "caduca_el": "2027-12-09",
-  "fecha_resultado": null
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-16"
  },
  "desconocidos": [],
  "linea_tiempo": [
@@ -85,6 +85,16 @@
    "fecha": "2026-12-09",
    "texto": "Pasó a estudio en comisión",
    "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": "2026-12-16",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 22 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
   }
  ],
  "eventos_crudos": [
@@ -115,6 +125,20 @@
    "sesion": "Sesión Ordinaria 21 del Período 148",
    "periodo": 148,
    "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 22 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
   }
  ],
  "documentos": [
@@ -122,8 +146,13 @@
    "seccion": "Despachos",
    "nombre": "Despacho de Comisión (12/16/2026)",
    "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11196",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=YzgVvlrtz48="
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49024%2FL%2F26",
- "recolectado": "2026-12-16T16:55:20.772001-03:00"
+ "recolectado": "2026-12-17T13:30:47.001860-03:00"
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T16:55:20.772001-03:00",
+ "generado": "2026-12-17T13:30:47.001860-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -52639,17 +52639,17 @@
    "n_autores": 8,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2025-04-09",
     "ultimo_movimiento": {
-     "fecha": "2026-04-20",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-16",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-04-20",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-16"
    }
   },
   "42196/R/25": {
@@ -98556,17 +98556,17 @@
    "n_autores": 12,
    "principal": "carignano",
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-06-25",
     "ultimo_movimiento": {
-     "fecha": "2026-06-25",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-16",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-06-25",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-16"
    }
   },
   "46669/L/26": {
@@ -106181,17 +106181,17 @@
    "n_autores": 2,
    "principal": "austin",
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-08-05",
     "ultimo_movimiento": {
-     "fecha": "2026-08-05",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-16",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-08-05",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-16"
    }
   },
   "47282/D/26": {
@@ -123065,17 +123065,17 @@
    "n_autores": 40,
    "principal": null,
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-12-09",
     "ultimo_movimiento": {
-     "fecha": "2026-12-09",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-16",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-12-09",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-16"
    }
   },
   "49026/L/26": {
@@ -123470,17 +123470,17 @@
    "n_autores": 1,
    "principal": "carignano",
    "estado": {
-    "etapa": 1,
-    "etapa_nombre": "Presentado",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2026-12-16",
     "ultimo_movimiento": {
      "fecha": "2026-12-16",
-     "texto": "Se informó en la sesión (tomó estado parlamentario)"
+     "texto": "Se archivó"
     },
     "caduca_el": null,
-    "fecha_resultado": null
+    "fecha_resultado": "2026-12-16"
    }
   },
   "49087/D/26": {
@@ -123676,17 +123676,17 @@
    "n_autores": 1,
    "principal": "szpanin",
    "estado": {
-    "etapa": 1,
-    "etapa_nombre": "Presentado",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2026-12-16",
     "ultimo_movimiento": {
      "fecha": "2026-12-16",
-     "texto": "Se informó en la sesión (tomó estado parlamentario)"
+     "texto": "Se archivó"
     },
     "caduca_el": null,
-    "fecha_resultado": null
+    "fecha_resultado": "2026-12-16"
    }
   },
   "49102/D/26": {
@@ -123856,17 +123856,17 @@
    "n_autores": 1,
    "principal": "saliba",
    "estado": {
-    "etapa": 1,
-    "etapa_nombre": "Presentado",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2026-12-16",
     "ultimo_movimiento": {
      "fecha": "2026-12-16",
-     "texto": "Se informó en la sesión (tomó estado parlamentario)"
+     "texto": "Se archivó"
     },
     "caduca_el": null,
-    "fecha_resultado": null
+    "fecha_resultado": "2026-12-16"
    }
   },
   "49118/D/26": {
@@ -123906,16 +123906,16 @@
    "n_autores": 1,
    "principal": "austin",
    "estado": {
-    "etapa": 1,
-    "etapa_nombre": "Presentado",
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
     "resultado": null,
     "sobre_tablas": false,
     "ingreso": "2026-12-16",
     "ultimo_movimiento": {
      "fecha": "2026-12-16",
-     "texto": "Se informó en la sesión (tomó estado parlamentario)"
+     "texto": "Pasó a estudio en comisión"
     },
-    "caduca_el": null,
+    "caduca_el": "2027-12-16",
     "fecha_resultado": null
    }
   },
@@ -124316,17 +124316,17 @@
    "n_autores": 1,
    "principal": "gvozdenovich",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2026-12-16",
     "ultimo_movimiento": {
      "fecha": "2026-12-16",
-     "texto": "Pasó a estudio en comisión"
+     "texto": "Se archivó"
     },
-    "caduca_el": "2027-12-16",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-16"
    }
   }
  },
