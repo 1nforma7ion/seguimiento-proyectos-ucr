@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T12:41:30.606359-03:00",
+ "generado": "2026-12-21T16:48:28.083924-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -10610,12 +10610,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2023-12-20",
     "ultimo_movimiento": {
      "fecha": "2024-12-20",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2024-12-20"
@@ -11131,12 +11131,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2023-12-27",
     "ultimo_movimiento": {
      "fecha": "2024-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2024-12-27"
@@ -11155,12 +11155,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2023-12-27",
     "ultimo_movimiento": {
      "fecha": "2024-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2024-12-27"
@@ -11181,12 +11181,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2023-12-27",
     "ultimo_movimiento": {
      "fecha": "2024-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2024-12-27"
@@ -11234,12 +11234,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2023-12-27",
     "ultimo_movimiento": {
      "fecha": "2024-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2024-12-27"
@@ -11312,12 +11312,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2023-12-27",
     "ultimo_movimiento": {
      "fecha": "2024-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2024-12-27"
@@ -42734,12 +42734,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-27",
     "ultimo_movimiento": {
      "fecha": "2025-11-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-27"
@@ -42813,12 +42813,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-27",
     "ultimo_movimiento": {
      "fecha": "2025-11-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-27"
@@ -42917,12 +42917,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-20",
     "ultimo_movimiento": {
      "fecha": "2025-11-20",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-20"
@@ -43020,12 +43020,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-27",
     "ultimo_movimiento": {
      "fecha": "2025-11-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-27"
@@ -43213,12 +43213,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-27",
     "ultimo_movimiento": {
      "fecha": "2025-11-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-27"
@@ -43267,12 +43267,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-27",
     "ultimo_movimiento": {
      "fecha": "2025-11-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-27"
@@ -43319,12 +43319,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-27",
     "ultimo_movimiento": {
      "fecha": "2025-11-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-27"
@@ -43812,12 +43812,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -43867,12 +43867,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -43894,12 +43894,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -43959,12 +43959,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -44224,12 +44224,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -44296,12 +44296,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -44529,12 +44529,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -44558,12 +44558,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -44587,12 +44587,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -45005,12 +45005,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
      "fecha": "2025-12-12",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-12"
@@ -45276,12 +45276,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-18",
     "ultimo_movimiento": {
      "fecha": "2025-12-18",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-18"
@@ -45330,12 +45330,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-18",
     "ultimo_movimiento": {
      "fecha": "2025-12-18",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-18"
@@ -45358,15 +45358,15 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-27",
     "ultimo_movimiento": {
-     "fecha": "2025-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "fecha": "2025-12-18",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
-    "fecha_resultado": "2025-12-27"
+    "fecha_resultado": "2025-12-18"
    }
   },
   "41515/R/24": {
@@ -45384,12 +45384,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-18",
     "ultimo_movimiento": {
      "fecha": "2025-12-18",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-18"
@@ -45410,12 +45410,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-18",
     "ultimo_movimiento": {
      "fecha": "2025-12-18",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-18"
@@ -45436,12 +45436,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-18",
     "ultimo_movimiento": {
      "fecha": "2025-12-18",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-18"
@@ -45462,12 +45462,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-18",
     "ultimo_movimiento": {
      "fecha": "2025-12-18",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-18"
@@ -45488,12 +45488,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-27",
     "ultimo_movimiento": {
      "fecha": "2025-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-27"
@@ -45514,12 +45514,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-27",
     "ultimo_movimiento": {
      "fecha": "2025-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-27"
@@ -45540,12 +45540,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-27",
     "ultimo_movimiento": {
      "fecha": "2025-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-27"
@@ -45566,12 +45566,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-27",
     "ultimo_movimiento": {
      "fecha": "2025-12-27",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-12-27"

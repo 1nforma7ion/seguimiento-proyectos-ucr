@@ -1,9 +1,6 @@
 {
- "ultima_corrida": "2026-12-20T12:41:30.606359-03:00",
- "ultima_actualizacion_ok": "2026-12-20T12:41:30.606359-03:00",
+ "ultima_corrida": "2026-12-21T16:48:28.083924-03:00",
+ "ultima_actualizacion_ok": "2026-12-21T16:48:28.083924-03:00",
  "ok": true,
- "advertencias": [
-  "No se pudo leer el expediente 46751/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 46752/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
- ]
+ "advertencias": []
 }

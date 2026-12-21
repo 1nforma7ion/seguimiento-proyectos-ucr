@@ -11,12 +11,12 @@
  "estado": {
   "etapa": 4,
   "etapa_nombre": "Resultado",
-  "resultado": "caduco",
+  "resultado": "archivado",
   "sobre_tablas": false,
   "ingreso": "2023-12-27",
   "ultimo_movimiento": {
    "fecha": "2024-12-27",
-   "texto": "Caducó: pasaron 12 meses sin tratarse"
+   "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
   },
   "caduca_el": null,
   "fecha_resultado": "2024-12-27"
@@ -46,6 +46,11 @@
   {
    "fecha": "2024-12-27",
    "texto": "Caducó: pasaron 12 meses sin tratarse",
+   "detalle": null
+  },
+  {
+   "fecha": "2024-12-27",
+   "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
    "detalle": null
   }
  ],
@@ -84,9 +89,16 @@
    "sesion": null,
    "periodo": null,
    "fecha": "2024-12-27"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Archivado por Art 111",
+   "sesion": null,
+   "periodo": null,
+   "fecha": "2024-12-27"
   }
  ],
  "documentos": [],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=38477%2FN%2F23",
- "recolectado": "2026-11-24T14:23:06.892381-03:00"
+ "recolectado": "2026-12-21T16:48:28.083924-03:00"
 }
