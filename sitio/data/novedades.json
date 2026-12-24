@@ -504,6 +504,38 @@
   "orden": 3
  },
  {
+  "numero": "49178/D/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48882/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48879/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
+  "numero": "48739/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
   "numero": "45067/D/25",
   "fecha": "2026-12-17",
   "texto": "Caducó: pasaron 12 meses sin tratarse",
