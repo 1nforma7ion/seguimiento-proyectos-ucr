@@ -1,0 +1,84 @@
+{
+ "numero": "49235/L/26",
+ "tipo": "ley",
+ "extracto": "Proyecto de Ley, iniciado por el Legislador Grich, adhiriendo a la Ley Nacional N° 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea.",
+ "tema": "Adhiriendo a la Ley Nacional N° 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea.",
+ "titulo": "Adhesión a la Ley Nacional N° 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en…",
+ "autores": [
+  "Grich, Ariel Denis"
+ ],
+ "comisiones": [
+  "Adicciones y Culto",
+  "Educación",
+  "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia"
+ ],
+ "estado": {
+  "etapa": 2,
+  "etapa_nombre": "En estudio en comisión",
+  "resultado": null,
+  "sobre_tablas": false,
+  "ingreso": "2026-12-23",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-23",
+   "texto": "Pasó a estudio en comisión"
+  },
+  "caduca_el": "2027-12-23",
+  "fecha_resultado": null
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-23",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Pasó a estudio en comisión",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "En Comisión",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49235%2FL%2F26",
+ "recolectado": "2026-12-24T14:15:13.550978-03:00"
+}

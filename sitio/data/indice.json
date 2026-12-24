@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T14:14:55.839698-03:00",
+ "generado": "2026-12-24T14:15:13.550978-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -442,7 +442,10 @@
     "49026/L/26",
     "49044/D/26",
     "49130/N/26",
-    "49154/D/26"
+    "49154/D/26",
+    "49208/R/26",
+    "49224/D/26",
+    "49225/N/26"
    ]
   },
   {
@@ -1482,7 +1485,9 @@
     "49024/L/26",
     "49044/D/26",
     "49154/D/26",
-    "49184/R/26"
+    "49184/R/26",
+    "49240/R/26",
+    "49249/N/26"
    ]
   },
   {
@@ -2251,7 +2256,8 @@
     "49159/R/26",
     "49161/R/26",
     "49167/D/26",
-    "49168/D/26"
+    "49168/D/26",
+    "49218/R/26"
    ]
   },
   {
@@ -4440,7 +4446,10 @@
     "49107/D/26",
     "49110/D/26",
     "49134/L/26",
-    "49154/D/26"
+    "49154/D/26",
+    "49196/D/26",
+    "49228/D/26",
+    "49235/L/26"
    ]
   },
   {
@@ -5349,7 +5358,14 @@
     "48872/D/26",
     "48990/R/26",
     "49154/D/26",
-    "49185/N/26"
+    "49185/N/26",
+    "49200/R/26",
+    "49201/R/26",
+    "49202/R/26",
+    "49203/R/26",
+    "49205/R/26",
+    "49209/D/26",
+    "49250/R/26"
    ]
   },
   {
@@ -6205,7 +6221,10 @@
     "48936/L/26",
     "48979/D/26",
     "48980/D/26",
-    "49154/D/26"
+    "49154/D/26",
+    "49199/R/26",
+    "49208/R/26",
+    "49248/D/26"
    ]
   },
   {
@@ -6602,7 +6621,8 @@
     "49012/L/26",
     "49024/L/26",
     "49044/D/26",
-    "49154/D/26"
+    "49154/D/26",
+    "49241/D/26"
    ]
   },
   {
@@ -8318,7 +8338,8 @@
     "49116/N/26",
     "49134/L/26",
     "49141/D/26",
-    "49154/D/26"
+    "49154/D/26",
+    "49239/D/26"
    ]
   },
   {
@@ -9908,7 +9929,8 @@
     "49027/D/26",
     "49052/D/26",
     "49102/D/26",
-    "49154/D/26"
+    "49154/D/26",
+    "49233/D/26"
    ]
   }
  ],
@@ -124327,6 +124349,555 @@
     },
     "caduca_el": null,
     "fecha_resultado": "2026-12-16"
+   }
+  },
+  "49196/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el 40º aniversario de Radio Adelia María \"La Radio del Pueblo\"",
+   "desc": "Expresando beneplácito por el 40º aniversario de Radio Adelia María \"La Radio del Pueblo\", de la localidad de Adelia María, Dpto. Río Cuarto, conmemorado el día 17 de diciembre.",
+   "autores_bloque": [
+    "grich"
+   ],
+   "comisiones": [
+    "Transporte y Comunicaciones"
+   ],
+   "n_autores": 1,
+   "principal": "grich",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49199/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido al Poder Ejecutivo que disponga el mejoramiento de la oferta y las condiciones de las prestaciones de…",
+   "desc": "Solicitando al Poder Ejecutivo disponga el mejoramiento de la oferta y las condiciones de las prestaciones de Salud Mental en el Hospital Aurelio Crespo, establecimiento médico de cabecera en el Dpto. Cruz del Eje.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Salud"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49200/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido al Poder Ejecutivo que disponga medidas la reparación de la Ruta Provincial Nº 17",
+   "desc": "Solicitando al Poder Ejecutivo disponga medidas la reparación de la Ruta Provincial Nº 17, en el tramo que une las localidades de Obispo Trejo y La Puerta, Dpto. Río Primero, atento a las inundaciones e importantes anegamientos registrados en el sector.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49201/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre las inundaciones en el Norte del Dpto. Rio Primero",
+   "desc": "Solicitando al Poder Ejecutivo informe (art.. 102 C.P.) sobre aspectos referidos a las inundaciones en el Norte del Dpto. Rio Primero, especialmente en la Ruta Provincial Nº 17, que une las localidades de Obispo Trejo y la Puerta.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49202/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido al Poder Ejecutivo que disponga medidas para solucionar la falta de agua potable de los parajes Villa…",
+   "desc": "Solicitando al Poder Ejecutivo disponga medidas para solucionar la falta de agua potable de los parajes Villa la Candelaria Norte, Pozo de la Olla, Del Simbol y Laguna del Suncho, en el Dpto. Río Seco.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Obras Públicas y Vivienda"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49203/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido al Ministerio de Infraestructura y Servicios Públicos que disponga una apoyatura de emergencia…",
+   "desc": "Solicitando al Ministerio de Infraestructura y Servicios Públicos disponga una apoyatura de emergencia acompañando los trabajos que realiza el Consorcio Caminero de Río Seco ante la difícil situación de los caminos rurales de la región.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49205/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre el estado actual y los plazos de ejecución de la obra en la Ruta Provincial N° 28",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre el estado actual y los plazos de ejecución de la obra en la Ruta Provincial N° 28, Camino de los Túneles de Taninga, Dpto. Pocho.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Infraestructura y Servicios Públicos"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49208/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre programas, servicios o dispositivos provinciales que brinden acompañamiento y…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre programas, servicios o dispositivos provinciales que brinden acompañamiento y seguimiento a las personas con padecimientos de salud mental.",
+   "autores_bloque": [
+    "austin",
+    "luna"
+   ],
+   "comisiones": [
+    "Salud"
+   ],
+   "n_autores": 2,
+   "principal": "luna",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49209/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Preocupación por la resolución del Juzgado de Segunda Nominación de Marcos Juárez",
+   "desc": "Expresando preocupación por la resolución del Juzgado de Segunda Nominación de Marcos Juárez, que dispuso su inhibición para continuar interviniendo en el concurso preventivo de METALFOR S.A. y ordenó la remisión de las actuaciones a los tribunales de Córdoba Capital.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49218/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre riesgo ambiental, especialmente en el Dpto. Marcos Juárez",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos referidos a riesgo ambiental, especialmente en el Dpto. Marcos Juárez, atendiendo el informe de Diagnóstico Ambiental de 2024.",
+   "autores_bloque": [
+    "carignano"
+   ],
+   "comisiones": [
+    "Ambiente y Recursos Renovables",
+    "Salud"
+   ],
+   "n_autores": 1,
+   "principal": "carignano",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49224/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por la labor desarrollada por el Club Asia en Córdoba y su sistema de becas de intercambio",
+   "desc": "Expresando beneplácito por la labor desarrollada por el Club Asia en Córdoba y su sistema de becas de intercambio.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49225/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de giro a la comisión de Asuntos Municipales y Comunales del proyecto de Ley Nº 48452/L/26",
+   "desc": "Nota remitida por la Legisladora Austin, solicitando el giro a la comisión de Asuntos Municipales y Comunales del proyecto de Ley Nº 48452/L/26, modificatorio de las leyes nros. 8102 y 8234.",
+   "autores_bloque": [
+    "austin"
+   ],
+   "comisiones": [
+    "Asuntos Constitucionales, Justicia y Acuerdos"
+   ],
+   "n_autores": 1,
+   "principal": "austin",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49228/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el 25º aniversario del Taller Protegido “El Delfín” Asociación Civil",
+   "desc": "Expresando beneplácito por el 25º aniversario del Taller Protegido “El Delfín” Asociación Civil, de la localidad de Adelia María, Dpto. Río Cuarto.",
+   "autores_bloque": [
+    "grich"
+   ],
+   "comisiones": [
+    "Promoción de Derechos de Personas con Discapacidad"
+   ],
+   "n_autores": 4,
+   "principal": null,
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49233/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por el 59º Festival Nacional de Folclore en el Agua",
+   "desc": "Expresando beneplácito por el 59º Festival Nacional de Folclore en el Agua, que se llevará a cabo del 8 al 10 de enero en la ciudad de Villa del Rosario, Dpto. Río Segundo.",
+   "autores_bloque": [
+    "valiente"
+   ],
+   "comisiones": [
+    "Cultura"
+   ],
+   "n_autores": 1,
+   "principal": "valiente",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49235/L/26": {
+   "tipo": "ley",
+   "titulo": "Adhesión a la Ley Nacional N° 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en…",
+   "desc": "Adhiriendo a la Ley Nacional N° 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea.",
+   "autores_bloque": [
+    "grich"
+   ],
+   "comisiones": [
+    "Adicciones y Culto",
+    "Educación",
+    "Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia"
+   ],
+   "n_autores": 1,
+   "principal": "grich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49239/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento a la Sra. Graciela Argüello, periodista de LV22 Radio Huinca Renancó",
+   "desc": "Reconociendo a la Sra. Graciela Argüello, periodista de LV22 Radio Huinca Renancó, por sus 40 años de trayectoria en el ejercicio del periodismo en la región del departamento General Roca.",
+   "autores_bloque": [
+    "saliba"
+   ],
+   "comisiones": [
+    "Transporte y Comunicaciones"
+   ],
+   "n_autores": 1,
+   "principal": "saliba",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49240/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre la aplicación del aporte solidario previsto en el artículo 58 de la Ley Nº 8024 a…",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre aspectos relacionados a la aplicación del aporte solidario previsto en el artículo 58 de la Ley Nº 8024 a jubilados, retirados y pensionados provinciales que perciben, además, un beneficio otorgado por una caja de previsión para profesionales.",
+   "autores_bloque": [
+    "bria"
+   ],
+   "comisiones": [
+    "Legislación del Trabajo, Previsión y Seguridad Social",
+    "Economia y Presupuesto"
+   ],
+   "n_autores": 1,
+   "principal": "bria",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
+   }
+  },
+  "49241/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Beneplácito por la conmemoración del 248º aniversario de la localidad de Simbolar",
+   "desc": "Expresando beneplácito por la conmemoración del 248º aniversario de la localidad de Simbolar, Dpto. Totoral, a celebrarse el día 26 de diciembre.",
+   "autores_bloque": [
+    "molina"
+   ],
+   "comisiones": [
+    "Asuntos Municipales y Comunales"
+   ],
+   "n_autores": 1,
+   "principal": "molina",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49248/D/26": {
+   "tipo": "declaracion",
+   "titulo": "Reconocimiento a Mijael Urfalian, joven piloto de motocross oriundo de la ciudad de Cruz del Eje",
+   "desc": "Reconociendo a Mijael Urfalian, joven piloto de motocross oriundo de la ciudad de Cruz del Eje, por la obtención del Campeonato Argentino en la categoría 85 cc.",
+   "autores_bloque": [
+    "luna"
+   ],
+   "comisiones": [
+    "Deportes"
+   ],
+   "n_autores": 1,
+   "principal": "luna",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49249/N/26": {
+   "tipo": "otros",
+   "titulo": "Pedido de licencia en su cargo desde el día 23 de diciembre de 2026 hasta el 23 de enero de 2027",
+   "desc": "Nota remitida por el Legislador Bría, solicitando licencia en su cargo desde el día 23 de diciembre de 2026 hasta el 23 de enero de 2027, conforme al art. 15 del R.I.",
+   "autores_bloque": [
+    "bria"
+   ],
+   "comisiones": [],
+   "n_autores": 1,
+   "principal": "bria",
+   "estado": {
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "rechazado",
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "No fue aprobado (rechazado)"
+    },
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
+   }
+  },
+  "49250/R/26": {
+   "tipo": "resolucion",
+   "titulo": "Pedido de informes sobre los motivos por los cuáles",
+   "desc": "Solicitando al Poder Ejecutivo informe (art. 102 C.P.) sobre los motivos por los cuáles, a la fecha, no se ha implementado ni anunciado formalmente el Operativo de Seguridad de Verano correspondiente a la temporada 2026-2027.",
+   "autores_bloque": [
+    "gvozdenovich"
+   ],
+   "comisiones": [
+    "Seguridad"
+   ],
+   "n_autores": 1,
+   "principal": "gvozdenovich",
+   "estado": {
+    "etapa": 2,
+    "etapa_nombre": "En estudio en comisión",
+    "resultado": null,
+    "sobre_tablas": false,
+    "ingreso": "2026-12-23",
+    "ultimo_movimiento": {
+     "fecha": "2026-12-23",
+     "texto": "Pasó a estudio en comisión"
+    },
+    "caduca_el": "2027-12-23",
+    "fecha_resultado": null
    }
   }
  },

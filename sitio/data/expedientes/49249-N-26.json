@@ -1,0 +1,80 @@
+{
+ "numero": "49249/N/26",
+ "tipo": "otros",
+ "extracto": "Nota remitida por el Legislador Bría, solicitando licencia en su cargo desde el día 23 de diciembre de 2026 hasta el 23 de enero de 2027, conforme al art. 15 del R.I.",
+ "tema": "Nota remitida por el Legislador Bría, solicitando licencia en su cargo desde el día 23 de diciembre de 2026 hasta el 23 de enero de 2027, conforme al art. 15 del R.I.",
+ "titulo": "Pedido de licencia en su cargo desde el día 23 de diciembre de 2026 hasta el 23 de enero de 2027",
+ "autores": [
+  "Bria, Jose Alberto"
+ ],
+ "comisiones": [],
+ "estado": {
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "rechazado",
+  "sobre_tablas": false,
+  "ingreso": "2026-12-23",
+  "ultimo_movimiento": {
+   "fecha": "2026-12-23",
+   "texto": "No fue aprobado (rechazado)"
+  },
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-23"
+ },
+ "desconocidos": [],
+ "linea_tiempo": [
+  {
+   "fecha": "2026-12-23",
+   "texto": "Se presentó el proyecto",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató por Art. 109 del Reglamento",
+   "detalle": null
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Se informó en la sesión (tomó estado parlamentario)",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "No fue aprobado (rechazado)",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  }
+ ],
+ "eventos_crudos": [
+  {
+   "tipo": "Estado",
+   "valor": "Ingresado",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Art 109 RI",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Estado Parlamentario",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Rechazado",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  }
+ ],
+ "documentos": [],
+ "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=49249%2FN%2F26",
+ "recolectado": "2026-12-24T14:15:13.550978-03:00"
+}
