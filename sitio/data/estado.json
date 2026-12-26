@@ -1,15 +1,19 @@
 {
- "ultima_corrida": "2026-12-25T16:04:46.780179-03:00",
+ "ultima_corrida": "2026-12-26T13:20:00.392741-03:00",
  "ultima_actualizacion_ok": "2026-12-25T16:04:46.780179-03:00",
- "ok": true,
+ "ok": false,
  "advertencias": [
-  "No se pudo leer el expediente 45723/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 45725/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 45986/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 45987/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48036/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48037/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48447/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48452/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
+  "La corrida falló: el portal parece caído (no respondió después de 3 esperas): El portal de la Legislatura está fuera de servicio (devuelve su página de error interno)",
+  "No se pudo leer el expediente 45171/L/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 45174/L/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 45866/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 45877/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 47256/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 47905/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 47910/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 48289/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 48290/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 48595/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 48597/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
  ]
 }
