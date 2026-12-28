@@ -1,4 +1,19 @@
 {
+ "148-3-especial": {
+  "fecha": "2026-09-22",
+  "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=eKJ7eHVuMJY=",
+  "fuente": "taquigrafica"
+ },
+ "148-16-ordinaria": {
+  "fecha": "2026-09-22",
+  "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=gG3nenNi3xk=",
+  "fuente": "taquigrafica"
+ },
+ "148-15-ordinaria": {
+  "fecha": "2026-09-02",
+  "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=tsB3ASszE9k=",
+  "fuente": "taquigrafica"
+ },
  "148-14-ordinaria": {
   "fecha": "2026-08-26",
   "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=5p8FCUg7kkg=",
@@ -552,21 +567,6 @@
  "148-18-ordinaria": {
   "fecha": "2026-10-29",
   "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=O5L4wJNECQM=",
-  "fuente": "taquigrafica"
- },
- "148-16-ordinaria": {
-  "fecha": "2026-09-22",
-  "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=gG3nenNi3xk=",
-  "fuente": "taquigrafica"
- },
- "148-3-especial": {
-  "fecha": "2026-09-22",
-  "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=eKJ7eHVuMJY=",
-  "fuente": "taquigrafica"
- },
- "148-15-ordinaria": {
-  "fecha": "2026-09-02",
-  "url": "https://gld.legislaturacba.gob.ar/Publics/Taquigrafica.aspx?id=tsB3ASszE9k=",
   "fuente": "taquigrafica"
  },
  "148-1-apertura de periodo legislativo": {

@@ -1,15 +1,9 @@
 {
- "ultima_corrida": "2026-12-27T18:36:22.405691-03:00",
- "ultima_actualizacion_ok": "2026-12-27T18:36:22.405691-03:00",
+ "ultima_corrida": "2026-12-28T17:48:54.098971-03:00",
+ "ultima_actualizacion_ok": "2026-12-28T17:48:54.098971-03:00",
  "ok": true,
  "advertencias": [
-  "No se pudo leer el expediente 41864/R/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 41890/R/25 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 45613/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 45614/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 46089/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 46090/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 47544/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
-  "No se pudo leer el expediente 48405/R/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
+  "No se pudo leer el expediente 48180/D/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))",
+  "No se pudo leer el expediente 48208/L/26 (El portal de la Legislatura está fuera de servicio (devuelve su página de error interno))"
  ]
 }

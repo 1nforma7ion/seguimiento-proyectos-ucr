@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T18:36:22.405691-03:00",
+ "generado": "2026-12-28T17:48:54.098971-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -40869,17 +40869,17 @@
    "n_autores": 8,
    "principal": "szpanin",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-13",
     "ultimo_movimiento": {
-     "fecha": "2025-12-23",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-23",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "41030/D/24": {
@@ -42090,17 +42090,17 @@
    "n_autores": 16,
    "principal": "saliba",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-20",
     "ultimo_movimiento": {
-     "fecha": "2025-12-17",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-17",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-17",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-17"
    }
   },
   "41150/R/24": {
@@ -42222,17 +42222,17 @@
    "n_autores": 1,
    "principal": "szpanin",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-20",
     "ultimo_movimiento": {
-     "fecha": "2025-12-23",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-23",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "41157/D/24": {
@@ -42464,12 +42464,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-20",
     "ultimo_movimiento": {
      "fecha": "2025-11-20",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-20"
@@ -42490,12 +42490,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-20",
     "ultimo_movimiento": {
      "fecha": "2025-11-20",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-20"
@@ -42542,12 +42542,12 @@
    "estado": {
     "etapa": 4,
     "etapa_nombre": "Resultado",
-    "resultado": "caduco",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-20",
     "ultimo_movimiento": {
      "fecha": "2025-11-20",
-     "texto": "Caducó: pasaron 12 meses sin tratarse"
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
     "caduca_el": null,
     "fecha_resultado": "2025-11-20"
@@ -44217,17 +44217,17 @@
    "n_autores": 1,
    "principal": "briner",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-12-12",
     "ultimo_movimiento": {
-     "fecha": "2025-12-17",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-17",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-17",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-17"
    }
   },
   "41361/R/24": {
@@ -82907,17 +82907,17 @@
    "n_autores": 1,
    "principal": "valiente",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-23",
     "ultimo_movimiento": {
-     "fecha": "2025-12-23",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-23",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "45082/N/25": {
@@ -82931,17 +82931,17 @@
    "n_autores": 1,
    "principal": "szpanin",
    "estado": {
-    "etapa": 1,
-    "etapa_nombre": "Presentado",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-23",
     "ultimo_movimiento": {
      "fecha": "2025-12-23",
-     "texto": "Quedó reservado en Secretaría Legislativa"
+     "texto": "Se archivó"
     },
     "caduca_el": null,
-    "fecha_resultado": null
+    "fecha_resultado": "2025-12-23"
    }
   },
   "45087/R/25": {
@@ -82957,17 +82957,17 @@
    "n_autores": 1,
    "principal": "contrera",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-23",
     "ultimo_movimiento": {
-     "fecha": "2025-12-23",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-23",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "45091/R/25": {
@@ -82983,17 +82983,17 @@
    "n_autores": 1,
    "principal": "gvozdenovich",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-23",
     "ultimo_movimiento": {
-     "fecha": "2025-12-23",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-23",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "45093/R/25": {
@@ -83010,17 +83010,17 @@
    "n_autores": 2,
    "principal": "bria",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-23",
     "ultimo_movimiento": {
-     "fecha": "2025-12-23",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-23",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "45105/L/25": {
@@ -83062,17 +83062,17 @@
    "n_autores": 1,
    "principal": "szpanin",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-23",
     "ultimo_movimiento": {
-     "fecha": "2025-12-23",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-23",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "45108/D/25": {
@@ -119672,17 +119672,17 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-11-18",
     "ultimo_movimiento": {
-     "fecha": "2026-12-09",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-11-18",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    },
    "origen": "ejecutivo"
   },
@@ -119699,17 +119699,17 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-11-18",
     "ultimo_movimiento": {
-     "fecha": "2026-12-09",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-11-18",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    },
    "origen": "ejecutivo"
   },
@@ -119726,17 +119726,17 @@
    "n_autores": 0,
    "principal": null,
    "estado": {
-    "etapa": 3,
-    "etapa_nombre": "Con dictamen de comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-11-18",
     "ultimo_movimiento": {
-     "fecha": "2026-12-09",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-11-18",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    },
    "origen": "ejecutivo"
   },
@@ -122875,23 +122875,22 @@
    ],
    "comisiones": [
     "Asuntos Municipales y Comunales",
-    "Legislación General",
-    "Asuntos Constitucionales, Justicia y Acuerdos"
+    "Legislación General"
    ],
    "n_autores": 1,
    "principal": "molina",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
-    "sobre_tablas": false,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "aprobado",
+    "sobre_tablas": true,
     "ingreso": "2026-12-09",
     "ultimo_movimiento": {
-     "fecha": "2026-12-09",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-23",
+     "texto": "Fue aprobado"
     },
-    "caduca_el": "2027-12-09",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-23"
    }
   },
   "49014/L/26": {

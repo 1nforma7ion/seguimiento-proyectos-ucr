@@ -512,6 +512,14 @@
   "orden": 4
  },
  {
+  "numero": "49012/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 4
+ },
+ {
   "numero": "48882/L/26",
   "fecha": "2026-12-23",
   "texto": "Fue aprobado",
@@ -528,6 +536,54 @@
   "orden": 4
  },
  {
+  "numero": "48746/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Pasó a segunda lectura",
+  "corto": "Segunda lectura",
+  "clase": "tramite",
+  "orden": 7
+ },
+ {
+  "numero": "48746/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 8
+ },
+ {
+  "numero": "48745/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Pasó a segunda lectura",
+  "corto": "Segunda lectura",
+  "clase": "tramite",
+  "orden": 7
+ },
+ {
+  "numero": "48745/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 8
+ },
+ {
+  "numero": "48744/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Pasó a segunda lectura",
+  "corto": "Segunda lectura",
+  "clase": "tramite",
+  "orden": 7
+ },
+ {
+  "numero": "48744/L/26",
+  "fecha": "2026-12-23",
+  "texto": "Fue aprobado",
+  "corto": "Aprobado",
+  "clase": "buena",
+  "orden": 8
+ },
+ {
   "numero": "48739/L/26",
   "fecha": "2026-12-23",
   "texto": "Fue aprobado",
@@ -536,6 +592,118 @@
   "orden": 4
  },
  {
+  "numero": "45106/L/25",
+  "fecha": "2026-12-23",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "45106/L/25",
+  "fecha": "2026-12-23",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "45093/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "45093/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "45091/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "45091/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "45087/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "45087/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "45081/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 4
+ },
+ {
+  "numero": "45081/R/25",
+  "fecha": "2026-12-23",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 5
+ },
+ {
+  "numero": "41156/R/24",
+  "fecha": "2026-12-23",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 10
+ },
+ {
+  "numero": "41156/R/24",
+  "fecha": "2026-12-23",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 11
+ },
+ {
+  "numero": "41029/R/24",
+  "fecha": "2026-12-23",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 10
+ },
+ {
+  "numero": "41029/R/24",
+  "fecha": "2026-12-23",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 11
+ },
+ {
   "numero": "45067/D/25",
   "fecha": "2026-12-17",
   "texto": "Caducó: pasaron 12 meses sin tratarse",
@@ -598,6 +766,38 @@
   "corto": "Se archivó",
   "clase": "mala",
   "orden": 5
+ },
+ {
+  "numero": "41358/L/24",
+  "fecha": "2026-12-17",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 10
+ },
+ {
+  "numero": "41358/L/24",
+  "fecha": "2026-12-17",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 11
+ },
+ {
+  "numero": "41145/L/24",
+  "fecha": "2026-12-17",
+  "texto": "Caducó: pasaron 12 meses sin tratarse",
+  "corto": "Caducó",
+  "clase": "mala",
+  "orden": 10
+ },
+ {
+  "numero": "41145/L/24",
+  "fecha": "2026-12-17",
+  "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)",
+  "corto": "Se archivó",
+  "clase": "mala",
+  "orden": 11
  },
  {
   "numero": "49185/N/26",

@@ -11,17 +11,17 @@
   "Asuntos Constitucionales, Justicia y Acuerdos"
  ],
  "estado": {
-  "etapa": 3,
-  "etapa_nombre": "Con dictamen de comisión",
-  "resultado": null,
-  "sobre_tablas": false,
+  "etapa": 4,
+  "etapa_nombre": "Resultado",
+  "resultado": "aprobado",
+  "sobre_tablas": true,
   "ingreso": "2026-11-18",
   "ultimo_movimiento": {
-   "fecha": "2026-12-09",
-   "texto": "Pasó a estudio en comisión"
+   "fecha": "2026-12-23",
+   "texto": "Fue aprobado"
   },
-  "caduca_el": "2027-11-18",
-  "fecha_resultado": null
+  "caduca_el": null,
+  "fecha_resultado": "2026-12-23"
  },
  "desconocidos": [],
  "linea_tiempo": [
@@ -59,6 +59,21 @@
    "fecha": "2026-12-09",
    "texto": "Pasó a estudio en comisión",
    "detalle": "Sesión Ordinaria 21 del Período 148"
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Pasó a segunda lectura",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Fue aprobado",
+   "detalle": "Sesión Ordinaria 23 del Período 148"
+  },
+  {
+   "fecha": null,
+   "texto": "Se trató sobre tablas, con despacho",
+   "detalle": null
   }
  ],
  "eventos_crudos": [
@@ -110,6 +125,27 @@
    "sesion": "Sesión Ordinaria 21 del Período 148",
    "periodo": 148,
    "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Segunda Lectura",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  },
+  {
+   "tipo": "Estado",
+   "valor": "Aprobado",
+   "sesion": "Sesión Ordinaria 23 del Período 148",
+   "periodo": 148,
+   "fecha": "2026-12-23"
+  },
+  {
+   "tipo": "Situación",
+   "valor": "Sobre tabla con despacho",
+   "sesion": null,
+   "periodo": null,
+   "fecha": null
   }
  ],
  "documentos": [
@@ -127,8 +163,18 @@
    "seccion": "Despachos",
    "nombre": "Despacho de Comisión (12/23/2026)",
    "url": null
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11208",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=lGP5cm3WFJI="
+  },
+  {
+   "seccion": "Texto aprobado",
+   "nombre": "Texto aprobado N° 11208",
+   "url": "https://gld.legislaturacba.gob.ar/Handlers/PDF.ashx?id=HHptuIr_cl4="
   }
  ],
  "url_portal": "https://gld.legislaturacba.gob.ar/Publics/Buscar.aspx?q=48746%2FL%2F26",
- "recolectado": "2026-12-24T17:41:42.271539-03:00"
+ "recolectado": "2026-12-28T17:48:54.098971-03:00"
 }
