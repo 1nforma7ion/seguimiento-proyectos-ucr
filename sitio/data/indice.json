@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T14:40:01.096753-03:00",
+ "generado": "2026-12-31T14:52:34.879648-03:00",
  "ajustes": {
   "pausa_segundos": 1.0,
   "desde_fecha": "2023-12-10",
@@ -12860,17 +12860,17 @@
    "n_autores": 6,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-02-28",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "38629/L/24": {
@@ -16838,17 +16838,17 @@
    "n_autores": 4,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-04-03",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "38926/L/24": {
@@ -22948,17 +22948,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-06-05",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "39421/D/24": {
@@ -26993,17 +26993,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-07-24",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "39734/D/24": {
@@ -27826,17 +27826,17 @@
    "n_autores": 6,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-07-24",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "39803/L/24": {
@@ -35273,17 +35273,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-10-02",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "40517/D/24": {
@@ -35461,17 +35461,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-10-02",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "40528/R/24": {
@@ -36155,17 +36155,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-10-02",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "40604/D/24": {
@@ -36320,17 +36320,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-10-02",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "40623/R/24": {
@@ -37036,17 +37036,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-10-16",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "40680/D/24": {
@@ -39745,17 +39745,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-10-30",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "40921/D/24": {
@@ -41281,17 +41281,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2024-11-13",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "41071/R/24": {
@@ -83173,17 +83173,17 @@
    "n_autores": 1,
    "principal": "ferrero",
    "estado": {
-    "etapa": 1,
-    "etapa_nombre": "Presentado",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-29",
     "ultimo_movimiento": {
      "fecha": "2025-12-29",
-     "texto": "Quedó reservado en Secretaría Legislativa"
+     "texto": "Se archivó"
     },
     "caduca_el": null,
-    "fecha_resultado": null
+    "fecha_resultado": "2025-12-29"
    }
   },
   "45133/R/25": {
@@ -83203,17 +83203,17 @@
    "n_autores": 5,
    "principal": "carignano",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-29",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "45136/D/25": {
@@ -83229,17 +83229,17 @@
    "n_autores": 1,
    "principal": "nicolas",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-29",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "45137/R/25": {
@@ -83262,17 +83262,17 @@
    "n_autores": 9,
    "principal": "nicolas",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-29",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "45143/N/25": {
@@ -83312,17 +83312,17 @@
    "n_autores": 1,
    "principal": "gvozdenovich",
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-29",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "45154/D/25": {
@@ -83469,17 +83469,17 @@
    "n_autores": 3,
    "principal": null,
    "estado": {
-    "etapa": 2,
-    "etapa_nombre": "En estudio en comisión",
-    "resultado": null,
+    "etapa": 4,
+    "etapa_nombre": "Resultado",
+    "resultado": "archivado",
     "sobre_tablas": false,
     "ingreso": "2025-12-29",
     "ultimo_movimiento": {
-     "fecha": "2025-12-29",
-     "texto": "Pasó a estudio en comisión"
+     "fecha": "2026-12-29",
+     "texto": "Se archivó (Art. 111: caducó y no se rehabilitó)"
     },
-    "caduca_el": "2026-12-29",
-    "fecha_resultado": null
+    "caduca_el": null,
+    "fecha_resultado": "2026-12-29"
    }
   },
   "45171/L/25": {
